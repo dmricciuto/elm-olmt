@@ -438,15 +438,15 @@ def set_first_topounit_bareground(self, ds):
     return ds
 
 
-def is_standalone_spruce_three_topounit_surface(self, ds):
-    """Return true for the non-Peatlands SPRUCE HUM_HOL 3-topounit surface."""
-    if self.is_peatlands_sitegroup() or not getattr(self, 'humhol', False):
-        return False
-    if 'SPR' not in str(getattr(self, 'site', '')):
-        return False
-    if 'PCT_NAT_PFT' not in ds or 'topounit' not in ds['PCT_NAT_PFT'].dims:
-        return False
-    return ds['PCT_NAT_PFT'].sizes['topounit'] == 3
+#def is_standalone_spruce_three_topounit_surface(self, ds):
+#    """Return true for the non-Peatlands SPRUCE HUM_HOL 3-topounit surface."""
+#    if self.is_peatlands_sitegroup() or not getattr(self, 'humhol', False):
+#        return False
+#    if 'SPR' not in str(getattr(self, 'site', '')):
+#        return False
+#    if 'PCT_NAT_PFT' not in ds or 'topounit' not in ds['PCT_NAT_PFT'].dims:
+#        return False
+#    return ds['PCT_NAT_PFT'].sizes['topounit'] == 3
 
 
 def peatlands_target_topounits(self):
@@ -794,7 +794,8 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
             ds = self.prepare_peatlands_surface_data(ds, latvar, lonvar)
         
         # Handle HumHol topounit dimension
-        if (self.humhol and not self.is_peatlands_sitegroup() and not isdomain):
+#        if (self.humhol and not self.is_peatlands_sitegroup() and not isdomain):
+        if (self.is_peatlands_sitegroup() and not isdomain):
             if ('SPR' in self.site):
                 # SPRUCE is represented as three topounits:
                 # 1) boardwalk/fen bare ground, 2) bog hollow, 3) bog hummock.
@@ -818,16 +819,16 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
                 #Default fractional areas and elevations
                 ds = self.add_topounit_dimension(ds, latvar, lonvar, num_topounits=2, fracarea=fracarea, elevations=elevations, distances=distances)
         if (not isdomain):
-            #Set site PFT and soil texture
-            if (sum(self.siteinfo['PCT_NAT_PFT']) > 0):
-                pct_nat_pft = xr.DataArray(self.siteinfo['PCT_NAT_PFT'], dims=['natpft'])
-                if self.is_standalone_spruce_three_topounit_surface(ds):
-                    #Set up as 3 topounits, 1 bareground and 2 with the specified PFT fractions
-                    ds = self.setpfts(ds, pct_nat_pft, first_bareground=True)  
-                elif self.is_peatlands_sitegroup():
-                    ds = self.set_peatlands_site_pfts(ds, pct_nat_pft)
-                else:
-                    ds = self.setpfts(ds, pct_nat_pft)
+            # #Set site PFT and soil texture
+            # if (sum(self.siteinfo['PCT_NAT_PFT']) > 0):
+            #     pct_nat_pft = xr.DataArray(self.siteinfo['PCT_NAT_PFT'], dims=['natpft'])
+            #     if self.is_standalone_spruce_three_topounit_surface(ds):
+            #         #Set up as 3 topounits, 1 bareground and 2 with the specified PFT fractions
+            #         ds = self.setpfts(ds, pct_nat_pft, first_bareground=True)  
+            #     elif self.is_peatlands_sitegroup():
+            #         ds = self.set_peatlands_site_pfts(ds, pct_nat_pft)
+            #     else:
+            #         ds = self.setpfts(ds, pct_nat_pft)
             if (pft >=0):
                 npfts = ds['PCT_NAT_PFT'].sizes['natpft']
                 #Overrite site info
@@ -853,7 +854,8 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
                     ds['PCT_CLAY'].values[:] = self.siteinfo['PCT_CLAY']
                     print('Setting $CLAY to ',self.siteinfo['PCT_CLAY'])
                 #SPRUCE-specific properties
-                if (self.humhol): #'SPR' in self.site):
+#                if (self.humhol): #'SPR' in self.site):
+                if ('SPR' in self.site):
                   print('Setting SPRUCE organic, soil order and P variables')
                   ds['ORGANIC'].values[0:9,:] = 130.
                   ds['ORGANIC'].values[9,:] = 65.
@@ -882,8 +884,8 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
                     #Set harvest for this year
                     year_indices = np.where(years == int(year))[0]
                     ds['HARVEST_VH1'].values[year_indices] = self.siteinfo['transitions'][year]['HARVEST']
-            if self.is_standalone_spruce_three_topounit_surface(ds):
-                ds = self.set_first_topounit_bareground(ds)
+            # if self.is_standalone_spruce_three_topounit_surface(ds):
+            #     ds = self.set_first_topounit_bareground(ds)
 
         if (self.shift_lon):
             mylon[mylon < 0] +=360
@@ -898,7 +900,7 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
     
     elif (len(self.point_list) > 0):
         # If only one point and humhol is True, add topounit dimension instead of duplicating
-        if len(self.point_list) == 1 and getattr(self, 'humhol', False):
+        if len(self.point_list) == 1: #and getattr(self, 'humhol', False):
             point_lats = np.array([self.point_list[0][0]])
             point_lons = np.array([self.point_list[0][1]])
         else:
@@ -918,10 +920,10 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
             ds = self.prepare_peatlands_surface_data(ds, latvar, lonvar)
         
         # Handle HumHol topounit dimension for point_list case
-        if (len(self.point_list) == 1 and getattr(self, 'humhol', False) and
-                not self.is_peatlands_sitegroup() and not isdomain):
-            print('Adding topounit dimension for HumHol point case')
-            ds = self.add_topounit_dimension(ds, latvar, lonvar, num_topounits=2)
+        # if (len(self.point_list) == 1 and getattr(self, 'humhol', False) and
+        #         not self.is_peatlands_sitegroup() and not isdomain):
+        #     print('Adding topounit dimension for HumHol point case')
+        #     ds = self.add_topounit_dimension(ds, latvar, lonvar, num_topounits=2)
         
         if (not isdomain):
             if (pft >=0):
@@ -931,10 +933,10 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
                 pct_pft[pft] = 100.0
                 pct_nat_pft = xr.DataArray(pct_pft, dims=['natpft'])
                 ds = self.setpfts(ds, pct_nat_pft);
-            if (self.humhol and len(self.point_list) == 1):
-                #If humhol, zero other land units but keep nat pfts as is
-                pct_nat_pft = ds['PCT_NAT_PFT']
-                ds = self.setpfts(ds, pct_nat_pft);
+            # if (self.humhol and len(self.point_list) == 1):
+            #     #If humhol, zero other land units but keep nat pfts as is
+            #     pct_nat_pft = ds['PCT_NAT_PFT']
+            #     ds = self.setpfts(ds, pct_nat_pft);
         
         if (self.shift_lon):
             point_lons[point_lons < 0] +=360

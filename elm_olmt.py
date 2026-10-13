@@ -215,6 +215,7 @@ def main():
     runtype = cfg['simulation']['runtype']
     mettype = cfg['simulation']['mettype']
     metdir = cfg['simulation'].get('metdir', '')
+    tide_forcing_file = cfg['simulation'].get('tide_forcing_file', '')
     case_suffix = cfg['simulation'].get('case_suffix', '')
     case_prefix = cfg['simulation'].get('case_prefix', '')
     emulator_enabled = cfg['simulation'].get('emulator', False)
@@ -526,6 +527,7 @@ def main():
             region_name=region_name,
             mettype=mettype,
             metdir=metdir,
+            tide_forcing_file=tide_forcing_file,
             use_cpl_bypass=use_cpl_bypass,
             inputdata=inputdata,
             runroot=runroot,

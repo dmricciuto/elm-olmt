@@ -63,10 +63,11 @@ def is_peatlands_sitegroup(self):
 def get_multitopounit_spinup_vars(indexed=False, include_routing=False, include_humhol=False):
     base_vars = ['ZWT', 'ZWT_PERCH', 'WA', 'FSAT', 'H2OSFC', 'QDRAI', 'QDRAI_PERCH',
                  'QDRAI_XS', 'QOVER', 'QH2OSFC', 'QRUNOFF', 'QRUNOFF_NODYNLNDUSE']
-    if (include_routing):
-        base_vars.extend(['QFROM_UPHILL', 'QTO_DOWNHILL'])
+    # if (include_routing):
+    #     base_vars.extend(['QFROM_UPHILL', 'QTO_DOWNHILL'])
     if (include_humhol):
-        base_vars.extend(['QFLX_SURF_INPUT', 'QFLX_LAT_AQU'])
+#        base_vars.extend(['QFLX_SURF_INPUT', 'QFLX_LAT_AQU'])
+        base_vars.extend(['QFLX_LAT_AQU'])
     if (indexed):
         grid_only_vars = ['QRUNOFF']
         indexed_vars = []

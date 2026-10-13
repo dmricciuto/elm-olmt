@@ -8,16 +8,21 @@ import numpy as np
 
 #Get default directories, automatically detect machine if machine_name=''
 machine, rootdir, inputdata, queue, project = get_machine_info(machine_name='')
+#machine_name = pathfinder
+#modelroot = /projects/hpcl-cli185/proj-shared/${USER}/E3SM-Peatlands
+caseroot = home/to0/cases
+runroot = projects/hpcl-cli185/users/to0/e3sm_run
+inputdata = projects/hpcl-cli185/world-shared/e3sm/inputdata
 
 #set rootdir and inputdata below if you want to override defaults
-caseroot= rootdir+'/e3sm_cases'
-runroot = rootdir+'/e3sm_run'
+#caseroot= rootdir+'/e3sm_cases'
+#runroot = rootdir+'/e3sm_run'
 #TODO:  add option to clone repository
 modelroot = '/gpfs/wolf2/cades/cli185/proj-shared/zdr/E3SM'  #Existing E3SM code directory
 #modelroot = os.environ['HOME']+'/models/E3SM' 
 
 #Set the full path of the bld directory to use a pre-built executable. Set exeroot='' to build 
-exeroot = '/gpfs/wolf2/cades/cli185/scratch/zdr/e3sm_run/20250506_US-UMB_ICBELMBC/bld'
+exeroot = '/gpfs/wolf2/cades/cli185/scratch/to0/e3sm_run/20250506_US-UMB_ICBELMBC/bld'
 queue = 'batch_ccsi'
 
 #----------------------Required inputs---------------------------------------------

@@ -372,8 +372,8 @@ class ELMcase():
 
   def cime_case_setup_flags(self):
     flags = []
-    if (self.machine == 'pathfinder'):
-      flags.append('--disable-git')
+#    if (self.machine == 'pathfinder'):
+#	 flags.append('--disable-git')
     return (' '+' '.join(flags)) if len(flags) > 0 else ''
 
   def get_model_directories(self):
@@ -396,6 +396,12 @@ class ELMcase():
       print('Input data directory: '+self.inputdata_path)
     print('Run root directory:   '+self.runroot)
     print('Case root directory:  '+self.caseroot)
+  
+  def get_forcing(self,tide_forcing_file=''):
+    if (tide_forcing_file == ''):
+      self.tide_forcing_file = self.inputdata_path
+    else:
+      print('Tidal cycle coefficients not specified. Model will use GCREW defaults. Can also edit in parm file.')
 
   def get_forcing(self,metdir='',mettype=''):
     #Get the forcing type and directory
@@ -1200,7 +1206,7 @@ class ELMcase():
 
     #global CPPDEF modifications
     if (self.humhol):
-        self.cppdefs='HUM_HOL'
+        self.cppdefs='MARSH'
     if (self.is_bypass()):
       macrofiles=['./Macros.make','./Macros.cmake']
       for f in macrofiles:
