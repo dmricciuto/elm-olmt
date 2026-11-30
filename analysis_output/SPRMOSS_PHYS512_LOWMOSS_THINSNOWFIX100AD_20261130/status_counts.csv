@@ -1,0 +1,3 @@
+status,count,terminal_h1_count,terminal_restart_count,fatal_log_count_members,usable_metrics_count
+partial_before_terminal_year_100,72,0,0,72,0
+terminal_year_100_snapshot_and_restart,440,440,440,0,440
