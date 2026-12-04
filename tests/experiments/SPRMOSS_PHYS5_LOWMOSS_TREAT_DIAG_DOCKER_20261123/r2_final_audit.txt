@@ -1,0 +1,28 @@
+R2 final read-only audit
+Prefix: SPRMOSS_PHYS5_LOWMOSS_TREAT_DIAG_R2_DOCKER_20261123
+Output root: /output/e3sm_run
+Date: 2026-11-23
+
+Method: mounted elmoutput volume read-only in elmv3:latest; inspected every CIME CaseStatus, terminal restart, and 2015 daily h1 file using netCDF4.
+
+Summary: 30/30 cases PASS; all five OLMT Docker launch processes exited 0.
+For each case:
+- CaseStatus contains case.run success and case.submit success.
+- Terminal restart <case>.elm.r.2024-01-01-00000.nc exists.
+- Daily history <case>.elm.h1.2015-01-01-00000.nc exists.
+- h1 dimensions include time=365, pft=111, column=48, levgrnd=15, levdcmp=15.
+- All 38 requested diagnostic fields are present.
+- Full h1 variable names and dimension lengths match the approved smoke file: 168/168 variables identical in all 30 cases.
+- Five additional C14 profile fields verified: C14_BACTERIAC_vr, C14_CWDC_vr, C14_DOMC_vr, C14_FUNGIC_vr, C14_LITR1C_vr.
+
+Member-to-source mapping: g00001=140, g00002=306, g00003=387, g00004=438, g00005=494.
+Treatments per member: TAMB, T0.00, T2.25, T4.50, T6.75, T9.00.
+
+Case-by-case verification (all PASS):
+g00001: TAMB T0.00 T2.25 T4.50 T6.75 T9.00
+g00002: TAMB T0.00 T2.25 T4.50 T6.75 T9.00
+g00003: TAMB T0.00 T2.25 T4.50 T6.75 T9.00
+g00004: TAMB T0.00 T2.25 T4.50 T6.75 T9.00
+g00005: TAMB T0.00 T2.25 T4.50 T6.75 T9.00
+
+Host free space after completion: 9.7 GiB. No UQ/surrogate/manage_ensemble step was invoked. Existing partial Nov 23 output prefix was preserved.

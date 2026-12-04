@@ -1,0 +1,9 @@
+# Rows are (peat_connected_pore_fraction_max, peat_connected_pore_density_cutoff).
+0 170
+0.03 170
+0.09 170
+0.18 170
+0.03 250
+0.06 250
+0.12 250
+0.18 250

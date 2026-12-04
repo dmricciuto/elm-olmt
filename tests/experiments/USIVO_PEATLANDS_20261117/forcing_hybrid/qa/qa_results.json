@@ -1,0 +1,211 @@
+{
+  "coordinates_time": {
+    "record_count": 26280,
+    "centers_exact": true,
+    "calendar": "noleap",
+    "time_units": "days since 2004-01-01 00:00:00",
+    "LATIXY": 68.25,
+    "LONGXY": -155.75,
+    "coordinates_correct": true,
+    "ZBOT_m": 10.0,
+    "ZBOT_verified": false
+  },
+  "packed_checks_pass": true,
+  "packed_checks": [
+    {
+      "variable": "TBOT",
+      "units": "K",
+      "dtype": "int16",
+      "scale_factor": 0.0010627461538461537,
+      "add_offset": 264.90175,
+      "max_abs_packed_minus_audit": 0.0005313384615419636,
+      "rms_packed_minus_audit": 0.000305940730304429,
+      "half_scale_factor": 0.0005313730769230769,
+      "within_half_scale": true,
+      "fill_code_present": false
+    },
+    {
+      "variable": "QBOT",
+      "units": "kg kg-1",
+      "dtype": "int16",
+      "scale_factor": 1.6614163323626494e-07,
+      "add_offset": 0.005455918405774138,
+      "max_abs_packed_minus_audit": 8.30600213480321e-08,
+      "rms_packed_minus_audit": 4.812955802801558e-08,
+      "half_scale_factor": 8.307081661813247e-08,
+      "within_half_scale": true,
+      "fill_code_present": false
+    },
+    {
+      "variable": "WIND",
+      "units": "m s-1",
+      "dtype": "int16",
+      "scale_factor": 0.00027969230769230767,
+      "add_offset": 9.09,
+      "max_abs_packed_minus_audit": 0.00013984615384643462,
+      "rms_packed_minus_audit": 8.107719227283281e-05,
+      "half_scale_factor": 0.00013984615384615384,
+      "within_half_scale": true,
+      "fill_code_present": false
+    },
+    {
+      "variable": "PSRF",
+      "units": "Pa",
+      "dtype": "int16",
+      "scale_factor": 0.12166923076923077,
+      "add_offset": 94968.25,
+      "max_abs_packed_minus_audit": 0.060823575797257945,
+      "rms_packed_minus_audit": 0.03496537885542103,
+      "half_scale_factor": 0.06083461538461538,
+      "within_half_scale": true,
+      "fill_code_present": false
+    },
+    {
+      "variable": "FSDS",
+      "units": "W m-2",
+      "dtype": "int16",
+      "scale_factor": 0.013445153846153845,
+      "add_offset": 436.9675,
+      "max_abs_packed_minus_audit": 0.006722153846172418,
+      "rms_packed_minus_audit": 0.0032502724929689775,
+      "half_scale_factor": 0.006722576923076922,
+      "within_half_scale": true,
+      "fill_code_present": false
+    },
+    {
+      "variable": "FLDS",
+      "units": "W m-2",
+      "dtype": "int16",
+      "scale_factor": 0.004558276923076922,
+      "add_offset": 248.636,
+      "max_abs_packed_minus_audit": 0.0022790153846301564,
+      "rms_packed_minus_audit": 0.001315010173617277,
+      "half_scale_factor": 0.002279138461538461,
+      "within_half_scale": true,
+      "fill_code_present": false
+    },
+    {
+      "variable": "PRECTmms",
+      "units": "kg m-2 s-1",
+      "dtype": "int16",
+      "scale_factor": 4.52991452991453e-08,
+      "add_offset": 0.0014722222222222222,
+      "max_abs_packed_minus_audit": 2.2481459224926183e-08,
+      "rms_packed_minus_audit": 3.17500761555449e-09,
+      "half_scale_factor": 2.264957264957265e-08,
+      "within_half_scale": true,
+      "fill_code_present": false
+    }
+  ],
+  "ranges": [
+    {
+      "variable": "TBOT",
+      "units": "K",
+      "min": 230.36249999999998,
+      "max": 299.441,
+      "finite": true,
+      "source_flag_valid": true
+    },
+    {
+      "variable": "QBOT",
+      "units": "kg kg-1",
+      "min": 5.631532559552716e-05,
+      "max": 0.010855521485952748,
+      "finite": true,
+      "source_flag_valid": true
+    },
+    {
+      "variable": "WIND",
+      "units": "m s-1",
+      "min": 0.0,
+      "max": 18.18,
+      "finite": true,
+      "source_flag_valid": true
+    },
+    {
+      "variable": "PSRF",
+      "units": "Pa",
+      "min": 91014.0,
+      "max": 98922.5,
+      "finite": true,
+      "source_flag_valid": true
+    },
+    {
+      "variable": "FSDS",
+      "units": "W m-2",
+      "min": 0.0,
+      "max": 873.935,
+      "finite": true,
+      "source_flag_valid": true
+    },
+    {
+      "variable": "FLDS",
+      "units": "W m-2",
+      "min": 100.492,
+      "max": 396.78,
+      "finite": true,
+      "source_flag_valid": true
+    },
+    {
+      "variable": "PRECTmms",
+      "units": "kg m-2 s-1",
+      "min": 0.0,
+      "max": 0.0029444444444444444,
+      "finite": true,
+      "source_flag_valid": true
+    }
+  ],
+  "precipitation": {
+    "independent_base_precip_mm": 691.5,
+    "hybrid_total_mm": 705.5024330226389,
+    "hybrid_BASE_hours_mm": 691.5000000000001,
+    "hybrid_GSWP3_fill_mm": 14.002433022638822,
+    "nonnegative": true,
+    "BASE_component_matches_reconstruction": true
+  },
+  "source_runs": [
+    {
+      "variable": "TBOT",
+      "longest_GSWP3_run_hours": 930,
+      "start_UTC": "2004-07-19 12:00:00",
+      "end_UTC": "2004-08-27 05:00:00"
+    },
+    {
+      "variable": "QBOT",
+      "longest_GSWP3_run_hours": 930,
+      "start_UTC": "2004-07-19 12:00:00",
+      "end_UTC": "2004-08-27 05:00:00"
+    },
+    {
+      "variable": "WIND",
+      "longest_GSWP3_run_hours": 802,
+      "start_UTC": "2004-07-24 20:00:00",
+      "end_UTC": "2004-08-27 05:00:00"
+    },
+    {
+      "variable": "PSRF",
+      "longest_GSWP3_run_hours": 930,
+      "start_UTC": "2004-07-19 12:00:00",
+      "end_UTC": "2004-08-27 05:00:00"
+    },
+    {
+      "variable": "FSDS",
+      "longest_GSWP3_run_hours": 802,
+      "start_UTC": "2004-07-24 20:00:00",
+      "end_UTC": "2004-08-27 05:00:00"
+    },
+    {
+      "variable": "FLDS",
+      "longest_GSWP3_run_hours": 802,
+      "start_UTC": "2004-07-24 20:00:00",
+      "end_UTC": "2004-08-27 05:00:00"
+    },
+    {
+      "variable": "PRECTmms",
+      "longest_GSWP3_run_hours": 802,
+      "start_UTC": "2004-07-24 20:00:00",
+      "end_UTC": "2004-08-27 05:00:00"
+    }
+  ],
+  "interpretation": "BASE observations are retained when valid; GSWP3 fills flagged hours. Radiation and temperature phase profiles use UTC timestamps. ZBOT is 10 m fallback and remains unverified."
+}

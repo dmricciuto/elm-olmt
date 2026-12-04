@@ -1,0 +1,2 @@
+peat_specific_yield_scale 0 0.5 1.0
+soil_ice_impedance_exponent 0 8.0 8.0

@@ -1,0 +1,542 @@
+[
+  {
+    "case": "USIVO_JULES_MOSS_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB1850CNPRDCTCBC_cnp_150ad_150final_1850_2006",
+    "surface": "/output/e3sm_run/USIVO_JULES_MOSS_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB1850CNPRDCTCBC_cnp_150ad_150final_1850_2006/run/surfdata.nc",
+    "dims": {
+      "topounit": 2,
+      "natpft": 22,
+      "time": 12,
+      "lsmpft": 22,
+      "gridcell": 1,
+      "nlevsoi": 10,
+      "numurbl": 3,
+      "numrad": 2,
+      "nlevurb": 5
+    },
+    "attrs": {
+      "topounit_order": "1=bog_hollow, 2=bog_hummock",
+      "topounit_geometry_source": "provisional OLMT defaults and [peatland_topounits] cfg overrides; not site measurements"
+    },
+    "TopounitFracArea": [
+      [
+        0.43
+      ],
+      [
+        0.5700000000000001
+      ]
+    ],
+    "TopounitAveElv": [
+      [
+        568.0
+      ],
+      [
+        568.2
+      ]
+    ],
+    "TopounitLateralDist": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "TopounitIsBog": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "TopounitPeatDepth": [
+      [
+        0.3
+      ],
+      [
+        0.5
+      ]
+    ],
+    "PCT_NAT_PFT_dims": [
+      "natpft",
+      "topounit",
+      "gridcell"
+    ],
+    "PFT_area_percent": {
+      "14": [
+        [
+          15.0
+        ],
+        [
+          15.0
+        ]
+      ],
+      "18": [
+        [
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "19": [
+        [
+          85.0
+        ],
+        [
+          85.0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "USIVO_JULES_MOSS_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB1850CNRDCTCBC_ad_spinup_cnp_150ad_150final_1850_2006",
+    "surface": "/output/e3sm_run/USIVO_JULES_MOSS_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB1850CNRDCTCBC_ad_spinup_cnp_150ad_150final_1850_2006/run/surfdata.nc",
+    "dims": {
+      "topounit": 2,
+      "natpft": 22,
+      "time": 12,
+      "lsmpft": 22,
+      "gridcell": 1,
+      "nlevsoi": 10,
+      "numurbl": 3,
+      "numrad": 2,
+      "nlevurb": 5
+    },
+    "attrs": {
+      "topounit_order": "1=bog_hollow, 2=bog_hummock",
+      "topounit_geometry_source": "provisional OLMT defaults and [peatland_topounits] cfg overrides; not site measurements"
+    },
+    "TopounitFracArea": [
+      [
+        0.43
+      ],
+      [
+        0.5700000000000001
+      ]
+    ],
+    "TopounitAveElv": [
+      [
+        568.0
+      ],
+      [
+        568.2
+      ]
+    ],
+    "TopounitLateralDist": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "TopounitIsBog": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "TopounitPeatDepth": [
+      [
+        0.3
+      ],
+      [
+        0.5
+      ]
+    ],
+    "PCT_NAT_PFT_dims": [
+      "natpft",
+      "topounit",
+      "gridcell"
+    ],
+    "PFT_area_percent": {
+      "14": [
+        [
+          15.0
+        ],
+        [
+          15.0
+        ]
+      ],
+      "18": [
+        [
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "19": [
+        [
+          85.0
+        ],
+        [
+          85.0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "USIVO_JULES_MOSS_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB20TRCNPRDCTCBC_cnp_150ad_150final_1850_2006",
+    "surface": "/output/e3sm_run/USIVO_JULES_MOSS_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB20TRCNPRDCTCBC_cnp_150ad_150final_1850_2006/run/surfdata.nc",
+    "dims": {
+      "topounit": 2,
+      "natpft": 22,
+      "time": 12,
+      "lsmpft": 22,
+      "gridcell": 1,
+      "nlevsoi": 10,
+      "numurbl": 3,
+      "numrad": 2,
+      "nlevurb": 5
+    },
+    "attrs": {
+      "topounit_order": "1=bog_hollow, 2=bog_hummock",
+      "topounit_geometry_source": "provisional OLMT defaults and [peatland_topounits] cfg overrides; not site measurements"
+    },
+    "TopounitFracArea": [
+      [
+        0.43
+      ],
+      [
+        0.5700000000000001
+      ]
+    ],
+    "TopounitAveElv": [
+      [
+        568.0
+      ],
+      [
+        568.2
+      ]
+    ],
+    "TopounitLateralDist": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "TopounitIsBog": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "TopounitPeatDepth": [
+      [
+        0.3
+      ],
+      [
+        0.5
+      ]
+    ],
+    "PCT_NAT_PFT_dims": [
+      "natpft",
+      "topounit",
+      "gridcell"
+    ],
+    "PFT_area_percent": {
+      "14": [
+        [
+          15.0
+        ],
+        [
+          15.0
+        ]
+      ],
+      "18": [
+        [
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "19": [
+        [
+          85.0
+        ],
+        [
+          85.0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "USIVO_PEAT_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB1850CNPRDCTCBC_cnp_150ad_150final_1850_2006",
+    "surface": "/output/e3sm_run/USIVO_PEAT_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB1850CNPRDCTCBC_cnp_150ad_150final_1850_2006/run/surfdata.nc",
+    "dims": {
+      "topounit": 2,
+      "natpft": 22,
+      "time": 12,
+      "lsmpft": 22,
+      "gridcell": 1,
+      "nlevsoi": 10,
+      "numurbl": 3,
+      "numrad": 2,
+      "nlevurb": 5
+    },
+    "attrs": {
+      "topounit_order": "1=bog_hollow, 2=bog_hummock",
+      "topounit_geometry_source": "provisional OLMT defaults and [peatland_topounits] cfg overrides; not site measurements"
+    },
+    "TopounitFracArea": [
+      [
+        0.43
+      ],
+      [
+        0.5700000000000001
+      ]
+    ],
+    "TopounitAveElv": [
+      [
+        568.0
+      ],
+      [
+        568.2
+      ]
+    ],
+    "TopounitLateralDist": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "TopounitIsBog": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "TopounitPeatDepth": [
+      [
+        0.3
+      ],
+      [
+        0.5
+      ]
+    ],
+    "PCT_NAT_PFT_dims": [
+      "natpft",
+      "topounit",
+      "gridcell"
+    ],
+    "PFT_area_percent": {
+      "14": [
+        [
+          15.0
+        ],
+        [
+          15.0
+        ]
+      ],
+      "18": [
+        [
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "19": [
+        [
+          85.0
+        ],
+        [
+          85.0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "USIVO_PEAT_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB1850CNRDCTCBC_ad_spinup_cnp_150ad_150final_1850_2006",
+    "surface": "/output/e3sm_run/USIVO_PEAT_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB1850CNRDCTCBC_ad_spinup_cnp_150ad_150final_1850_2006/run/surfdata.nc",
+    "dims": {
+      "topounit": 2,
+      "natpft": 22,
+      "time": 12,
+      "lsmpft": 22,
+      "gridcell": 1,
+      "nlevsoi": 10,
+      "numurbl": 3,
+      "numrad": 2,
+      "nlevurb": 5
+    },
+    "attrs": {
+      "topounit_order": "1=bog_hollow, 2=bog_hummock",
+      "topounit_geometry_source": "provisional OLMT defaults and [peatland_topounits] cfg overrides; not site measurements"
+    },
+    "TopounitFracArea": [
+      [
+        0.43
+      ],
+      [
+        0.5700000000000001
+      ]
+    ],
+    "TopounitAveElv": [
+      [
+        568.0
+      ],
+      [
+        568.2
+      ]
+    ],
+    "TopounitLateralDist": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "TopounitIsBog": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "TopounitPeatDepth": [
+      [
+        0.3
+      ],
+      [
+        0.5
+      ]
+    ],
+    "PCT_NAT_PFT_dims": [
+      "natpft",
+      "topounit",
+      "gridcell"
+    ],
+    "PFT_area_percent": {
+      "14": [
+        [
+          15.0
+        ],
+        [
+          15.0
+        ]
+      ],
+      "18": [
+        [
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "19": [
+        [
+          85.0
+        ],
+        [
+          85.0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "USIVO_PEAT_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB20TRCNPRDCTCBC_cnp_150ad_150final_1850_2006",
+    "surface": "/output/e3sm_run/USIVO_PEAT_SEDGE_SHRUB_TWO_UNIT_PREFLIGHT_CNAD_20261117_US-Ivo_ICB20TRCNPRDCTCBC_cnp_150ad_150final_1850_2006/run/surfdata.nc",
+    "dims": {
+      "topounit": 2,
+      "natpft": 22,
+      "time": 12,
+      "lsmpft": 22,
+      "gridcell": 1,
+      "nlevsoi": 10,
+      "numurbl": 3,
+      "numrad": 2,
+      "nlevurb": 5
+    },
+    "attrs": {
+      "topounit_order": "1=bog_hollow, 2=bog_hummock",
+      "topounit_geometry_source": "provisional OLMT defaults and [peatland_topounits] cfg overrides; not site measurements"
+    },
+    "TopounitFracArea": [
+      [
+        0.43
+      ],
+      [
+        0.5700000000000001
+      ]
+    ],
+    "TopounitAveElv": [
+      [
+        568.0
+      ],
+      [
+        568.2
+      ]
+    ],
+    "TopounitLateralDist": [
+      [
+        0.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "TopounitIsBog": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "TopounitPeatDepth": [
+      [
+        0.3
+      ],
+      [
+        0.5
+      ]
+    ],
+    "PCT_NAT_PFT_dims": [
+      "natpft",
+      "topounit",
+      "gridcell"
+    ],
+    "PFT_area_percent": {
+      "14": [
+        [
+          15.0
+        ],
+        [
+          15.0
+        ]
+      ],
+      "18": [
+        [
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "19": [
+        [
+          85.0
+        ],
+        [
+          85.0
+        ]
+      ]
+    }
+  }
+]

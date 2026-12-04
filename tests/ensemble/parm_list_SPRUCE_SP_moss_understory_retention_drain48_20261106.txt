@@ -1,0 +1,5 @@
+# Parameter PFT_index lower upper; index 0 means scalar.
+peat_bog_deep_seepage_rate 0 0 0.5
+rsub_top_globalmax_peat 0 1.437925575e-6 1.15034046e-5
+peat_jules_b_scale 0 0.8 2.2
+peat_jules_sucsat_scale 0 0.5 2.0

@@ -1,0 +1,8 @@
+variable,units,min,max,finite,source_flag_valid
+TBOT,K,230.36249999999998,299.441,True,True
+QBOT,kg kg-1,5.631532559552716e-05,0.010855521485952748,True,True
+WIND,m s-1,0.0,18.18,True,True
+PSRF,Pa,91014.0,98922.5,True,True
+FSDS,W m-2,0.0,873.935,True,True
+FLDS,W m-2,100.492,396.78,True,True
+PRECTmms,kg m-2 s-1,0.0,0.0029444444444444444,True,True

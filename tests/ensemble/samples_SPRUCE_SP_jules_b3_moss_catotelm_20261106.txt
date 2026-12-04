@@ -1,0 +1,4 @@
+# peat_jules_b_scale; suction scale remains fixed at 1.0 in the parameter file.
+1.0
+1.25
+1.5

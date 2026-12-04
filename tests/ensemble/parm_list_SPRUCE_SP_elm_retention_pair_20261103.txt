@@ -1,0 +1,5 @@
+# Parameter index lower upper; index 0 denotes a scalar.
+peat_hydraulic_b_surface 0 1.0 2.7
+peat_hydraulic_b_max 0 9.05 12.0
+peat_hydraulic_sucsat_surface 0 1.0 10.3
+peat_hydraulic_sucsat_deep 0 10.1 98.2

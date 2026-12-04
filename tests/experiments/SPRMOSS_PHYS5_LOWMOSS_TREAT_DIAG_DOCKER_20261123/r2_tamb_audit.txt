@@ -1,0 +1,6 @@
+R2_TAMB_AUDIT=PASS
+SPRMOSS_PHYS5_LOWMOSS_TREAT_DIAG_R2_DOCKER_20261123_g00001_US-SPR_ICB20TRCNPRDCTCBC_TAMB: CaseStatus=success; restart=2024-01-01; h1_time=365; pft=111; column=48; all 38 requested fields and C14 profiles present
+SPRMOSS_PHYS5_LOWMOSS_TREAT_DIAG_R2_DOCKER_20261123_g00002_US-SPR_ICB20TRCNPRDCTCBC_TAMB: CaseStatus=success; restart=2024-01-01; h1_time=365; pft=111; column=48; all 38 requested fields and C14 profiles present
+SPRMOSS_PHYS5_LOWMOSS_TREAT_DIAG_R2_DOCKER_20261123_g00003_US-SPR_ICB20TRCNPRDCTCBC_TAMB: CaseStatus=success; restart=2024-01-01; h1_time=365; pft=111; column=48; all 38 requested fields and C14 profiles present
+SPRMOSS_PHYS5_LOWMOSS_TREAT_DIAG_R2_DOCKER_20261123_g00004_US-SPR_ICB20TRCNPRDCTCBC_TAMB: CaseStatus=success; restart=2024-01-01; h1_time=365; pft=111; column=48; all 38 requested fields and C14 profiles present
+SPRMOSS_PHYS5_LOWMOSS_TREAT_DIAG_R2_DOCKER_20261123_g00005_US-SPR_ICB20TRCNPRDCTCBC_TAMB: CaseStatus=success; restart=2024-01-01; h1_time=365; pft=111; column=48; all 38 requested fields and C14 profiles present

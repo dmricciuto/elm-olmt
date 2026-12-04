@@ -1,0 +1,93 @@
+{
+  "hours": 26280,
+  "start": "2004-01-01 00:00:00",
+  "end": "2006-12-31 23:00:00",
+  "bias_correction": {
+    "TBOT": {
+      "method": "additive overlap mean",
+      "offset": 0.50222144477955,
+      "n": 25187
+    },
+    "PSRF": {
+      "method": "additive overlap mean",
+      "offset": 3802.1464485395886,
+      "n": 23963
+    },
+    "WIND": {
+      "method": "additive overlap mean",
+      "offset": -1.5997397022839777,
+      "n": 22427
+    },
+    "FSDS": {
+      "method": "additive overlap mean",
+      "offset": 15.752208211071897,
+      "n": 25442
+    },
+    "FLDS": {
+      "method": "additive overlap mean",
+      "offset": -2.27969710344908,
+      "n": 24992
+    },
+    "PRECTmms": {
+      "method": "ratio of overlap totals",
+      "factor": 1.0002335478180813,
+      "n": 24992,
+      "overlap_obs_mm": 691.5,
+      "overlap_gswp_mm": 691.3385393925694
+    }
+  },
+  "variables": {
+    "TBOT": {
+      "min": 230.36249999999998,
+      "max": 299.441,
+      "fill_fraction": 0.041552511415525115,
+      "obs_count": 25188,
+      "fill_count": 1092
+    },
+    "QBOT": {
+      "min": 5.631532559552716e-05,
+      "max": 0.010855521485952748,
+      "fill_fraction": 0.08816590563165906,
+      "obs_count": 23963,
+      "fill_count": 2317
+    },
+    "WIND": {
+      "min": 0.0,
+      "max": 18.18,
+      "fill_fraction": 0.14657534246575343,
+      "obs_count": 22428,
+      "fill_count": 3852
+    },
+    "PSRF": {
+      "min": 91014.0,
+      "max": 98922.5,
+      "fill_fraction": 0.08812785388127854,
+      "obs_count": 23964,
+      "fill_count": 2316
+    },
+    "FSDS": {
+      "min": 0.0,
+      "max": 873.935,
+      "fill_fraction": 0.03188736681887367,
+      "obs_count": 25442,
+      "fill_count": 838
+    },
+    "FLDS": {
+      "min": 100.492,
+      "max": 396.78,
+      "fill_fraction": 0.04897260273972603,
+      "obs_count": 24993,
+      "fill_count": 1287
+    },
+    "PRECTmms": {
+      "min": 0.0,
+      "max": 0.0029444444444444444,
+      "fill_fraction": 0.04897260273972603,
+      "obs_count": 24993,
+      "fill_count": 1287
+    }
+  },
+  "precip_total_mm": 705.5024330226389,
+  "precip_obs_total_mm": 691.5,
+  "precip_gswp_fill_total_mm": 14.002433022638822
+}

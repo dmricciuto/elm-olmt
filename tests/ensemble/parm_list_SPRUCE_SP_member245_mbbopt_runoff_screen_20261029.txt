@@ -1,0 +1,5 @@
+# Parameter PFT_index lower upper; indices are zero-based and index 0 denotes a scalar.
+mbbopt 3 10.1862099827425 15.27931497411375
+mbbopt 5 4.88405855140548 7.32608782710822
+mbbopt 14 9.14716487701402 13.72074731552103
+qflx_h2osfc_surfrate 0 4.45961977669975e-08 1.7838479106799e-07

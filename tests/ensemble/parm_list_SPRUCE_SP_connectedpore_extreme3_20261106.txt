@@ -1,0 +1,3 @@
+# Parameter PFT_index lower upper; index 0 means scalar.
+peat_connected_pore_fraction_max 0 0 0.8
+peat_connected_pore_density_cutoff 0 250 250

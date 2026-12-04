@@ -1,0 +1,8 @@
+# Diagnostic member  Original LOWMOSS member  Failure role
+# g00001             2                        late low-vigor mapping
+# g00002             393                      asymmetric understory mapping
+# g00003             7                        early high-vigor soil energy
+# flnr_pft14 flnr_pft3 br_mr_pft_pft14 br_mr_pft_pft18 br_mr_pft_pft3
+0.08485418889996027 0.072568677543578375 3.861239104877964e-06 9.8853829550536701e-07 6.0963291609777762e-06
+0.052090129678128226 0.11267876267589891 3.6257109339273787e-06 9.7984078429467837e-07 5.649558908109743e-06
+0.11443361217630327 0.1264389353647844 2.8125378951725564e-06 1.0928337722907323e-06 2.3396408604416074e-06

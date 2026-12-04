@@ -1,0 +1,5 @@
+# Parameter index lower upper; index 0 denotes a scalar. Suction is in mm.
+peat_hydraulic_b_surface 0 1 4
+peat_hydraulic_b_max 0 7 14
+peat_hydraulic_sucsat_surface 0 1 20
+peat_hydraulic_sucsat_deep 0 5 120

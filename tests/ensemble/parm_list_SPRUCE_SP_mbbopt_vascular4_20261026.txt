@@ -1,0 +1,4 @@
+# Parameter zero-based PFT_index lower upper; peatland vascular PFTs only
+mbbopt 3 10.186209982742 20.372419965485
+mbbopt 5 4.884058551405 9.768117102811
+mbbopt 14 9.147164877014 18.294329754028

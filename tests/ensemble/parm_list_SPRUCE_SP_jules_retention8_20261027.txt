@@ -1,0 +1,3 @@
+# Parameter PFT_index lower upper; index 0 means scalar.
+peat_jules_sucsat_scale 0 0.5 2.0
+peat_jules_b_scale 0 0.7 1.3
