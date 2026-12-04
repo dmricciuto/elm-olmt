@@ -595,48 +595,54 @@ use it as their reference stream.
 
 The relevant section of the standard SPRUCE configuration is:
 
+The forcing under `2024_version_noleap_shared_precip_em1_p06_p07` uses one
+precipitation stream for every plot. During May–October it takes available
+EM1 measurements, then raw plot 06, then raw plot 07; the dataset README
+documents the remaining gap and winter fallback. Other meteorology remains
+plot-specific.
+
 ```ini
 [treatment_options]
 nyears = 9
 soil_heating_reference_treatment = T0.00
 soil_heating_reference_columns = 1,2
-soil_heating_reference_history_tape = 3
+soil_heating_reference_history_tape = 2
 soil_heating_start_ymd = 20150815
 
 [treatment1]
 name = TAMB
-metdir = %(inputdata)s/SPRUCE_data/2024_version/plot07
+metdir = %(inputdata)s/SPRUCE_data/2024_version_noleap_shared_precip_em1_p06_p07/plot07
 add_co2 = 0
 
 [treatment2]
 name = T0.00
-metdir = %(inputdata)s/SPRUCE_data/2024_version/plot06
+metdir = %(inputdata)s/SPRUCE_data/2024_version_noleap_shared_precip_em1_p06_p07/plot06
 add_co2 = 0
 
 [treatment3]
 name = T2.25
-metdir = %(inputdata)s/SPRUCE_data/2024_version/plot20
+metdir = %(inputdata)s/SPRUCE_data/2024_version_noleap_shared_precip_em1_p06_p07/plot20
 add_co2 = 0
 use_deep_soil_heating = .true.
 soil_heating_target_offset = 2.25
 
 [treatment4]
 name = T4.50
-metdir = %(inputdata)s/SPRUCE_data/2024_version/plot13
+metdir = %(inputdata)s/SPRUCE_data/2024_version_noleap_shared_precip_em1_p06_p07/plot13
 add_co2 = 0
 use_deep_soil_heating = .true.
 soil_heating_target_offset = 4.50
 
 [treatment5]
 name = T6.75
-metdir = %(inputdata)s/SPRUCE_data/2024_version/plot08
+metdir = %(inputdata)s/SPRUCE_data/2024_version_noleap_shared_precip_em1_p06_p07/plot08
 add_co2 = 0
 use_deep_soil_heating = .true.
 soil_heating_target_offset = 6.75
 
 [treatment6]
 name = T9.00
-metdir = %(inputdata)s/SPRUCE_data/2024_version/plot17
+metdir = %(inputdata)s/SPRUCE_data/2024_version_noleap_shared_precip_em1_p06_p07/plot17
 add_co2 = 0
 use_deep_soil_heating = .true.
 soil_heating_target_offset = 9.00

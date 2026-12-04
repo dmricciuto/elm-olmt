@@ -87,12 +87,22 @@ class SpruceAcrotelmSurfaceTests(unittest.TestCase):
         self.assertEqual(updated.PCT_NAT_PFT.values[0, 18, 0], 25.0)
         np.testing.assert_array_equal(updated.PCT_NAT_PFT.values[1:, :, :], pfts[1:, :, :])
 
-    def test_fen_defaults_to_bare_ground(self):
+    def test_fen_defaults_to_all_moss(self):
         pfts = np.zeros((3, 22, 1))
         surface = xr.Dataset(
             {"PCT_NAT_PFT": (("topounit", "natpft", "gridcell"), pfts)}
         )
         site = SimpleNamespace(case_options={})
+        updated = set_first_topounit_bareground(site, surface)
+        self.assertEqual(updated.PCT_NAT_PFT.values[0, 0, 0], 0.0)
+        self.assertEqual(updated.PCT_NAT_PFT.values[0, 18, 0], 100.0)
+
+    def test_fen_can_be_bare_ground(self):
+        pfts = np.zeros((3, 22, 1))
+        surface = xr.Dataset(
+            {"PCT_NAT_PFT": (("topounit", "natpft", "gridcell"), pfts)}
+        )
+        site = SimpleNamespace(case_options={"spruce_fen_moss_fraction": "0"})
         updated = set_first_topounit_bareground(site, surface)
         self.assertEqual(updated.PCT_NAT_PFT.values[0, 0, 0], 100.0)
         self.assertEqual(updated.PCT_NAT_PFT.values[0, 18, 0], 0.0)
