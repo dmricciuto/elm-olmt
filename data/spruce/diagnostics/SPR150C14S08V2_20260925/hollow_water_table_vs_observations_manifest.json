@@ -1,0 +1,24 @@
+{
+  "diagnostic": "SPRUCE treatment hollow water table",
+  "formula": "model_wt_height_m = -ZWT_m + H2OSFC_mm / 1000",
+  "metrics_period": "matched non-ice days only",
+  "bias_definition": "ELM minus observed water-table height",
+  "r_squared_definition": "squared Pearson correlation",
+  "hollow_topounit": 2,
+  "treatments": [
+    "TAMB",
+    "T0.00",
+    "T2.25",
+    "T4.50",
+    "T6.75",
+    "T9.00"
+  ],
+  "h2osfc_available": true,
+  "run_root": "/output/spruce_report_view",
+  "case_prefix": "SPR150C14S08V2_20260925_US-SPR_ICB20TRCNPRDCTCBC",
+  "observation_file": "data/spruce/spruce079/spruce_daily_water_table_processed_20250408.nc",
+  "start_year": 2015,
+  "end_year": 2023,
+  "missing_h2osfc_policy": "error",
+  "soilice_threshold_kg_m2": 0.1
+}

@@ -1,0 +1,8 @@
+column_or_row_name,unit,definition,column_or_row_long_name,data_type,missing_value_code
+Block,N/A,Treatments were replicated in three blocks in separate areas of the S-1 bog,Block,numeric,
+Shade,N/A,"Shade level in which Sphagnum was grown:1, 30% shade cloth; 4, 90% shade cloth. Only S. angustifolium/fallax in hollows was sampled.",Shade,numeric,
+Q,µmol m-2 s-1,PAR level in LICOR chamber at which measurement was made,Q,numeric,
+CO2_flux,µmol g-1 s-1,CO2 exchange rate per gram of Sphagnum. Positive values are photosynthesis; negative values are respiration.,CO2_flux,numeric,
+NPQ,N/A,Non-photosynthetic chloropyhll quenching,NPQ,numeric,
+ETR,µmol s-1,Electron transport rate ,ETR,numeric,
+N,mg g-1 ,Nitrogen concentration,N,numeric,

@@ -1,0 +1,27 @@
+{
+  "diagnostic": "standard SPRUCE treatment diagnostics",
+  "run_root": "/output/spruce_report_view",
+  "case_prefix": "SPR150C14S08V2_20260925_US-SPR_ICB20TRCNPRDCTCBC",
+  "products": {
+    "water_table_plot": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/hollow_water_table_vs_observations.png",
+    "water_table_daily": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/hollow_water_table_vs_observations_daily.csv",
+    "water_table_metrics": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/hollow_water_table_vs_observations_metrics.csv",
+    "water_table_manifest": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/hollow_water_table_vs_observations_manifest.json",
+    "carbon_annual": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/carbon_budget_model_vs_observations_annual.csv",
+    "carbon_response": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/carbon_budget_temperature_response.csv",
+    "carbon_pdf": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/carbon_budget_diagnostics.pdf",
+    "carbon_response_plot": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/carbon_budget_temperature_response.png",
+    "carbon_manifest": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/carbon_budget_manifest.json",
+    "carbon_agnpp_tree_plot": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/carbon_budget_agnpp_tree_timeseries.png",
+    "carbon_agnpp_shrub_plot": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/carbon_budget_agnpp_shrub_timeseries.png",
+    "carbon_bgnpp_woody_plot": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/carbon_budget_bgnpp_woody_timeseries.png",
+    "carbon_npp_moss_plot": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/carbon_budget_npp_moss_timeseries.png",
+    "carbon_hr_plot": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/carbon_budget_hr_timeseries.png",
+    "profile_plot": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/porewater_dom_acetate_ch4_profiles.png",
+    "profile_model": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/porewater_profiles_model.csv",
+    "profile_observations": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/porewater_profiles_observations.csv",
+    "profile_manifest": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/porewater_profiles_manifest.json",
+    "mcfarlane_figure": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/mcfarlane2018/spruce_mcfarlane_profile_comparison.png",
+    "mcfarlane_summary": "/code/elm-olmt/data/spruce/diagnostics/SPR150C14S08V2_20260925/mcfarlane2018/spruce_mcfarlane_profile_summary.csv"
+  }
+}

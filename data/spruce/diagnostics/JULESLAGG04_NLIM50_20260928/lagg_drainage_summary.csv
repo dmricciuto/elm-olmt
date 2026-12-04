@@ -1,0 +1,7 @@
+case,topounit,apr_nov_mean_wth_cm,apr_nov_p10_wth_cm,apr_nov_min_wth_cm,apr_nov_max_wth_cm,maximum_ponding_mm,qdrai_mm_yr,qh2osfc_mm_yr,qover_mm_yr
+Previous +3 m offset,Nominal fen,1.3042336,-1.7022954,-5.353033,6.6955976,66.95605,0.018530617,936.87726,0.0
+Previous +3 m offset,Hollow,-2.5227637,-6.8125725,-10.415404,7.630943,76.34865,0.022773627,0.0,0.0
+Previous +3 m offset,Hummock,-16.464945,-22.027817,-26.298294,1.1990471,39.187206,0.025621448,0.0,0.0
+Shared 0.4 m lagg outlet,Nominal fen,0.95566165,-1.910714,-7.1622996,6.4749227,64.93502,43.879955,834.29626,0.0
+Shared 0.4 m lagg outlet,Hollow,-2.8558507,-7.085596,-12.157891,8.113339,81.40422,55.823334,0.0,0.0
+Shared 0.4 m lagg outlet,Hummock,-16.898293,-22.523638,-27.868309,1.1950002,41.736706,60.356304,0.0,0.0

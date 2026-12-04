@@ -1,0 +1,2450 @@
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'html' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ html--sites--default--files--application--pdf--2021-07--SPRUCE-Plot-Characteristics-Table-20200110.pdf.html.twig
+   ▪️ html--sites--default--files--application--pdf--2021-07.html.twig
+   ▪️ html--sites--default--files--application--pdf.html.twig
+   ▪️ html--sites--default--files--application.html.twig
+   ▪️ html--sites--default--files.html.twig
+   ▪️ html--sites--default.html.twig
+   ▪️ html--sites.html.twig
+   ✅ html.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/layout/html.html.twig' -->
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="utf-8" />
+<noscript><style>form.antibot * :not(.antibot-message) { display: none !important; }</style>
+</noscript><meta name="description" content="An experiment to assess the response of northern peatland ecosystems to increases in temperature and exposures to elevated atmospheric CO2 concentrations." />
+<meta name="geo.placename" content="Marcell Experimental Forest" />
+<meta name="geo.position" content="47.505978, -93.454228" />
+<meta name="geo.region" content="US-MN" />
+<meta name="icbm" content="47.505978, -93.454228" />
+<meta http-equiv="content-language" content="en-US" />
+<link rel="canonical" href="https://mnspruce.ornl.gov/sites/default/files/application/pdf/2021-07/SPRUCE_Plot_Characteristics_Table_20200110.pdf" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "WebPage",
+            "@id": "https://mnspruce.ornl.gov/sites/default/files/application/pdf/2021-07/SPRUCE_Plot_Characteristics_Table_20200110.pdf",
+            "description": "Page not found",
+            "breadcrumb": {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "https://mnspruce.ornl.gov/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Page not found",
+                        "item": "https://mnspruce.ornl.gov/search404"
+                    }
+                ]
+            },
+            "publisher": {
+                "@type": "GovernmentOrganization",
+                "@id": "https://www.ornl.gov/",
+                "name": "Oak Ridge National Laboratory",
+                "url": "https://www.ornl.gov/",
+                "sameAs": [
+                    "https://www.facebook.com/Oak.Ridge.National.Laboratory/",
+                    "https://twitter.com/ORNL",
+                    "https://www.linkedin.com/company/oak-ridge-national-laboratory",
+                    "https://www.instagram.com/oakridgelab",
+                    "https://www.youtube.com/channel/UCmXb5EVu1Zmi02Lcv1LAf4w"
+                ],
+                "logo": {
+                    "@type": "ImageObject",
+                    "representativeOfPage": "False",
+                    "url": "https://www.ornl.gov/themes/custom/ornl/logo.svg",
+                    "width": "300",
+                    "height": "72"
+                }
+            },
+            "isAccessibleForFree": "True",
+            "speakable": {
+                "@type": "SpeakableSpecification",
+                "cssSelector": ".site-page-title"
+            },
+            "inLanguage": "en-US"
+        }
+    ]
+}</script>
+<link rel="icon" href="/themes/custom/spruce/favicon.ico" type="image/vnd.microsoft.icon" />
+
+  <link rel="preload" href="/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-regular-webfont.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-bold-webfont.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-italic-webfont.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="/themes/custom/spruce/fonts/merriweather/Latin-Merriweather-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <title>Page not found | SPRUCE</title>
+  <style id="critical-css">
+/* CRITICAL CSS DEBUG */
+/* FILE NAME SUGGESTIONS:
+	 * themes/custom/spruce/critical/path-sites-default-files-application-pdf-2021-07-SPRUCEPlotCharacteristicsTable20200110pdf.css
+	 * themes/custom/spruce/critical/sites-default-files-application-pdf-2021-07-SPRUCEPlotCharacteristicsTable20200110pdf.css
+	 x themes/custom/spruce/critical/default-critical.css
+*/
+/* BEGIN OUTPUT from themes/custom/spruce/critical/default-critical.css */
+/* Critical Path CSS Generated by Pegasaas Accelerator at https://pegasaas.com/ for https://mnspruce.ornl.gov/publications/authors viewport Desktop - 1920px */
+.hidden{display:none}.usa-collection{margin-bottom:1em;margin-top:1em;line-height:1.5;padding-left:3ch}.usa-collection:last-child{margin-bottom:0}.usa-collection ul{margin-top:.25em}.usa-collection__item{margin-bottom:.25em;max-width:88ex}.usa-collection__item:last-child{margin-bottom:0}html{line-height:1.15;-webkit-text-size-adjust:100%;box-sizing:border-box;font-feature-settings:"kern" 1;font-kerning:normal;font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:100%}body{margin:0}main{display:block}h1{font-size:2em;margin:.67em 0}a{background-color:transparent;color:#005726;text-decoration:underline}strong{font-weight:bolder}img{border-style:none}button,input{font-family:inherit;font-size:100%;line-height:1.15;margin:0}button,input{overflow:visible}button{text-transform:none}[type=submit],button{-webkit-appearance:button}[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0}[type=submit]:-moz-focusring,button:-moz-focusring{outline:1px dotted ButtonText}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}[hidden]{display:none}@font-face{font-family:Source Sans Pro Web;font-style:normal;font-weight:300;font-display:fallback;src:url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-light-webfont.woff2) format("woff2"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-light-webfont.woff) format("woff"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-light-webfont.ttf) format("truetype")}@font-face{font-family:Source Sans Pro Web;font-style:normal;font-weight:400;font-display:fallback;src:url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-regular-webfont.woff2) format("woff2"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-regular-webfont.woff) format("woff"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-regular-webfont.ttf) format("truetype")}@font-face{font-family:Source Sans Pro Web;font-style:normal;font-weight:700;font-display:fallback;src:url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-bold-webfont.woff2) format("woff2"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-bold-webfont.woff) format("woff"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-bold-webfont.ttf) format("truetype")}@font-face{font-family:Source Sans Pro Web;font-style:italic;font-weight:300;font-display:fallback;src:url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-lightitalic-webfont.woff2) format("woff2"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-lightitalic-webfont.woff) format("woff"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-lightitalic-webfont.ttf) format("truetype")}@font-face{font-family:Source Sans Pro Web;font-style:italic;font-weight:400;font-display:fallback;src:url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-italic-webfont.woff2) format("woff2"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-italic-webfont.woff) format("woff"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-italic-webfont.ttf) format("truetype")}@font-face{font-family:Source Sans Pro Web;font-style:italic;font-weight:700;font-display:fallback;src:url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-bolditalic-webfont.woff2) format("woff2"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-bolditalic-webfont.woff) format("woff"),url(https://mnspruce.ornl.gov/themes/custom/spruce/fonts/source-sans-pro/sourcesanspro-bolditalic-webfont.ttf) format("truetype")}*,::after,::before{box-sizing:inherit}a:visited{color:#54278f}body{color:#1b1b1b;background-color:#fff;overflow-x:hidden}.usa-sr-only{position:absolute;left:-999em;right:auto}.usa-button{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:.9;color:#fff;background-color:#007833;-webkit-appearance:none;-moz-appearance:none;appearance:none;border:0;border-radius:.25rem;display:inline-block;font-weight:700;margin-right:.5rem;padding:.75rem 1.25rem;text-align:center;text-decoration:none;width:100%}@media all and (min-width:30em){.usa-button{width:auto}}.usa-button:visited{color:#fff}img{max-width:100%}.usa-input{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:1.3}.usa-input{border-width:1px;border-color:#565c65;border-style:solid;height:2.5rem;width:100%}.usa-input{-webkit-appearance:none;-moz-appearance:none;appearance:none}.usa-input{border-radius:0;color:#1b1b1b;display:block;margin-top:.5rem;max-width:30rem;padding:.5rem}.grid-container{margin-left:auto;margin-right:auto;max-width:64rem;padding-left:1rem;padding-right:1rem}@media all and (min-width:64em){.grid-container{padding-left:2rem;padding-right:2rem}}.grid-row{display:flex;flex-wrap:wrap}.grid-row.grid-gap{margin-left:-.5rem;margin-right:-.5rem}.grid-row.grid-gap>*{padding-left:.5rem;padding-right:.5rem}@media all and (min-width:64em){.grid-row.grid-gap{margin-left:-1rem;margin-right:-1rem}.grid-row.grid-gap>*{padding-left:1rem;padding-right:1rem}}.grid-row.grid-gap-lg{margin-left:-.75rem;margin-right:-.75rem}.grid-row.grid-gap-lg>*{padding-left:.75rem;padding-right:.75rem}[class*=grid-col]{position:relative;width:100%;box-sizing:border-box}.grid-col-auto,.grid-col-fill{flex:0 1 auto;width:auto;max-width:100%}.grid-col-fill{flex:1 1 0%;min-width:1px}@media all and (min-width:40em){.tablet-grid-col-auto{flex:0 1 auto;width:auto;max-width:100%}.tablet-grid-col-6{flex:0 1 auto;width:50%}}@media all and (min-width:64em){.desktop-grid-col-3{flex:0 1 auto;width:25%}.desktop-grid-col-9{flex:0 1 auto;width:75%}}.usa-tag{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:.93rem;color:#fff;text-transform:uppercase;background-color:#565c65;border-radius:2px;margin-right:.25rem;padding:1px .5rem}.usa-accordion>li,.usa-breadcrumb__list>li,.usa-collection__meta>li{margin-bottom:0;max-width:unset}.usa-accordion{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif}.usa-accordion{list-style-type:none;color:#1b1b1b;margin:0;padding:0;width:100%;font-size:1.06rem;line-height:1.5}.usa-accordion__content{background-color:#fff;margin-top:0;overflow:auto;padding:1rem 1.25rem calc(1rem - .25rem)}.usa-accordion__content>:first-child{margin-top:0}.usa-accordion__content>:last-child{margin-bottom:0}.usa-accordion__button{-moz-osx-font-smoothing:inherit;-webkit-font-smoothing:inherit;border:0;border-radius:0;box-shadow:none;padding:0;text-align:left;background-image:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/remove.svg),linear-gradient(transparent,transparent);background-repeat:no-repeat;background-color:#f0f0f0;background-position:right 1.25rem center;background-size:1.5rem;color:#1b1b1b;display:inline-block;font-weight:700;margin:0;padding:1rem 3.5rem 1rem 1.25rem;text-decoration:none;width:100%}.usa-accordion__button:visited{color:#54278f}.usa-accordion__button[aria-expanded=false]{background-image:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/add.svg),linear-gradient(transparent,transparent);background-repeat:no-repeat;background-size:1.5rem}.usa-banner{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:1.5;background-color:#f0f0f0}@media all and (min-width:40em){.usa-banner{font-size:.87rem;padding-bottom:0}}.usa-banner .usa-accordion{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:1.5}.usa-banner__content,.usa-banner__header{color:#1b1b1b}.usa-banner__content{margin-left:auto;margin-right:auto;max-width:64rem;background-color:transparent;font-size:1rem;overflow:hidden;padding:.25rem 1rem 1rem .5rem;width:100%}@media all and (min-width:64em){.usa-banner__content{padding-left:2rem;padding-right:2rem}}@media all and (min-width:40em){.usa-banner__content{padding-bottom:1.5rem;padding-top:1.5rem}}.usa-banner__content p:first-child{margin:0}.usa-banner__guidance{display:flex;align-items:flex-start;max-width:64ex;padding-top:1rem}@media all and (min-width:40em){.usa-banner__guidance{padding-top:0}}.usa-banner__inner{margin-left:auto;margin-right:auto;max-width:64rem;padding-left:1rem;padding-right:1rem;display:flex;flex-wrap:wrap;align-items:flex-start;padding-right:0}@media all and (min-width:64em){.usa-banner__inner{padding-left:2rem;padding-right:2rem}}@media all and (min-width:40em){.usa-banner__inner{align-items:center}}.usa-banner__header{padding-bottom:.5rem;padding-top:.5rem;font-size:.8rem;font-weight:400;min-height:3rem;position:relative}@media all and (min-width:40em){.usa-banner__header{padding-bottom:.25rem;padding-top:.25rem;min-height:0}}.usa-banner__header-text{margin-bottom:0;margin-top:0;font-size:.8rem;line-height:1.1}.usa-banner__header-action{color:#005726;line-height:1.1;margin-bottom:0;margin-top:2px;text-decoration:underline}.usa-banner__header-action::after{background:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/expand_more.svg) no-repeat center/1rem 1rem;display:inline-block;height:1rem;width:1rem;content:"";vertical-align:middle;margin-left:0}@supports ((-webkit-mask:url()) or (mask:url())){.usa-banner__header-action::after{background:0 0;background-color:#005726;-webkit-mask:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/expand_more.svg) no-repeat center/1rem 1rem;mask:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/expand_more.svg) no-repeat center/1rem 1rem}}.usa-banner__header-action:visited{color:#54278f}@media all and (min-width:40em){.usa-banner__header-action{display:none}}.usa-banner__header-flag{float:left;margin-right:.5rem;width:1rem}@media all and (min-width:40em){.usa-banner__header-flag{margin-right:.5rem;padding-top:0}}.usa-banner__button{-moz-osx-font-smoothing:inherit;-webkit-font-smoothing:inherit;background-color:transparent;border:0;border-radius:0;box-shadow:none;font-weight:400;margin:0;text-align:left;left:0;position:absolute;bottom:0;top:0;vertical-align:baseline;color:#005726;display:block;font-size:.8rem;height:auto;line-height:1.1;padding:0;text-decoration:none;width:auto}.usa-banner__button:visited{color:#54278f}@media all and (max-width:39.99em){.usa-banner__button{width:100%}}@media all and (min-width:40em){.usa-banner__button{color:#005726;bottom:auto;left:auto;right:auto;top:auto;display:inline;margin-left:.5rem;position:relative}.usa-banner__button::after{background:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/expand_more.svg) no-repeat center/1rem 1rem;display:inline-block;height:1rem;width:1rem;content:"";vertical-align:middle;margin-left:2px}@supports ((-webkit-mask:url()) or (mask:url())){.usa-banner__button::after{background:0 0;background-color:#005726;-webkit-mask:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/expand_more.svg) no-repeat center/1rem 1rem;mask:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/expand_more.svg) no-repeat center/1rem 1rem}}.usa-banner__button:visited{color:#54278f}.usa-banner__button:after{position:absolute}}.usa-banner__button[aria-expanded=false]{background-image:none}.usa-banner__button-text{position:absolute;left:-999em;right:auto;text-decoration:underline}@media all and (min-width:40em){.usa-banner__button-text{position:static;display:inline}}.usa-banner__icon{width:2.5rem}.usa-breadcrumb{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:1.3;color:#1b1b1b;background-color:#fff;padding-left:0;padding-right:0}@media all and (min-width:30em){.usa-breadcrumb{padding-bottom:1rem;padding-top:1rem}}.usa-breadcrumb__list{margin-bottom:0;margin-top:0;list-style-type:none;padding-left:0;display:block;padding:.25rem;margin:-.25rem}.usa-breadcrumb__list-item{position:absolute;left:-999em;right:auto;display:inline;white-space:nowrap}@media all and (max-width:29.99em){.usa-breadcrumb__list-item{white-space:normal}.usa-breadcrumb__list-item:nth-last-child(2){position:static}.usa-breadcrumb__list-item:nth-last-child(2) .usa-breadcrumb__link{-moz-osx-font-smoothing:inherit;-webkit-font-smoothing:inherit;background-color:transparent;border:0;border-radius:0;box-shadow:none;font-weight:400;margin:0;padding:0;text-align:left;padding-left:calc(2ex + 0px);text-indent:calc((2ex + 0px)*-1);color:#005726;display:inline-block;padding-bottom:1rem;padding-top:1rem}.usa-breadcrumb__list-item:nth-last-child(2) .usa-breadcrumb__link::before{background:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/arrow_back.svg) no-repeat center/2ex 2ex;display:inline-block;height:2ex;width:2ex;content:"";vertical-align:baseline}@supports ((-webkit-mask:url()) or (mask:url())){.usa-breadcrumb__list-item:nth-last-child(2) .usa-breadcrumb__link::before{background:0 0;background-color:#71767a;-webkit-mask:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/arrow_back.svg) no-repeat center/2ex 2ex;mask:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/arrow_back.svg) no-repeat center/2ex 2ex}}.usa-breadcrumb__list-item:nth-last-child(2) .usa-breadcrumb__link:visited{color:#54278f}.usa-breadcrumb__list-item:nth-last-child(2) .usa-breadcrumb__link:before{bottom:-.2em;height:2ex;position:relative}.usa-breadcrumb__list-item:nth-last-child(2) .usa-breadcrumb__link{text-decoration:none}.usa-breadcrumb__list-item:nth-last-child(2) .usa-breadcrumb__link::before{margin-right:0}}@media all and (min-width:30em){.usa-breadcrumb__list-item{position:static}.usa-breadcrumb__list-item:not(:last-child)::after{background:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/navigate_next.svg) no-repeat center/2ex 2ex;display:inline-block;width:2ex;content:"";vertical-align:baseline}@supports ((-webkit-mask:url()) or (mask:url())){.usa-breadcrumb__list-item:not(:last-child)::after{background:0 0;background-color:#71767a;-webkit-mask:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/navigate_next.svg) no-repeat center/2ex 2ex;mask:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/navigate_next.svg) no-repeat center/2ex 2ex}}.usa-breadcrumb__list-item:not(:last-child)::after{bottom:-.2em;margin-left:0;margin-right:0;height:2ex;position:relative}}.usa-breadcrumb__link{color:#005726;display:inline;text-decoration:none}.usa-breadcrumb__link:visited{color:#54278f}@media all and (min-width:30em){.usa-breadcrumb--wrap{line-height:1.4}}.usa-breadcrumb--wrap .usa-breadcrumb__list-item{display:inline-block}.usa-collection{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:1.3;padding-left:0}.usa-collection__item{margin-bottom:0;margin-top:0;list-style-type:none;padding-left:0;align-items:flex-start;border-top-width:1px;border-top-style:solid;display:flex;margin-bottom:1rem;margin-top:1rem;padding-top:1rem}.usa-collection__meta{margin-bottom:0;margin-top:0;list-style-type:none;padding-left:0;margin-top:.25rem}.usa-collection__meta-item{margin-top:.25rem;font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:.93rem;line-height:1.3;display:block;margin-right:.5rem}.usa-collection__meta-item.usa-tag{background-color:#dfe1e2;line-height:.9;padding-bottom:.25rem;padding-top:.25rem;color:#1b1b1b;display:inline-block;margin-top:.25rem}.usa-header{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:1.5;z-index:300}.usa-header::after{clear:both;content:"";display:block}.usa-header a{border-bottom:none}@media all and (min-width:64em){.usa-header .usa-search{float:right}.usa-header [role=search]{float:right;max-width:calc(27ch + 3rem);width:100%}}.usa-header [type=search]{min-width:0}@media all and (min-width:64em){.usa-header+.usa-section,.usa-header+main{border-top:1px solid #dfe1e2}}@media all and (max-width:63.99em){.usa-logo{flex:1 1 0%;font-size:.93rem;line-height:.9;margin-left:1rem}}@media all and (min-width:64em){.usa-logo{margin-top:2rem;margin-bottom:1rem;font-size:1.46rem;line-height:1.1}}.usa-logo a{color:#1b1b1b;text-decoration:none}.usa-logo__text{display:block;font-style:normal;font-weight:700;margin:0}.usa-menu-btn{-moz-osx-font-smoothing:inherit;-webkit-font-smoothing:inherit;border:0;border-radius:0;box-shadow:none;font-weight:400;margin:0;padding:0;flex:0 1 auto;padding-left:.75rem;padding-right:.75rem;background-color:#007833;color:#fff;font-size:.87rem;height:3rem;text-align:center;text-decoration:none;text-transform:uppercase}.usa-nav__primary button:visited{color:#54278f}@media all and (min-width:64em){.usa-menu-btn{display:none}}.usa-menu-btn:visited{color:#fff}.usa-overlay{bottom:0;left:0;right:0;top:0;position:fixed;background:#000;opacity:0;visibility:hidden;z-index:400}@media all and (min-width:64em){.usa-header--extended{padding-top:0}.usa-header--extended .usa-nav__primary-item>.usa-current{position:relative}.usa-header--extended .usa-nav__primary-item>.usa-current::after{background-color:#007833;border-radius:0;content:"";display:block;position:absolute;height:.25rem;left:1rem;right:1rem;bottom:0}.usa-header--extended .usa-logo{font-size:2.13rem;margin:2rem 0 1.5rem;max-width:50%}.usa-header--extended .usa-navbar{margin-left:auto;margin-right:auto;max-width:64rem;padding-left:1rem;padding-right:1rem;display:block;height:auto;overflow:auto}}@media all and (min-width:64em) and (min-width:64em){.usa-header--extended .usa-navbar{padding-left:2rem;padding-right:2rem}}@media all and (min-width:64em){.usa-header--extended .usa-nav{border-top:1px solid #dfe1e2;padding:0;width:100%}.usa-header--extended .usa-nav__inner{margin-left:auto;margin-right:auto;max-width:64rem;padding-left:1rem;padding-right:1rem;position:relative}}@media all and (min-width:64em) and (min-width:64em){.usa-header--extended .usa-nav__inner{padding-left:2rem;padding-right:2rem}}@media all and (min-width:64em){.usa-header--extended .usa-nav__primary{margin-left:-1rem}.usa-header--extended .usa-nav__primary::after{clear:both;content:"";display:block}.usa-header--extended .usa-nav__link{padding-bottom:1rem;padding-top:1rem}}.usa-layout-docs__sidenav{order:2;padding-top:2rem}@media all and (min-width:64em){.usa-layout-docs__sidenav{padding-top:0}.usa-layout-docs__main{order:2}}.usa-media-block__img{flex-shrink:0;margin-right:.5rem}.usa-media-block__body{flex:1 1 0%}.usa-navbar{height:3rem}@media all and (max-width:63.99em){.usa-navbar{align-items:center;border-bottom:1px solid #dfe1e2;display:flex}}@media all and (min-width:64em){.usa-navbar{border-bottom:none;display:inline-block;height:auto}}.usa-nav{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:.9}@media all and (max-width:63.99em){.usa-nav{right:0;bottom:0;top:0;position:fixed;background:#fff;border-right:0;display:none;flex-direction:column;overflow-y:auto;padding:1rem;width:15rem;z-index:500}}@media all and (min-width:64em){.usa-nav{float:right;position:relative}.usa-nav .usa-search{margin-left:1rem}}.usa-nav .usa-accordion{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:.9}@media all and (max-width:63.99em){.usa-nav__primary{margin-bottom:0;margin-top:0;list-style-type:none;padding-left:0;margin-top:1.5rem;order:2}.usa-nav__primary>li{margin-bottom:0;max-width:unset}.usa-nav__primary-item{border-top:1px solid #dfe1e2}.usa-nav__primary a:not(.usa-button){display:block;padding:.5rem 1rem;text-decoration:none}.usa-nav__primary a:not(.usa-button):not(.usa-current){color:#565c65}.usa-nav__primary .usa-current{position:relative;color:#005726;font-weight:700}.usa-nav__primary .usa-current::after{background-color:#005726;border-radius:99rem;content:"";display:block;position:absolute;bottom:.25rem;top:.25rem;width:.25rem;left:.25rem}}@media all and (max-width:63.99em) and (min-width:40em){.usa-nav__primary .usa-current{position:relative}.usa-nav__primary .usa-current::after{background-color:#005726;border-radius:99rem;content:"";display:block;position:absolute;bottom:.25rem;top:.25rem;width:.25rem;left:0}}@media all and (max-width:63.99em){.usa-nav__primary a{padding-bottom:.75rem;padding-top:.75rem}}@media all and (min-width:64em){.usa-nav__primary{display:flex}}.usa-nav__primary .usa-nav__primary-item a{text-decoration:none}.usa-nav__primary>.usa-nav__primary-item{line-height:1.1}@media all and (min-width:64em){.usa-nav__primary>.usa-nav__primary-item{font-size:.93rem;line-height:.9}.usa-nav__primary>.usa-nav__primary-item>a{line-height:.9;padding:1rem;color:#565c65;display:block;font-weight:700}.usa-nav__primary a{padding-bottom:.5rem;padding-top:.5rem}}.usa-nav__primary button{-moz-osx-font-smoothing:inherit;-webkit-font-smoothing:inherit;background-color:transparent;border:0;border-radius:0;box-shadow:none;margin:0;padding:0;text-align:left;color:#565c65;font-weight:400;line-height:1.1;padding:.75rem 1rem;text-decoration:none}@media all and (min-width:64em){.usa-nav__primary button{line-height:.9;padding:1rem;font-size:.93rem;font-weight:700}}.usa-nav__primary button[aria-expanded=false]{background-image:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/add.svg),linear-gradient(transparent,transparent);background-repeat:no-repeat;background-position:right 0 center;background-size:1.25rem}@media all and (min-width:64em){.usa-nav__primary button[aria-expanded=false]{background-image:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons/expand_more.svg),linear-gradient(transparent,transparent);background-repeat:no-repeat;background-size:1rem;background-position:right .75rem top 53%}}@media all and (min-width:64em){.usa-nav__primary .usa-accordion__button span{margin-right:0;padding-right:1rem}}.usa-nav__secondary{margin-top:1rem}@media all and (min-width:64em){.usa-nav__secondary{flex-direction:column;align-items:flex-end;bottom:4rem;display:flex;font-size:.93rem;margin-top:.5rem;min-width:calc(27ch + 3rem);position:absolute;right:2rem}}.usa-nav__secondary .usa-search{margin-top:1rem;width:100%}@media all and (min-width:64em){.usa-nav__secondary .usa-search{margin-left:0;margin-top:.5rem}}.usa-nav__secondary-links{margin-bottom:0;margin-top:0;list-style-type:none;padding-left:0;line-height:1.3;margin-top:1.5rem}@media all and (min-width:64em){.usa-nav__secondary-links{float:right;line-height:.9;margin-bottom:.25rem;margin-top:0}.usa-nav__secondary-links .usa-nav__secondary-item{display:inline;padding-left:.25rem}.usa-nav__secondary-links .usa-nav__secondary-item+.usa-nav__secondary-item::before{color:#dfe1e2;content:"|";padding-right:.25rem}}.usa-nav__secondary-links a{color:#71767a;display:inline-block;font-size:.93rem;text-decoration:none}@media all and (max-width:63.99em){.usa-nav__submenu{list-style-type:none;padding-left:0;margin:0}.usa-nav__submenu>li{margin-bottom:0;max-width:unset}.usa-nav__submenu-item{border-top:1px solid #dfe1e2;font-size:.93rem}}@media all and (max-width:63.99em){.usa-nav__submenu a:not(.usa-button){padding-left:2rem}}@media all and (min-width:64em){.usa-nav__submenu{margin-bottom:0;margin-top:0;list-style-type:none;padding-left:0;background-color:#005726;width:15rem;padding:1rem;position:absolute;z-index:400}}@media all and (min-width:64em){.usa-nav__submenu .usa-nav__submenu-item+*{margin-top:.75rem}.usa-nav__submenu .usa-nav__submenu-item a{color:#fff;padding:0;line-height:1.3}}.usa-sidenav>li,.usa-sidenav__sublist>li{margin-bottom:0;max-width:unset}.usa-nav__close{-moz-osx-font-smoothing:inherit;-webkit-font-smoothing:inherit;text-decoration:underline;background-color:transparent;border:0;border-radius:0;box-shadow:none;font-weight:400;margin:0;padding:0;height:3rem;width:3rem;color:currentColor;flex:none;float:right;margin:-.75rem -1rem 1rem auto;text-align:center}.usa-nav__close:visited{color:#54278f}@media all and (min-width:64em){.usa-nav__close{display:none}}.usa-nav__close img{width:1.5rem}.usa-nav__close+*{clear:both}.usa-search{font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:1.5;position:relative}.usa-search::after{clear:both;content:"";display:block}.usa-search [role=search]{display:flex}.usa-search [type=submit]{background-image:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons-bg/search--white.svg),linear-gradient(transparent,transparent);background-repeat:no-repeat;background-position:center center;background-size:1.5rem;border-bottom-left-radius:0;border-top-left-radius:0;height:2rem;margin:0;padding:0;width:3rem}@media all and (min-width:30em){.usa-search [type=submit]{padding-left:1rem;padding-right:1rem;background-image:none;width:auto}.usa-search--small [type=submit]{background-image:url(https://mnspruce.ornl.gov/themes/custom/spruce/img/usa-icons-bg/search--white.svg),linear-gradient(transparent,transparent);background-repeat:no-repeat;background-position:center center;background-size:1.5rem;width:3rem}}input[type=search]{box-sizing:border-box;-webkit-appearance:none;-moz-appearance:none;appearance:none}[type=search]{padding-bottom:0;padding-top:0;border-bottom-right-radius:0;border-right:none;border-top-right-radius:0;box-sizing:border-box;float:left;font-size:1rem;height:2rem;margin:0}.usa-section{padding-bottom:2rem;padding-top:2rem}@media all and (min-width:40em){.usa-section{padding-bottom:4rem;padding-top:4rem}}.usa-sidenav{margin-bottom:0;margin-top:0;list-style-type:none;padding-left:0;font-family:Source Sans Pro Web,Helvetica Neue,Helvetica,Roboto,Arial,sans-serif;font-size:1.06rem;line-height:1.3;border-bottom:1px solid #dfe1e2}.usa-sidenav__item{border-top:1px solid #dfe1e2}.usa-sidenav a:not(.usa-button){display:block;padding:.5rem 1rem;text-decoration:none}.usa-sidenav a:not(.usa-button):not(.usa-current){color:#565c65}.usa-sidenav .usa-current{position:relative;color:#005726;font-weight:700}.usa-sidenav .usa-current::after{background-color:#005726;border-radius:99rem;content:"";display:block;position:absolute;bottom:.25rem;top:.25rem;width:.25rem;left:.25rem}@media all and (min-width:40em){.usa-sidenav .usa-current{position:relative}.usa-sidenav .usa-current::after{background-color:#005726;border-radius:99rem;content:"";display:block;position:absolute;bottom:.25rem;top:.25rem;width:.25rem;left:0}}.grid-container .usa-sidenav{margin-left:-1rem;margin-right:-1rem}@media all and (min-width:40em){.grid-container .usa-sidenav{margin-left:0;margin-right:0}}.usa-sidenav__sublist{list-style-type:none;padding-left:0;margin:0;font-size:1rem}.usa-sidenav__sublist .usa-current::after{display:none}@media all and (min-width:40em){.usa-sidenav__sublist .usa-current::after{display:none}}.usa-sidenav__sublist a:not(.usa-button){padding-left:2rem}html{line-height:1.6}.margin-bottom-1{margin-bottom:.5rem}.margin-top-2{margin-top:1rem}.margin-left-3{margin-left:1.5rem}.maxw-card{max-width:10rem}.width-full{width:100%}.ornl-banner-section{background-color:#007833}.citeproc-title{font-weight:bolder;font-size:1.2rem;font-style:italic}main a:visited{color:#005726}
+/* END OUTPUT from themes/custom/spruce/critical/default-critical.css */
+</style>
+<link rel="stylesheet" media="print" href="/core/modules/system/css/components/align.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/fieldgroup.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/container-inline.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/clearfix.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/details.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/hidden.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/item-list.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/js.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/nowrap.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/position-container.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/reset-appearance.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/resize.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/system-status-counter.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/system-status-report-counters.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/system-status-report-general-info.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/core/modules/system/css/components/tablesort.module.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?szibct" />
+</noscript><link rel="stylesheet" media="print" href="/themes/custom/spruce/dist/styles.css?szibct" data-onload-media="all" onload="this.onload=null;this.media=this.dataset.onloadMedia" />
+<noscript><link rel="stylesheet" media="all" href="/themes/custom/spruce/dist/styles.css?szibct" />
+</noscript>
+  
+</head>
+<body>
+<a href="#main-content" class="usa-sr-only focusable">
+  Skip to main content
+</a>
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'off_canvas_page_wrapper' -->
+<!-- BEGIN OUTPUT from 'core/modules/system/templates/off-canvas-page-wrapper.html.twig' -->
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'page' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ page--404.html.twig
+   ▪️ page--4xx.html.twig
+   ▪️ page--sites--default--files--application--pdf--2021-07--SPRUCE-Plot-Characteristics-Table-20200110.pdf.html.twig
+   ▪️ page--sites--default--files--application--pdf--2021-07.html.twig
+   ▪️ page--sites--default--files--application--pdf.html.twig
+   ▪️ page--sites--default--files--application.html.twig
+   ▪️ page--sites--default--files.html.twig
+   ▪️ page--sites--default.html.twig
+   ▪️ page--sites.html.twig
+   ✅ page.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/layout/page.html.twig' -->
+  <section class="usa-banner-section">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'government_banner' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/uswds/government-banner.html.twig' -->
+<div class="usa-banner">
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto">
+          <img class="usa-banner__header-flag" src="/themes/custom/spruce/assets/img/us_flag_small.png" alt="U.S. flag">
+        </div>
+        <div class="grid-col-fill tablet-grid-col-auto">
+          <p class="usa-banner__header-text">An official website of the United States government</p>
+          <p class="usa-banner__header-action" aria-hidden="true">Here's how you know</p>
+        </div>
+        <button class="usa-accordion__button usa-banner__button" aria-expanded="false" aria-controls="gov-banner">
+          <span class="usa-banner__button-text">Here's how you know</span>
+        </button>
+      </div>
+    </header>
+    <div class="usa-banner__content usa-accordion__content" id="gov-banner" hidden="">
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet-grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/themes/custom/spruce/assets/img/icon-dot-gov.svg" alt="Dot gov">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>The .gov means it’s official.</strong>
+              <br>
+              Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site.
+            </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet-grid-col-6">
+          <img class="usa-banner__icon usa-media-block__img" src="/themes/custom/spruce/assets/img/icon-https.svg" alt="Https">
+          <div class="usa-media-block__body">
+            <p>
+              <strong>The site is secure.</strong>
+              <br>
+              The <strong>https://</strong> ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/uswds/government-banner.html.twig' -->
+
+
+  </section>
+
+<section class="ornl-banner-section">
+  <div class="grid-container">
+    <a rel="noopener" href="https://www.ornl.gov/" title="Go to Oak Ridge National Laboratory">
+      <img class="margin-top-2 margin-bottom-1 maxw-card usa-media-block__img" src="/themes/custom/spruce/assets/img/ornl-two-line-white.svg" role="img" alt="Oak Ridge National Laboratory logo" aria-hidden="true">
+    </a>
+  </div>
+</section>
+
+
+<div class="usa-overlay"></div>
+
+<header class="usa-header usa-header--extended" id="header">
+
+  
+  
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ region--header.html.twig
+   ▪️ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--header.html.twig' -->
+<div class="region region-header usa-navbar">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--system-branding-block--header.html.twig
+   ▪️ block--system--header.html.twig
+   ▪️ block--header--spruce-branding.html.twig
+   ▪️ block--header.html.twig
+   ▪️ block--spruce-branding.html.twig
+   ✅ block--system-branding-block.html.twig
+   ▪️ block--system.html.twig
+   ▪️ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--system-branding-block.html.twig' -->
+<div class="usa-logo site-logo" id="name">
+
+
+
+  <em class="usa-logo__text">
+        <a href="/" accesskey="1" title="Home" aria-label="Home">
+        SPRUCE
+      </a>
+  
+  
+  </em>
+
+</div>
+<button class="usa-menu-btn">Menu</button>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--system-branding-block.html.twig' -->
+
+
+</div>
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--header.html.twig' -->
+
+
+
+    <nav class="usa-nav" role="navigation">
+            <div class="usa-nav__inner">
+        
+        <button class="usa-nav__close">
+          <img src="/themes/custom/spruce/assets/img/close.svg" alt="close"/>
+        </button>
+
+        
+        
+                      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--primary-menu.html.twig
+   ▪️ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--primary_menu.html.twig' -->
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ block--system-menu-block--primary-menu.html.twig
+   ▪️ block--system-menu-block--main--primary-menu.html.twig
+   ▪️ block--system--main--primary-menu.html.twig
+   ✅ block--system-menu-block--primary-menu.html.twig
+   ▪️ block--system--primary-menu.html.twig
+   ▪️ block--primary-menu--spruce-main-menu.html.twig
+   ▪️ block--primary-menu.html.twig
+   ▪️ block--spruce-main-menu.html.twig
+   ▪️ block--system-menu-block--main.html.twig
+   ▪️ block--system-menu-block.html.twig
+   ▪️ block--system.html.twig
+   ▪️ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--system-menu-block--primary-menu.html.twig' -->
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'menu__main' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ menu--main.html.twig
+   ✅ menu--primary-menu.html.twig
+   ▪️ menu.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/navigation/menu--primary-menu.html.twig' -->
+  
+        
+  
+          <ul class="usa-nav__primary usa-accordion" role="navigation">
+    
+                        
+              <li class="usa-nav__primary-item">
+      
+      
+              
+        
+        <a href="/"  class="usa-nav__link" >
+          <span>Home</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__primary-item">
+      
+              <button class="usa-accordion__button usa-nav__link " aria-expanded="false" aria-controls="basic-nav-section-2">
+          <span>Project</span>
+        </button>
+      
+                
+        
+  
+          <ul id="basic-nav-section-2" class="usa-nav__submenu" hidden="">
+
+          
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/overview"  >
+          <span>Overview</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/science-questions"  >
+          <span>Science Questions</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/documents"  >
+          <span>Documents</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/publications"  >
+          <span>Publications</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/site-description"  >
+          <span>Site Description</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/experimental-design"  >
+          <span>Experimental Design</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/participants"  >
+          <span>Participants</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/virtual-site-tour-video"  >
+          <span>Virtual Site Tour</span>
+        </a>
+              
+              </li>
+      
+    
+          </ul>
+    
+  
+
+      
+              </li>
+      
+                        
+              <li class="usa-nav__primary-item">
+      
+              <button class="usa-accordion__button usa-nav__link " aria-expanded="false" aria-controls="basic-nav-section-3">
+          <span>Media</span>
+        </button>
+      
+                
+        
+  
+          <ul id="basic-nav-section-3" class="usa-nav__submenu" hidden="">
+
+          
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/galleries"  >
+          <span>Galleries</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/spruce-logo"  >
+          <span>SPRUCE Logo</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/phenocam-gallery"  >
+          <span>PhenoCam Gallery</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/spruce-inspired-art"  >
+          <span>SPRUCE Inspired Art</span>
+        </a>
+              
+              </li>
+      
+    
+          </ul>
+    
+  
+
+      
+              </li>
+      
+                        
+              <li class="usa-nav__primary-item">
+      
+      
+              
+        
+        <a href="/news"  class="usa-nav__link" >
+          <span>News</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__primary-item">
+      
+              <button class="usa-accordion__button usa-nav__link " aria-expanded="false" aria-controls="basic-nav-section-5">
+          <span>Data</span>
+        </button>
+      
+                
+        
+  
+          <ul id="basic-nav-section-5" class="usa-nav__submenu" hidden="">
+
+          
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/ess-dive"  >
+          <span>Policies</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/datasets/public"  >
+          <span>Public Datasets</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/datasets/project-only"  >
+          <span>Project Only Datasets</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/datasets"  >
+          <span>Datasets Table</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/s1-bog-elevation-maps"  >
+          <span>Spatial Data</span>
+        </a>
+              
+              </li>
+      
+    
+          </ul>
+    
+  
+
+      
+              </li>
+      
+                        
+              <li class="usa-nav__primary-item">
+      
+              <button class="usa-accordion__button usa-nav__link " aria-expanded="false" aria-controls="basic-nav-section-6">
+          <span>Plots</span>
+        </button>
+      
+                
+        
+  
+          <ul id="basic-nav-section-6" class="usa-nav__submenu" hidden="">
+
+          
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/plots"  >
+          <span>Plots</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/maps-of-spruce-plot-and-enclosure-features"  >
+          <span>Plot Maps</span>
+        </a>
+              
+              </li>
+      
+    
+          </ul>
+    
+  
+
+      
+              </li>
+      
+                        
+              <li class="usa-nav__primary-item">
+      
+              <button class="usa-accordion__button usa-nav__link " aria-expanded="false" aria-controls="basic-nav-section-7">
+          <span>Collaborators</span>
+        </button>
+      
+                
+        
+  
+          <ul id="basic-nav-section-7" class="usa-nav__submenu" hidden="">
+
+          
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/content/opportunities"  >
+          <span>Opportunities</span>
+        </a>
+              
+              </li>
+      
+                        
+              <li class="usa-nav__submenu-item">
+      
+      
+              
+        
+        <a href="/summaries"  >
+          <span>Research Summaries</span>
+        </a>
+              
+              </li>
+      
+    
+          </ul>
+    
+  
+
+      
+              </li>
+      
+                        
+              <li class="usa-nav__primary-item">
+      
+      
+              
+        
+        <a href="/content/site-access"  class="usa-nav__link" >
+          <span>Site Access</span>
+        </a>
+              
+              </li>
+      
+    
+          </ul>
+    
+  
+
+
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/navigation/menu--primary-menu.html.twig' -->
+
+
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--system-menu-block--primary-menu.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--primary_menu.html.twig' -->
+
+
+          
+                      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--secondary-menu.html.twig
+   ▪️ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--secondary_menu.html.twig' -->
+<div class="usa-nav__secondary">
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ block--system-menu-block--secondary-menu.html.twig
+   ▪️ block--user-account-menu.html.twig
+   ▪️ block--menu-block--account--secondary-menu.html.twig
+   ▪️ block--secondary-menu--user-account-menu.html.twig
+   ▪️ block--secondary-menu.html.twig
+   ▪️ block--menu-block--secondary-menu.html.twig
+   ▪️ block--menu-block--account.html.twig
+   ▪️ block--menu-block.html.twig
+   ▪️ block--system-menu-block.html.twig
+   ▪️ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--system-menu-block--secondary-menu.html.twig' -->
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'menu' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ menu--secondary-menu.html.twig
+   ✅ menu--secondary-menu.html.twig
+   ▪️ menu--account.html.twig
+   ▪️ menu.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/navigation/menu--secondary-menu.html.twig' -->
+
+    
+    <ul class="usa-nav__secondary-links">
+
+      
+                                
+                <li class="usa-nav__secondary-item">
+          <a  href="/contact">
+            Contact
+          </a>
+        </li>
+                                
+                <li class="usa-nav__secondary-item">
+          <a  href="/user/login">
+            Log in
+          </a>
+        </li>
+      
+    </ul>
+  
+
+
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/navigation/menu--secondary-menu.html.twig' -->
+
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--system-menu-block--secondary-menu.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--search-form-block--secondary-menu.html.twig
+   ▪️ block--search--secondary-menu.html.twig
+   ▪️ block--secondary-menu--spruce-search.html.twig
+   ▪️ block--secondary-menu.html.twig
+   ▪️ block--spruce-search.html.twig
+   ✅ block--search-form-block.html.twig
+   ▪️ block--search.html.twig
+   ▪️ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--search-form-block.html.twig' -->
+<form class="usa-search usa-search--small" action="/search/node" method="get" id="search-block-form" accept-charset="UTF-8">
+  <label class="usa-sr-only" for="extended-search-field-small"> Search </label>
+  <div role="search">
+    
+    <input class="usa-input" id="extended-search-field-small" type="search" placeholder="Search" name="keys" />
+    <button class="usa-button" type="submit">
+      <span class="usa-sr-only">Search</span>
+    </button>
+  </div>
+</form>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--search-form-block.html.twig' -->
+
+
+</div>
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--secondary_menu.html.twig' -->
+
+
+          
+          
+              </div>
+          </nav>
+
+    
+</header>
+
+
+
+<main class="main-content usa-layout-docs usa-section " role="main">
+  <a id="main-content" tabindex="-1"></a>
+  <div class="grid-container">
+
+    
+              <div class="width-full">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ region--highlighted.html.twig
+   ▪️ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--highlighted.html.twig' -->
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--system-messages-block--highlighted.html.twig
+   ▪️ block--system--highlighted.html.twig
+   ▪️ block--highlighted--spruce-messages.html.twig
+   ▪️ block--highlighted.html.twig
+   ▪️ block--spruce-messages.html.twig
+   ✅ block--system-messages-block.html.twig
+   ▪️ block--system.html.twig
+   ▪️ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'core/modules/system/templates/block--system-messages-block.html.twig' -->
+<div data-drupal-messages-fallback class="hidden"></div>
+
+<!-- END OUTPUT from 'core/modules/system/templates/block--system-messages-block.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--highlighted.html.twig' -->
+
+
+        </div>
+      
+              <div class="grid-row">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--breadcrumb.html.twig
+   ✅ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/layout/region.html.twig' -->
+  <div>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--system-breadcrumb-block--breadcrumb.html.twig
+   ▪️ block--system--breadcrumb.html.twig
+   ▪️ block--breadcrumb--spruce-breadcrumbs.html.twig
+   ▪️ block--breadcrumb.html.twig
+   ▪️ block--spruce-breadcrumbs.html.twig
+   ▪️ block--system-breadcrumb-block.html.twig
+   ▪️ block--system.html.twig
+   ✅ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block.html.twig' -->
+<div id="block-spruce-breadcrumbs" class="block block-system block-system-breadcrumb-block">
+  
+    
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'breadcrumb' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/navigation/breadcrumb.html.twig' -->
+    <nav role="navigation" aria-labelledby="breadcrumbs" class="usa-breadcrumb usa-breadcrumb--wrap">
+        <h2 id="breadcrumbs" class="usa-sr-only">Breadcrumbs</h2>
+        <ol class="usa-breadcrumb__list">
+                            <li class="usa-breadcrumb__list-item">
+                                            <a href="/" class="usa-breadcrumb__link">Home</a>
+                                    </li>
+                            <li class="usa-breadcrumb__list-item">
+                                            Page not found
+                                    </li>
+                    </ol>
+    </nav>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/navigation/breadcrumb.html.twig' -->
+
+
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/layout/region.html.twig' -->
+
+
+        </div>
+      
+                    <div class="grid-row ">
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ region--help.html.twig
+   ▪️ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--help.html.twig' -->
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--help.html.twig' -->
+
+
+        </div>
+      
+    
+    <div class="grid-row grid-gap">
+      
+      <div class="usa-layout-docs__main desktop-grid-col-fill">
+        
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ region--content.html.twig
+   ▪️ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--content.html.twig' -->
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--page-title-block--content.html.twig
+   ▪️ block--core--content.html.twig
+   ▪️ block--content--spruce-page-title.html.twig
+   ▪️ block--content.html.twig
+   ▪️ block--spruce-page-title.html.twig
+   ✅ block--page-title-block.html.twig
+   ▪️ block--core.html.twig
+   ▪️ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/block/block--page-title-block.html.twig' -->
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'page_title' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/content/page-title.html.twig' -->
+
+  <h1 class="site-page-title">Page not found</h1>
+
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/content/page-title.html.twig' -->
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/block/block--page-title-block.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--system-main-block--content.html.twig
+   ▪️ block--system--content.html.twig
+   ▪️ block--content--spruce-content.html.twig
+   ▪️ block--content.html.twig
+   ▪️ block--spruce-content.html.twig
+   ▪️ block--system-main-block.html.twig
+   ▪️ block--system.html.twig
+   ✅ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block.html.twig' -->
+<div id="block-spruce-content" class="block block-system block-system-main-block">
+  
+    
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form--search-form.html.twig
+   ▪️ form--search-form.html.twig
+   ▪️ form--search-form.html.twig
+   ✅ form.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form.html.twig' -->
+<form class="search-form usa-form usa-form--large" data-drupal-selector="search-form" action="/sites/default/files/application/pdf/2021-07/SPRUCE_Plot_Characteristics_Table_20200110.pdf" method="post" id="search-form" accept-charset="UTF-8">
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'container' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ container--has-parent.html.twig
+   ▪️ container--has-parent.html.twig
+   ✅ container.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/container.html.twig' -->
+<div class="container-inline js-form-wrapper form-wrapper" data-drupal-selector="edit-basic" id="edit-basic">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--search.html.twig
+   ▪️ form-element--edit-keys.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-search js-form-type-search form-item-keys js-form-item-keys">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-keys" class="usa-label control-label">Enter your keywords</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__search' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--search.html.twig
+   ▪️ input--edit-keys.html.twig
+   ✅ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+  <input data-drupal-selector="edit-keys" type="search" id="edit-keys" name="keys" value="sites default files application pdf 2021 07 SPRUCE Plot Characteristics Table 20200110 pdf" size="30" maxlength="255" class="form-search usa-input" />
+
+
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__submit' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--submit.html.twig
+   ✅ input--submit.html.twig
+   ▪️ input--edit-submit.html.twig
+   ▪️ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/input/input--submit.html.twig' -->
+
+
+  <input data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="Search" class="button js-form-submit form-submit usa-button" />
+
+
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/input/input--submit.html.twig' -->
+
+</div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/container.html.twig' -->
+
+<a href="/search/node/help" class="search-help-link" data-drupal-selector="edit-help-link" id="edit-help-link">About searching</a>
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'details' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/form/details.html.twig' -->
+<ul class="usa-accordion usa-accordion--bordered">
+    <li>    <button type="button" aria-controls="edit-advanced-content" role="button" aria-controls="edit-advanced" aria-expanded="false" class="usa-accordion-button usa-accordion__button">Advanced search</button>    <div id="edit-advanced-content" class="usa-accordion__content usa-prose">
+      
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'fieldset' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/fieldset.html.twig' -->
+<fieldset data-drupal-selector="edit-keywords-fieldset" id="edit-keywords-fieldset" class="js-form-item form-item js-form-wrapper form-wrapper">
+      <legend class="usa-legend">
+    <span class="fieldset-legend">Keywords</span>
+  </legend>
+  <div class="fieldset-wrapper">
+            
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--textfield.html.twig
+   ▪️ form-element--edit-or.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-textfield js-form-type-textfield form-item-or js-form-item-or">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-or" class="usa-label control-label">Containing any of the words</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__textfield' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--textfield.html.twig
+   ▪️ input--edit-or.html.twig
+   ✅ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+  <input data-drupal-selector="edit-or" type="text" id="edit-or" name="or" value="" size="30" maxlength="255" class="form-text usa-input" />
+
+
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--textfield.html.twig
+   ▪️ form-element--edit-phrase.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-textfield js-form-type-textfield form-item-phrase js-form-item-phrase">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-phrase" class="usa-label control-label">Containing the phrase</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__textfield' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--textfield.html.twig
+   ▪️ input--edit-phrase.html.twig
+   ✅ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+  <input data-drupal-selector="edit-phrase" type="text" id="edit-phrase" name="phrase" value="" size="30" maxlength="255" class="form-text usa-input" />
+
+
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--textfield.html.twig
+   ▪️ form-element--edit-negative.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-textfield js-form-type-textfield form-item-negative js-form-item-negative">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-negative" class="usa-label control-label">Containing none of the words</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__textfield' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--textfield.html.twig
+   ▪️ input--edit-negative.html.twig
+   ✅ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+  <input data-drupal-selector="edit-negative" type="text" id="edit-negative" name="negative" value="" size="30" maxlength="255" class="form-text usa-input" />
+
+
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+          </div>
+</fieldset>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/fieldset.html.twig' -->
+
+<div class="criterion"></div>
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'fieldset' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/fieldset.html.twig' -->
+<fieldset data-drupal-selector="edit-types-fieldset" id="edit-types-fieldset" class="js-form-item form-item js-form-wrapper form-wrapper">
+      <legend class="usa-legend">
+    <span class="fieldset-legend">Types</span>
+  </legend>
+  <div class="fieldset-wrapper">
+            <div class="criterion">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'fieldset' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/fieldset.html.twig' -->
+<fieldset data-drupal-selector="edit-type" id="edit-type--wrapper" class="fieldgroup form-composite js-form-item form-item js-form-wrapper form-wrapper">
+      <legend class="usa-legend">
+    <span class="fieldset-legend">Only of the type(s)</span>
+  </legend>
+  <div class="fieldset-wrapper">
+            
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'checkboxes' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/input/checkboxes.html.twig' -->
+<div id="edit-type" class="form-checkboxes usa-form-group">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-alert.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-alert js-form-item-type-alert checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-alert.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-alert" type="checkbox" id="edit-type-alert" name="type[alert]" value="alert" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-alert" class="usa-checkbox__label control-label option">Alert</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-dataset.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-dataset js-form-item-type-dataset checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-dataset.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-dataset" type="checkbox" id="edit-type-dataset" name="type[dataset]" value="dataset" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-dataset" class="usa-checkbox__label control-label option">Dataset</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-dir-listing.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-dir-listing js-form-item-type-dir-listing checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-dir-listing.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-dir-listing" type="checkbox" id="edit-type-dir-listing" name="type[dir_listing]" value="dir_listing" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-dir-listing" class="usa-checkbox__label control-label option">Directory</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-gallery.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-gallery js-form-item-type-gallery checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-gallery.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-gallery" type="checkbox" id="edit-type-gallery" name="type[gallery]" value="gallery" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-gallery" class="usa-checkbox__label control-label option">Gallery</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-meeting.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-meeting js-form-item-type-meeting checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-meeting.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-meeting" type="checkbox" id="edit-type-meeting" name="type[meeting]" value="meeting" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-meeting" class="usa-checkbox__label control-label option">Meeting</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-news-item.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-news-item js-form-item-type-news-item checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-news-item.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-news-item" type="checkbox" id="edit-type-news-item" name="type[news_item]" value="news_item" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-news-item" class="usa-checkbox__label control-label option">News Item</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-page.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-page js-form-item-type-page checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-page.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-page" type="checkbox" id="edit-type-page" name="type[page]" value="page" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-page" class="usa-checkbox__label control-label option">Flexible Page</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-participant.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-participant js-form-item-type-participant checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-participant.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-participant" type="checkbox" id="edit-type-participant" name="type[participant]" value="participant" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-participant" class="usa-checkbox__label control-label option">Participant</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-plot.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-plot js-form-item-type-plot checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-plot.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-plot" type="checkbox" id="edit-type-plot" name="type[plot]" value="plot" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-plot" class="usa-checkbox__label control-label option">Plot</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-research-summary.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-research-summary js-form-item-type-research-summary checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-research-summary.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-research-summary" type="checkbox" id="edit-type-research-summary" name="type[research_summary]" value="research_summary" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-research-summary" class="usa-checkbox__label control-label option">Research Summary</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-site.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-site js-form-item-type-site checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-site.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-site" type="checkbox" id="edit-type-site" name="type[site]" value="site" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-site" class="usa-checkbox__label control-label option">Related Website</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-type-slideshow.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-type-slideshow js-form-item-type-slideshow checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-type-slideshow.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-type-slideshow" type="checkbox" id="edit-type-slideshow" name="type[slideshow]" value="slideshow" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-type-slideshow" class="usa-checkbox__label control-label option">Slideshow</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+</div>
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/input/checkboxes.html.twig' -->
+
+
+          </div>
+</fieldset>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/fieldset.html.twig' -->
+
+</div>
+          </div>
+</fieldset>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/fieldset.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'fieldset' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/fieldset.html.twig' -->
+<fieldset data-drupal-selector="edit-lang-fieldset" id="edit-lang-fieldset" class="js-form-item form-item js-form-wrapper form-wrapper">
+      <legend class="usa-legend">
+    <span class="fieldset-legend">Languages</span>
+  </legend>
+  <div class="fieldset-wrapper">
+            <div class="criterion">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'fieldset' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/fieldset.html.twig' -->
+<fieldset data-drupal-selector="edit-language" id="edit-language--wrapper" class="fieldgroup form-composite js-form-item form-item js-form-wrapper form-wrapper">
+      <legend class="usa-legend">
+    <span class="fieldset-legend">Languages</span>
+  </legend>
+  <div class="fieldset-wrapper">
+            
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'checkboxes' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/input/checkboxes.html.twig' -->
+<div id="edit-language" class="form-checkboxes usa-form-group">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-language-en.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-language-en js-form-item-language-en checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-language-en.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-language-en" type="checkbox" id="edit-language-en" name="language[en]" value="en" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-language-en" class="usa-checkbox__label control-label option">English</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-language-und.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-language-und js-form-item-language-und checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-language-und.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-language-und" type="checkbox" id="edit-language-und" name="language[und]" value="und" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-language-und" class="usa-checkbox__label control-label option">- Not specified -</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ form-element--checkbox.html.twig
+   ▪️ form-element--edit-language-zxx.html.twig
+   ✅ form-element.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+<div class="form-item usa-label js-form-item form-type-checkbox js-form-type-checkbox form-item-language-zxx js-form-item-language-zxx checkbox">
+  
+  
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__checkbox' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--checkbox.html.twig
+   ✅ input--checkbox.html.twig
+   ▪️ input--edit-language-zxx.html.twig
+   ▪️ input.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+<input data-drupal-selector="edit-language-zxx" type="checkbox" id="edit-language-zxx" name="language[zxx]" value="zxx" class="form-checkbox usa-checkbox__input usa-checkbox__input--tile" />
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/input--checkbox.html.twig' -->
+
+
+
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element_label' -->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+<label for="edit-language-zxx" class="usa-checkbox__label control-label option">- Not applicable -</label>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element-label.html.twig' -->
+
+
+  
+  
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form-element.html.twig' -->
+
+</div>
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/input/checkboxes.html.twig' -->
+
+
+          </div>
+</fieldset>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/fieldset.html.twig' -->
+
+</div>
+          </div>
+</fieldset>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/input/fieldset.html.twig' -->
+
+<div class="action">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__submit' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ input--submit.html.twig
+   ✅ input--submit.html.twig
+   ▪️ input--edit-submit--2.html.twig
+   ▪️ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/input/input--submit.html.twig' -->
+
+
+  <input data-drupal-selector="edit-submit" type="submit" id="edit-submit--2" name="op" value="Advanced search" class="button js-form-submit form-submit usa-button" />
+
+
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/input/input--submit.html.twig' -->
+
+</div>
+      
+    </div>
+  </li>
+</ul><!-- USWDS fieldset end -->
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/form/details.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__hidden' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--hidden.html.twig
+   ▪️ input--form-yukkDAUC3VTB0DOYyFmTPRaByfnDeKebYez5fSIZ11w.html.twig
+   ✅ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+  <input autocomplete="off" data-drupal-selector="form-yukkdauc3vtb0doyyfmtprabyfndekebyez5fsiz11w" type="hidden" name="form_build_id" value="form-yukkDAUC3VTB0DOYyFmTPRaByfnDeKebYez5fSIZ11w" class="usa-input" />
+
+
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__hidden' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--hidden.html.twig
+   ▪️ input--edit-search-form.html.twig
+   ✅ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+  <input data-drupal-selector="edit-search-form" type="hidden" name="form_id" value="search_form" class="usa-input" />
+
+
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/input/input.html.twig' -->
+
+
+</form>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/form/form.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'item_list__search_results' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ item-list--search-results.html.twig
+   ✅ item-list--search-results.html.twig
+   ▪️ item-list.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/misc/item-list--search-results.html.twig' -->
+<div class="item-list"><h3>Your search yielded no results.</h3></div>
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/misc/item-list--search-results.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'pager' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/navigation/pager.html.twig' -->
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/navigation/pager.html.twig' -->
+
+
+  </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--content.html.twig' -->
+
+
+      </div>
+          </div>
+  </div>
+</main>
+
+<footer class="usa-footer usa-footer--slim" role="contentinfo">
+
+      <div class="usa-footer__primary-section">
+
+      <div class="usa-footer__primary-content">
+                <div class="grid-container">
+          <div class="grid-row grid-gap">
+            
+                          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--footer-menu.html.twig
+   ▪️ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--footer_menu.html.twig' -->
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ block--system-menu-block--footer-menu.html.twig
+   ▪️ block--system-menu-block--main--footer-menu.html.twig
+   ▪️ block--system--main--footer-menu.html.twig
+   ✅ block--system-menu-block--footer-menu.html.twig
+   ▪️ block--system--footer-menu.html.twig
+   ▪️ block--footer-menu--footer-main-navigation.html.twig
+   ▪️ block--footer-menu.html.twig
+   ▪️ block--footer-main-navigation.html.twig
+   ▪️ block--system-menu-block--main.html.twig
+   ▪️ block--system-menu-block.html.twig
+   ▪️ block--system.html.twig
+   ▪️ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--system-menu-block--footer-menu.html.twig' -->
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'menu__main' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ menu--main.html.twig
+   ✅ menu--footer-menu.html.twig
+   ▪️ menu.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/navigation/menu--footer-menu.html.twig' -->
+    
+                      <nav class="usa-footer__nav">
+    
+    
+          <ul class="add-list-reset grid-row grid-gap flex-justify">
+    
+                        
+              <li class="mobile-lg-grid-col-6 desktop-grid-col-auto usa-footer__primary-content">
+          <a  class="usa-footer__primary-link" href="/">Home</a>
+        </li>
+                              
+              <li class="mobile-lg-grid-col-6 desktop-grid-col-auto usa-footer__primary-content">
+          <a  class="usa-footer__primary-link" href="/overview">Project</a>
+        </li>
+                              
+              <li class="mobile-lg-grid-col-6 desktop-grid-col-auto usa-footer__primary-content">
+          <a  class="usa-footer__primary-link" href="/galleries">Media</a>
+        </li>
+                              
+              <li class="mobile-lg-grid-col-6 desktop-grid-col-auto usa-footer__primary-content">
+          <a  class="usa-footer__primary-link" href="/news">News</a>
+        </li>
+                              
+              <li class="mobile-lg-grid-col-6 desktop-grid-col-auto usa-footer__primary-content">
+          <a  class="usa-footer__primary-link" href="/content/ess-dive">Data</a>
+        </li>
+                              
+              <li class="mobile-lg-grid-col-6 desktop-grid-col-auto usa-footer__primary-content">
+          <a  class="usa-footer__primary-link" href="/plots">Plots</a>
+        </li>
+                              
+              <li class="mobile-lg-grid-col-6 desktop-grid-col-auto usa-footer__primary-content">
+          <a  class="usa-footer__primary-link" href="/content/opportunities">Collaborators</a>
+        </li>
+                              
+              <li class="mobile-lg-grid-col-6 desktop-grid-col-auto usa-footer__primary-content">
+          <a  class="usa-footer__primary-link" href="/content/site-access">Site Access</a>
+        </li>
+          
+              </nav>
+    
+    
+          </ul>
+    
+  
+
+
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/navigation/menu--footer-menu.html.twig' -->
+
+
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--system-menu-block--footer-menu.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/layout/region--footer_menu.html.twig' -->
+
+
+            
+            
+                      </div>
+        </div>
+        
+              </div>
+
+    </div>
+  
+  <div class="bg-primary">
+  <div class="grid-container">
+    <div class="grid-row flex-justify-center">
+      <p class="margin-y-205 text-white">
+        <a rel="noopener" href="https://www.ornl.gov/" target="_blank" class="text-bold text-white hover-text-base-lighter text-no-underline">Oak Ridge National Laboratory</a> is managed by
+        <a rel="noopener" href="https://www.ut-battelle.org/" target="_blank" class="text-bold text-white hover-text-base-lighter text-no-underline">UT-Battelle LLC</a> for the
+        <a rel="noopener" href="https://energy.gov/" target="_blank" class="text-bold text-white hover-text-base-lighter text-no-underline">US Department of Energy</a>
+      </p>
+    </div>
+  </div>
+</div>
+<div class="usa-footer__secondary-section">
+  <div class="grid-container">
+    <div class="grid-row grid-gap">
+      <div class="usa-footer__logo grid-row mobile-lg-grid-col-6 mobile-lg-grid-gap-2">
+        <div class="mobile-lg-grid-col-auto"><img class="minw-15" src="/themes/custom/spruce/images/ut-battelle.png" alt="UT-Battelle LLC logo" /></div>
+        <div class="mobile-lg-grid-col-auto">
+          <p class="usa-footer__logo-heading"><a rel="noopener" href="https://ut-battelle.org/" target="_blank" class="text-no-underline">UT-Battelle LLC</a></p>
+        </div>
+      </div>
+      <div class="usa-footer__contact-links mobile-lg-grid-col-6">
+        <div class="usa-footer__social-links grid-row grid-gap-1">
+          <div class="grid-col-auto">
+            <a class="usa-social-link usa-social-link--facebook" href="https://www.facebook.com/Oak.Ridge.National.Laboratory/">
+              <span>Facebook</span>
+            </a>
+          </div>
+          <div class="grid-col-auto">
+            <a class="usa-social-link usa-social-link--twitter" href="https://twitter.com/ORNL">
+              <span>Twitter</span>
+            </a>
+          </div>
+          <div class="grid-col-auto">
+            <a class="usa-social-link usa-social-link--youtube" href="https://www.youtube.com/channel/UCmXb5EVu1Zmi02Lcv1LAf4w">
+              <span>YouTube</span>
+            </a>
+          </div>
+          <div class="grid-col-auto">
+            <a class="usa-social-link usa-social-link--instagram" href="https://www.instagram.com/oakridgelab">
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+        <h3 class="usa-footer__contact-heading"><a rel="noopener" href="https://www.ornl.gov/" target="_blank" class="text-no-underline">Oak Ridge National Laboratory</a></h3>
+        <address class="usa-footer__address">
+          <div class="usa-footer__contact-info grid-row grid-gap">
+            <div class="grid-col-auto"><a href="tel:1-865-576-7658">(865) 576-7658</a></div>
+            <div class="grid-col-auto"><a href="mailto:info@ornl.gov">info@ornl.gov</a></div>
+          </div>
+        </address>
+      </div>
+    </div>
+  </div>
+</div>
+
+</footer>
+<div class="usa-identifier">
+    <section class="usa-identifier__section usa-identifier__section--masthead">
+        <div class="usa-identifier__container">
+            <div class="usa-identifier__logos">
+                <a rel="noopener" href="https://www.energy.gov/science/office-science" class="usa-identifier__logo">
+                    <img width="202" height="201" class="usa-identifier__logo-img" src="/themes/custom/spruce/images/doe-logo.png" alt="U.S. Department of Energy logo" />
+                </a>
+                <a rel="noopener" href="http://www.fs.fed.us" class="usa-identifier__logo">
+                    <img width="280" height="289" class="usa-identifier__logo-img" src="/themes/custom/spruce/images/forestService.png" alt="USDA Forest Service logo" />
+                </a>
+            </div>
+            <div class="usa-identifier__identity">
+                <p class="usa-identifier__identity-domain">mnspruce.ornl.gov</p>
+                <p class="usa-identifier__identity-disclaimer">
+                    An official website of the <a rel="noopener" href="https://energy.gov/" target="_blank">U.S. Department of Energy</a> and the <a rel="noopener" href="http://www.fs.fed.us/" target="_blank">USDA Forest Service</a>
+                </p>
+            </div>
+        </div>
+    </section>
+    <nav class="usa-identifier__section usa-identifier__section--required-links">
+        <div class="usa-identifier__container">
+            <ul class="usa-identifier__required-links-list">
+                <li class="usa-identifier__required-links-item"><a rel="noopener" href="https://www.ornl.gov/ornl/contact-us/Security--Privacy-Notice" class="usa-identifier__required-link">Privacy Policy</a></li>
+                <li class="usa-identifier__required-links-item"><a rel="noopener" href="https://www.ornl.gov/content/accessibility" class="usa-identifier__required-link">Accessibility/508</a></li>
+                <li class="usa-identifier__required-links-item">
+                    <a rel="noopener" href="https://www.ornl.gov/content/notice-nondiscrimination-and-accessibility-requirements" class="usa-identifier__required-link">Nondiscrimination/1557</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <section class="usa-identifier__section usa-identifier__section--usagov">
+        <div class="usa-identifier__container">
+            <div class="usa-identifier__usagov-description">Looking for U.S. government information and services?</div>
+            <a rel="noopener" class="usa-link" href="https://www.usa.gov/">Visit USA.gov</a>
+        </div>
+    </section>
+</div>
+  <section>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--footer-secondary.html.twig
+   ✅ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'themes/contrib/uswds_base/templates/layout/region.html.twig' -->
+  <div>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--system-branding-block--footer-secondary.html.twig
+   ▪️ block--system--footer-secondary.html.twig
+   ▪️ block--footer-secondary--spruce-footer-secondary-branding.html.twig
+   ▪️ block--footer-secondary.html.twig
+   ✅ block--spruce-footer-secondary-branding.html.twig
+   ▪️ block--system-branding-block.html.twig
+   ▪️ block--system.html.twig
+   ▪️ block.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--spruce-footer-secondary-branding.html.twig' -->
+<div class="grid-container spruce-banner tablet-display-block display-none">
+  <div class="spruce-banner tablet-display-block display-none">
+    <div class="position-relative grid-row flex-align-center flex-justify-center">
+      <img src="/themes/custom/spruce/images/abstractGreen.png" class="width-viewport" role="presentation" width="980" />
+      <div class="width-45 position-absolute">
+        <div class="display-grid grid-areas-6 align-center gap-10" id="logo">
+          <div class="area-logo site-logo">
+            <img width="800" src="/themes/custom/spruce/images/logo.png" alt="SPRUCE Logo" class="border-05 border-primary radius-logo" />
+          </div>
+          <div class="area-text text-primary display-flex flex-column">
+            <div class="line-height-serif-2 font-serif-xs desktop-font-serif-lg">Spruce and Peatland Responses Under Changing Environments</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/block/block--spruce-footer-secondary-branding.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'themes/contrib/uswds_base/templates/layout/region.html.twig' -->
+
+
+  </section>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/layout/page.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'core/modules/system/templates/off-canvas-page-wrapper.html.twig' -->
+
+
+
+<script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true},"user":{"uid":0,"permissionsHash":"e681cbaa9dfa1a0c444c59a2681022c94289a18f05d7bcf07dcf674f61b02b28"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.4.7"></script>
+<script src="/core/misc/drupal.js?v=10.4.7"></script>
+<script src="/core/misc/drupal.init.js?v=10.4.7"></script>
+<script src="/core/misc/debounce.js?v=10.4.7"></script>
+<script src="/core/misc/form.js?v=10.4.7"></script>
+<script src="/core/misc/details-summarized-content.js?v=10.4.7"></script>
+<script src="/core/misc/details-aria.js?v=10.4.7"></script>
+<script src="/core/misc/details.js?v=10.4.7"></script>
+<script src="/themes/custom/spruce/assets/js/uswds.min.js?v=10.4.7"></script>
+<script src="/themes/custom/spruce/js/siteimprove.js?v=10.4.7"></script>
+<script src="/modules/contrib/uswds_ckeditor_integration/js/aftermarket/uswds_accordion.js?szibct"></script>
+
+</body>
+</html>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/spruce/templates/layout/html.html.twig' -->
+

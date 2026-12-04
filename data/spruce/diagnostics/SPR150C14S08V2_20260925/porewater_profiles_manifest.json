@@ -1,0 +1,17 @@
+{
+  "diagnostic": "SPRUCE porewater DOM, acetate, and methane profiles",
+  "model_area_basis": "hummock+hollow area; fen excluded",
+  "model_period": {
+    "start_year": 2019,
+    "end_year": 2023
+  },
+  "model_day_of_year_window": [
+    121,
+    260
+  ],
+  "observation_year": 2013,
+  "acetate_conversion": "MM_ACETATE_C_SAT / liquid_water_fraction / (2 * 12.011 g C mol-1); mol m-3 = mmol L-1",
+  "run_root": "/output/spruce_report_view",
+  "case_prefix": "SPR150C14S08V2_20260925_US-SPR_ICB20TRCNPRDCTCBC",
+  "observation_directory": "data/spruce/porewater_profiles"
+}

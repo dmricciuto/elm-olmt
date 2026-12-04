@@ -1,0 +1,241 @@
+metric,metric_label,case,case_label,warming_C,year,model_gC_m2_yr,model_days,obs,obs_err
+agnpp_shrub,Shrub aboveground NPP,T0.00,T0,0.0,2016,22.93556422592082,365,55.3,8.295
+agnpp_shrub,Shrub aboveground NPP,T0.00,T0,0.0,2017,23.50973298648387,365,142.5,21.375
+agnpp_shrub,Shrub aboveground NPP,T0.00,T0,0.0,2018,23.928040516373635,365,97.6,14.64
+agnpp_shrub,Shrub aboveground NPP,T0.00,T0,0.0,2019,22.18908324748736,365,44.4987,6.6748
+agnpp_shrub,Shrub aboveground NPP,T0.00,T0,0.0,2020,23.013504715421732,365,81.2843,12.1927
+agnpp_shrub,Shrub aboveground NPP,T0.00,T0,0.0,2021,24.96439364176331,365,118.07,17.7105
+agnpp_shrub,Shrub aboveground NPP,T0.00,T0,0.0,2022,24.95199432515983,365,118.07,17.7105
+agnpp_shrub,Shrub aboveground NPP,T0.00,T0,0.0,2023,25.397107079635816,365,82.7,12.405
+agnpp_shrub,Shrub aboveground NPP,T2.25,T+2.25,2.25,2016,23.203967951909362,365,131.4,19.71
+agnpp_shrub,Shrub aboveground NPP,T2.25,T+2.25,2.25,2017,24.326532970451808,365,90.2,13.53
+agnpp_shrub,Shrub aboveground NPP,T2.25,T+2.25,2.25,2018,24.578641880874557,365,59.2,8.88
+agnpp_shrub,Shrub aboveground NPP,T2.25,T+2.25,2.25,2019,23.549900079939107,365,103.906,15.5859
+agnpp_shrub,Shrub aboveground NPP,T2.25,T+2.25,2.25,2020,24.22672198721557,365,78.1381,11.7207
+agnpp_shrub,Shrub aboveground NPP,T2.25,T+2.25,2.25,2021,26.249214543520793,365,52.37,7.8555
+agnpp_shrub,Shrub aboveground NPP,T2.25,T+2.25,2.25,2022,27.217555908255235,365,52.37,7.8555
+agnpp_shrub,Shrub aboveground NPP,T2.25,T+2.25,2.25,2023,27.682423991665928,365,47.0,7.05
+agnpp_shrub,Shrub aboveground NPP,T4.50,T+4.50,4.5,2016,23.487565701689164,365,84.8,12.72
+agnpp_shrub,Shrub aboveground NPP,T4.50,T+4.50,4.5,2017,25.198656425218815,365,112.8,16.92
+agnpp_shrub,Shrub aboveground NPP,T4.50,T+4.50,4.5,2018,26.13018994288359,365,105.4,15.81
+agnpp_shrub,Shrub aboveground NPP,T4.50,T+4.50,4.5,2019,24.03336921358641,365,130.563,19.5844
+agnpp_shrub,Shrub aboveground NPP,T4.50,T+4.50,4.5,2020,25.64099382812128,365,125.281,18.7922
+agnpp_shrub,Shrub aboveground NPP,T4.50,T+4.50,4.5,2021,27.79977111595599,365,120.0,18.0
+agnpp_shrub,Shrub aboveground NPP,T4.50,T+4.50,4.5,2022,27.933460925808905,365,120.0,18.0
+agnpp_shrub,Shrub aboveground NPP,T4.50,T+4.50,4.5,2023,28.995830692816526,365,65.1,9.765
+agnpp_shrub,Shrub aboveground NPP,T6.75,T+6.75,6.75,2016,23.055557302958732,365,116.9,17.535
+agnpp_shrub,Shrub aboveground NPP,T6.75,T+6.75,6.75,2017,24.53961799498211,365,107.3,16.095
+agnpp_shrub,Shrub aboveground NPP,T6.75,T+6.75,6.75,2018,25.729593535674212,365,171.2,25.68
+agnpp_shrub,Shrub aboveground NPP,T6.75,T+6.75,6.75,2019,25.304570083303588,365,72.181,10.8272
+agnpp_shrub,Shrub aboveground NPP,T6.75,T+6.75,6.75,2020,27.567300401418834,365,90.2155,13.5323
+agnpp_shrub,Shrub aboveground NPP,T6.75,T+6.75,6.75,2021,30.028295520569372,365,108.25,16.2375
+agnpp_shrub,Shrub aboveground NPP,T6.75,T+6.75,6.75,2022,29.729264068475462,365,108.25,16.2375
+agnpp_shrub,Shrub aboveground NPP,T6.75,T+6.75,6.75,2023,25.669576983107845,365,107.4,16.11
+agnpp_shrub,Shrub aboveground NPP,T9.00,T+9.00,9.0,2016,23.148306892924666,365,153.7,23.055
+agnpp_shrub,Shrub aboveground NPP,T9.00,T+9.00,9.0,2017,23.29145302336201,365,101.8,15.27
+agnpp_shrub,Shrub aboveground NPP,T9.00,T+9.00,9.0,2018,27.093933150179737,365,103.4,15.51
+agnpp_shrub,Shrub aboveground NPP,T9.00,T+9.00,9.0,2019,26.54239768743355,365,133.161,19.9741
+agnpp_shrub,Shrub aboveground NPP,T9.00,T+9.00,9.0,2020,28.20414773241282,365,163.195,24.4793
+agnpp_shrub,Shrub aboveground NPP,T9.00,T+9.00,9.0,2021,29.50512622066978,365,193.23,28.9845
+agnpp_shrub,Shrub aboveground NPP,T9.00,T+9.00,9.0,2022,30.197937212436955,365,193.23,28.9845
+agnpp_shrub,Shrub aboveground NPP,T9.00,T+9.00,9.0,2023,31.70114123854728,365,148.1,22.215
+agnpp_shrub,Shrub aboveground NPP,TAMB,Ambient,,2016,22.46429460336003,365,56.4,8.46
+agnpp_shrub,Shrub aboveground NPP,TAMB,Ambient,,2017,21.875675254412272,365,77.0,11.55
+agnpp_shrub,Shrub aboveground NPP,TAMB,Ambient,,2018,22.079390043434614,365,91.4,13.71
+agnpp_shrub,Shrub aboveground NPP,TAMB,Ambient,,2019,20.19989898495851,365,84.9108,12.7366
+agnpp_shrub,Shrub aboveground NPP,TAMB,Ambient,,2020,20.388035359997787,365,79.8454,11.9768
+agnpp_shrub,Shrub aboveground NPP,TAMB,Ambient,,2021,21.431376123236987,365,74.78,11.217
+agnpp_shrub,Shrub aboveground NPP,TAMB,Ambient,,2022,22.0851386757422,365,74.78,11.217
+agnpp_shrub,Shrub aboveground NPP,TAMB,Ambient,,2023,21.736033517547185,365,74.6,11.19
+agnpp_tree,Tree aboveground NPP,T0.00,T0,0.0,2016,49.13211258934989,365,45.9,6.885
+agnpp_tree,Tree aboveground NPP,T0.00,T0,0.0,2017,57.70429163459656,365,58.5,8.775
+agnpp_tree,Tree aboveground NPP,T0.00,T0,0.0,2018,43.26620016155008,365,47.8,7.17
+agnpp_tree,Tree aboveground NPP,T0.00,T0,0.0,2019,60.157447520751205,365,53.2,7.98
+agnpp_tree,Tree aboveground NPP,T0.00,T0,0.0,2020,47.683175124456696,365,86.1,12.915
+agnpp_tree,Tree aboveground NPP,T0.00,T0,0.0,2021,41.93709245595534,365,68.05,10.2075
+agnpp_tree,Tree aboveground NPP,T0.00,T0,0.0,2022,57.70685014792139,365,67.3,10.095
+agnpp_tree,Tree aboveground NPP,T0.00,T0,0.0,2023,58.254728233243995,365,76.4,11.46
+agnpp_tree,Tree aboveground NPP,T2.25,T+2.25,2.25,2016,52.58339764800324,365,146.3,21.945
+agnpp_tree,Tree aboveground NPP,T2.25,T+2.25,2.25,2017,58.635742634702034,365,173.0,25.95
+agnpp_tree,Tree aboveground NPP,T2.25,T+2.25,2.25,2018,44.751118227910595,365,158.5,23.775
+agnpp_tree,Tree aboveground NPP,T2.25,T+2.25,2.25,2019,57.020834068574636,365,150.4,22.56
+agnpp_tree,Tree aboveground NPP,T2.25,T+2.25,2.25,2020,48.87293489890062,365,175.6,26.34
+agnpp_tree,Tree aboveground NPP,T2.25,T+2.25,2.25,2021,50.07101734762776,365,178.1,26.715
+agnpp_tree,Tree aboveground NPP,T2.25,T+2.25,2.25,2022,68.66592082601518,365,111.0,16.65
+agnpp_tree,Tree aboveground NPP,T2.25,T+2.25,2.25,2023,43.24049375328796,365,149.3,22.395
+agnpp_tree,Tree aboveground NPP,T4.50,T+4.50,4.5,2016,56.042131043648794,365,51.9,7.785
+agnpp_tree,Tree aboveground NPP,T4.50,T+4.50,4.5,2017,60.62265723922746,365,57.3,8.595
+agnpp_tree,Tree aboveground NPP,T4.50,T+4.50,4.5,2018,40.46635946262558,365,67.1,10.065
+agnpp_tree,Tree aboveground NPP,T4.50,T+4.50,4.5,2019,50.28079114370879,365,83.6,12.54
+agnpp_tree,Tree aboveground NPP,T4.50,T+4.50,4.5,2020,52.870361983823116,365,83.7,12.555
+agnpp_tree,Tree aboveground NPP,T4.50,T+4.50,4.5,2021,47.24534734028228,365,79.2,11.88
+agnpp_tree,Tree aboveground NPP,T4.50,T+4.50,4.5,2022,66.79435080431534,365,88.5,13.275
+agnpp_tree,Tree aboveground NPP,T4.50,T+4.50,4.5,2023,38.81670563085395,365,119.0,17.85
+agnpp_tree,Tree aboveground NPP,T6.75,T+6.75,6.75,2016,54.52733034355168,365,73.2,10.98
+agnpp_tree,Tree aboveground NPP,T6.75,T+6.75,6.75,2017,64.2162067987948,365,90.0,13.5
+agnpp_tree,Tree aboveground NPP,T6.75,T+6.75,6.75,2018,38.280027580059865,365,83.6,12.54
+agnpp_tree,Tree aboveground NPP,T6.75,T+6.75,6.75,2019,49.083225342174565,365,86.0,12.9
+agnpp_tree,Tree aboveground NPP,T6.75,T+6.75,6.75,2020,59.49246076101434,365,141.9,21.285
+agnpp_tree,Tree aboveground NPP,T6.75,T+6.75,6.75,2021,45.322511984205626,365,125.4,18.81
+agnpp_tree,Tree aboveground NPP,T6.75,T+6.75,6.75,2022,48.548347625403295,365,97.6,14.64
+agnpp_tree,Tree aboveground NPP,T6.75,T+6.75,6.75,2023,28.94056989567822,365,173.7,26.055
+agnpp_tree,Tree aboveground NPP,T9.00,T+9.00,9.0,2016,56.497605242302306,365,57.4,8.61
+agnpp_tree,Tree aboveground NPP,T9.00,T+9.00,9.0,2017,61.40248857415538,365,33.2,4.98
+agnpp_tree,Tree aboveground NPP,T9.00,T+9.00,9.0,2018,29.036622715718647,365,48.6,7.29
+agnpp_tree,Tree aboveground NPP,T9.00,T+9.00,9.0,2019,37.90121538431476,365,52.4,7.86
+agnpp_tree,Tree aboveground NPP,T9.00,T+9.00,9.0,2020,50.552380999020684,365,67.4,10.11
+agnpp_tree,Tree aboveground NPP,T9.00,T+9.00,9.0,2021,44.0446157133997,365,66.0,9.9
+agnpp_tree,Tree aboveground NPP,T9.00,T+9.00,9.0,2022,59.170265824238804,365,75.8,11.37
+agnpp_tree,Tree aboveground NPP,T9.00,T+9.00,9.0,2023,20.44404238223549,365,132.5,19.875
+agnpp_tree,Tree aboveground NPP,TAMB,Ambient,,2016,43.30110512957306,365,54.6,8.19
+agnpp_tree,Tree aboveground NPP,TAMB,Ambient,,2017,53.58840173116943,365,81.2,12.18
+agnpp_tree,Tree aboveground NPP,TAMB,Ambient,,2018,43.057838732957904,365,68.2,10.23
+agnpp_tree,Tree aboveground NPP,TAMB,Ambient,,2019,53.10737537355095,365,85.1,12.765
+agnpp_tree,Tree aboveground NPP,TAMB,Ambient,,2020,43.98451283952001,365,87.6,13.14
+agnpp_tree,Tree aboveground NPP,TAMB,Ambient,,2021,47.11322636768894,365,89.58,13.437
+agnpp_tree,Tree aboveground NPP,TAMB,Ambient,,2022,53.671029254023345,365,68.5,10.275
+agnpp_tree,Tree aboveground NPP,TAMB,Ambient,,2023,58.88230246749247,365,111.2,16.68
+bgnpp_woody,Tree + shrub belowground NPP,T0.00,T0,0.0,2016,49.693975331263154,365,63.5,9.525
+bgnpp_woody,Tree + shrub belowground NPP,T0.00,T0,0.0,2017,56.71343063906388,365,71.9,10.785
+bgnpp_woody,Tree + shrub belowground NPP,T0.00,T0,0.0,2018,45.36563131426934,365,67.7,10.155
+bgnpp_woody,Tree + shrub belowground NPP,T0.00,T0,0.0,2019,58.035872647640915,365,69.8,10.47
+bgnpp_woody,Tree + shrub belowground NPP,T0.00,T0,0.0,2020,48.510733769435575,365,68.75,10.3125
+bgnpp_woody,Tree + shrub belowground NPP,T0.00,T0,0.0,2021,44.7183111888105,365,69.275,10.3913
+bgnpp_woody,Tree + shrub belowground NPP,T0.00,T0,0.0,2022,57.137004989888695,365,,
+bgnpp_woody,Tree + shrub belowground NPP,T0.00,T0,0.0,2023,57.88794018239698,365,,
+bgnpp_woody,Tree + shrub belowground NPP,T2.25,T+2.25,2.25,2016,52.548905806762406,365,107.6,16.14
+bgnpp_woody,Tree + shrub belowground NPP,T2.25,T+2.25,2.25,2017,57.73238202610363,365,73.6,11.04
+bgnpp_woody,Tree + shrub belowground NPP,T2.25,T+2.25,2.25,2018,46.74967466122625,365,90.6,13.59
+bgnpp_woody,Tree + shrub belowground NPP,T2.25,T+2.25,2.25,2019,56.03139157761097,365,82.1,12.315
+bgnpp_woody,Tree + shrub belowground NPP,T2.25,T+2.25,2.25,2020,49.83771234189917,365,86.35,12.9525
+bgnpp_woody,Tree + shrub belowground NPP,T2.25,T+2.25,2.25,2021,51.53808622532369,365,84.225,12.6337
+bgnpp_woody,Tree + shrub belowground NPP,T2.25,T+2.25,2.25,2022,66.7909398729577,365,,
+bgnpp_woody,Tree + shrub belowground NPP,T2.25,T+2.25,2.25,2023,46.815229885594796,365,,
+bgnpp_woody,Tree + shrub belowground NPP,T4.50,T+4.50,4.5,2016,55.40698824863441,365,88.4,13.26
+bgnpp_woody,Tree + shrub belowground NPP,T4.50,T+4.50,4.5,2017,59.6184693149291,365,85.7,12.855
+bgnpp_woody,Tree + shrub belowground NPP,T4.50,T+4.50,4.5,2018,43.9757437474593,365,87.05,13.0575
+bgnpp_woody,Tree + shrub belowground NPP,T4.50,T+4.50,4.5,2019,50.7259346012355,365,86.375,12.9562
+bgnpp_woody,Tree + shrub belowground NPP,T4.50,T+4.50,4.5,2020,53.515011365517374,365,86.7125,13.0069
+bgnpp_woody,Tree + shrub belowground NPP,T4.50,T+4.50,4.5,2021,49.81248902194822,365,86.5438,12.9816
+bgnpp_woody,Tree + shrub belowground NPP,T4.50,T+4.50,4.5,2022,65.31106601896799,365,,
+bgnpp_woody,Tree + shrub belowground NPP,T4.50,T+4.50,4.5,2023,43.763503671381024,365,,
+bgnpp_woody,Tree + shrub belowground NPP,T6.75,T+6.75,6.75,2016,53.975486339826276,365,105.5,15.825
+bgnpp_woody,Tree + shrub belowground NPP,T6.75,T+6.75,6.75,2017,62.17927594705589,365,75.1,11.265
+bgnpp_woody,Tree + shrub belowground NPP,T6.75,T+6.75,6.75,2018,41.97912553909217,365,90.3,13.545
+bgnpp_woody,Tree + shrub belowground NPP,T6.75,T+6.75,6.75,2019,50.23402107920969,365,82.7,12.405
+bgnpp_woody,Tree + shrub belowground NPP,T6.75,T+6.75,6.75,2020,59.57252930999311,365,86.5,12.975
+bgnpp_woody,Tree + shrub belowground NPP,T6.75,T+6.75,6.75,2021,49.13526980671777,365,84.6,12.69
+bgnpp_woody,Tree + shrub belowground NPP,T6.75,T+6.75,6.75,2022,51.541466966005274,365,,
+bgnpp_woody,Tree + shrub belowground NPP,T6.75,T+6.75,6.75,2023,34.134547052889054,365,,
+bgnpp_woody,Tree + shrub belowground NPP,T9.00,T+9.00,9.0,2016,55.550103659451416,365,34.4,5.16
+bgnpp_woody,Tree + shrub belowground NPP,T9.00,T+9.00,9.0,2017,59.3649950824661,365,163.6,24.54
+bgnpp_woody,Tree + shrub belowground NPP,T9.00,T+9.00,9.0,2018,35.28261486835968,365,99.0,14.85
+bgnpp_woody,Tree + shrub belowground NPP,T9.00,T+9.00,9.0,2019,41.81835435976438,365,131.3,19.695
+bgnpp_woody,Tree + shrub belowground NPP,T9.00,T+9.00,9.0,2020,52.57275591820824,365,115.15,17.2725
+bgnpp_woody,Tree + shrub belowground NPP,T9.00,T+9.00,9.0,2021,47.80973520124535,365,123.225,18.4838
+bgnpp_woody,Tree + shrub belowground NPP,T9.00,T+9.00,9.0,2022,60.09680810154502,365,,
+bgnpp_woody,Tree + shrub belowground NPP,T9.00,T+9.00,9.0,2023,30.096154022413906,365,,
+bgnpp_woody,Tree + shrub belowground NPP,TAMB,Ambient,,2016,44.901719970024935,365,9.4,1.41
+bgnpp_woody,Tree + shrub belowground NPP,TAMB,Ambient,,2017,52.74059601463808,365,10.7,1.605
+bgnpp_woody,Tree + shrub belowground NPP,TAMB,Ambient,,2018,44.48719412389211,365,10.05,1.5075
+bgnpp_woody,Tree + shrub belowground NPP,TAMB,Ambient,,2019,51.68847133255957,365,10.375,1.55625
+bgnpp_woody,Tree + shrub belowground NPP,TAMB,Ambient,,2020,44.46336432655444,365,10.2125,1.53188
+bgnpp_woody,Tree + shrub belowground NPP,TAMB,Ambient,,2021,47.4727419536939,365,10.2937,1.54406
+bgnpp_woody,Tree + shrub belowground NPP,TAMB,Ambient,,2022,52.877789123039285,365,,
+bgnpp_woody,Tree + shrub belowground NPP,TAMB,Ambient,,2023,56.95044134503542,365,,
+hr,Heterotrophic respiration,T0.00,T0,0.0,2016,247.26336992193458,365,352.7,52.905
+hr,Heterotrophic respiration,T0.00,T0,0.0,2017,251.97083346409636,365,322.1,48.315
+hr,Heterotrophic respiration,T0.00,T0,0.0,2018,240.49350310530372,365,324.1,48.615
+hr,Heterotrophic respiration,T0.00,T0,0.0,2019,205.9050028398956,365,347.805,52.1708
+hr,Heterotrophic respiration,T0.00,T0,0.0,2020,219.6790217220573,365,364.477,54.6716
+hr,Heterotrophic respiration,T0.00,T0,0.0,2021,204.71155247719742,365,394.968,59.2452
+hr,Heterotrophic respiration,T0.00,T0,0.0,2022,247.545389346938,365,,
+hr,Heterotrophic respiration,T0.00,T0,0.0,2023,266.0239259450318,365,,
+hr,Heterotrophic respiration,T2.25,T+2.25,2.25,2016,252.4904996321884,365,439.5,65.925
+hr,Heterotrophic respiration,T2.25,T+2.25,2.25,2017,227.4439197597892,365,411.4,61.71
+hr,Heterotrophic respiration,T2.25,T+2.25,2.25,2018,242.26638935720007,365,386.9,58.035
+hr,Heterotrophic respiration,T2.25,T+2.25,2.25,2019,211.78056103298127,365,391.91,58.7865
+hr,Heterotrophic respiration,T2.25,T+2.25,2.25,2020,234.11843850220112,365,425.608,63.8412
+hr,Heterotrophic respiration,T2.25,T+2.25,2.25,2021,235.90272617000255,365,438.648,65.7972
+hr,Heterotrophic respiration,T2.25,T+2.25,2.25,2022,250.2150093886264,365,,
+hr,Heterotrophic respiration,T2.25,T+2.25,2.25,2023,216.37160444385518,365,,
+hr,Heterotrophic respiration,T4.50,T+4.50,4.5,2016,261.1640680301741,365,453.3,67.995
+hr,Heterotrophic respiration,T4.50,T+4.50,4.5,2017,239.13963538975577,365,397.5,59.625
+hr,Heterotrophic respiration,T4.50,T+4.50,4.5,2018,230.85035466266754,365,390.6,58.59
+hr,Heterotrophic respiration,T4.50,T+4.50,4.5,2019,215.31074225718294,365,427.186,64.0779
+hr,Heterotrophic respiration,T4.50,T+4.50,4.5,2020,246.29558827891242,365,471.958,70.7937
+hr,Heterotrophic respiration,T4.50,T+4.50,4.5,2021,226.5616917763964,365,503.282,75.4924
+hr,Heterotrophic respiration,T4.50,T+4.50,4.5,2022,251.08815596630666,365,,
+hr,Heterotrophic respiration,T4.50,T+4.50,4.5,2023,217.92685351167643,365,,
+hr,Heterotrophic respiration,T6.75,T+6.75,6.75,2016,258.2872692688554,365,505.1,75.765
+hr,Heterotrophic respiration,T6.75,T+6.75,6.75,2017,254.4286650718377,365,479.6,71.94
+hr,Heterotrophic respiration,T6.75,T+6.75,6.75,2018,253.09447936815675,365,471.7,70.755
+hr,Heterotrophic respiration,T6.75,T+6.75,6.75,2019,234.88604081324547,365,427.793,64.169
+hr,Heterotrophic respiration,T6.75,T+6.75,6.75,2020,269.97119913986967,365,461.691,69.2536
+hr,Heterotrophic respiration,T6.75,T+6.75,6.75,2021,242.4613518550334,365,504.831,75.7246
+hr,Heterotrophic respiration,T6.75,T+6.75,6.75,2022,196.6981145933803,365,,
+hr,Heterotrophic respiration,T6.75,T+6.75,6.75,2023,239.55001438223576,365,,
+hr,Heterotrophic respiration,T9.00,T+9.00,9.0,2016,236.92137930299305,365,503.3,75.495
+hr,Heterotrophic respiration,T9.00,T+9.00,9.0,2017,257.3774486002244,365,474.6,71.19
+hr,Heterotrophic respiration,T9.00,T+9.00,9.0,2018,269.11106932009636,365,467.4,70.11
+hr,Heterotrophic respiration,T9.00,T+9.00,9.0,2019,223.9236762843127,365,635.047,95.2571
+hr,Heterotrophic respiration,T9.00,T+9.00,9.0,2020,262.9015174253784,365,697.639,104.646
+hr,Heterotrophic respiration,T9.00,T+9.00,9.0,2021,247.2326319927488,365,735.204,110.281
+hr,Heterotrophic respiration,T9.00,T+9.00,9.0,2022,227.88792507669518,365,,
+hr,Heterotrophic respiration,T9.00,T+9.00,9.0,2023,237.78566898169356,365,,
+hr,Heterotrophic respiration,TAMB,Ambient,,2016,219.97943216371914,365,369.9,55.485
+hr,Heterotrophic respiration,TAMB,Ambient,,2017,223.0227673879897,365,352.0,52.8
+hr,Heterotrophic respiration,TAMB,Ambient,,2018,224.52601062155918,365,356.9,53.535
+hr,Heterotrophic respiration,TAMB,Ambient,,2019,196.4648172817806,365,305.881,45.8822
+hr,Heterotrophic respiration,TAMB,Ambient,,2020,221.26154946980046,365,318.133,47.7199
+hr,Heterotrophic respiration,TAMB,Ambient,,2021,219.73096422920935,365,318.18,47.7269
+hr,Heterotrophic respiration,TAMB,Ambient,,2022,231.89775704734438,365,,
+hr,Heterotrophic respiration,TAMB,Ambient,,2023,260.8696032395965,365,,
+npp_moss,Moss NPP,T0.00,T0,0.0,2016,110.43872567745146,365,110.1,16.515
+npp_moss,Moss NPP,T0.00,T0,0.0,2017,141.06669148121705,365,101.8,15.27
+npp_moss,Moss NPP,T0.00,T0,0.0,2018,84.59204776637262,365,204.5,30.675
+npp_moss,Moss NPP,T0.00,T0,0.0,2019,120.66591925936234,365,198.1,29.715
+npp_moss,Moss NPP,T0.00,T0,0.0,2020,153.06841933748774,365,148.8,22.32
+npp_moss,Moss NPP,T0.00,T0,0.0,2021,111.55948998351802,365,85.7,12.855
+npp_moss,Moss NPP,T0.00,T0,0.0,2022,127.6544522402221,365,,
+npp_moss,Moss NPP,T0.00,T0,0.0,2023,86.1441399831532,365,,
+npp_moss,Moss NPP,T2.25,T+2.25,2.25,2016,108.12377833970334,365,91.4,13.71
+npp_moss,Moss NPP,T2.25,T+2.25,2.25,2017,134.67756768779282,365,119.6,17.94
+npp_moss,Moss NPP,T2.25,T+2.25,2.25,2018,97.26383302264583,365,190.9,28.635
+npp_moss,Moss NPP,T2.25,T+2.25,2.25,2019,116.72293512039438,365,135.474,20.3211
+npp_moss,Moss NPP,T2.25,T+2.25,2.25,2020,146.47037635297602,365,134.8,20.22
+npp_moss,Moss NPP,T2.25,T+2.25,2.25,2021,119.52949505265428,365,114.8,17.22
+npp_moss,Moss NPP,T2.25,T+2.25,2.25,2022,145.1885460624726,365,,
+npp_moss,Moss NPP,T2.25,T+2.25,2.25,2023,71.8581710383628,365,,
+npp_moss,Moss NPP,T4.50,T+4.50,4.5,2016,102.7700464268608,365,117.8,17.67
+npp_moss,Moss NPP,T4.50,T+4.50,4.5,2017,146.26417859621404,365,94.0,14.1
+npp_moss,Moss NPP,T4.50,T+4.50,4.5,2018,79.25306570250416,365,84.6,12.69
+npp_moss,Moss NPP,T4.50,T+4.50,4.5,2019,119.90278712703912,365,46.974,7.0461
+npp_moss,Moss NPP,T4.50,T+4.50,4.5,2020,142.20546809892915,365,62.5,9.375
+npp_moss,Moss NPP,T4.50,T+4.50,4.5,2021,101.20362558438819,365,64.3,9.645
+npp_moss,Moss NPP,T4.50,T+4.50,4.5,2022,174.8262024431213,365,,
+npp_moss,Moss NPP,T4.50,T+4.50,4.5,2023,52.40218837279485,365,,
+npp_moss,Moss NPP,T6.75,T+6.75,6.75,2016,91.11100479975369,365,107.6,16.14
+npp_moss,Moss NPP,T6.75,T+6.75,6.75,2017,133.14761161492072,365,53.6,8.04
+npp_moss,Moss NPP,T6.75,T+6.75,6.75,2018,84.38644931657859,365,42.5,6.375
+npp_moss,Moss NPP,T6.75,T+6.75,6.75,2019,116.25517170621788,365,29.765,4.46475
+npp_moss,Moss NPP,T6.75,T+6.75,6.75,2020,130.0882864899637,365,9.7,1.455
+npp_moss,Moss NPP,T6.75,T+6.75,6.75,2021,91.71473984768181,365,15.3,2.295
+npp_moss,Moss NPP,T6.75,T+6.75,6.75,2022,76.628991127615,365,,
+npp_moss,Moss NPP,T6.75,T+6.75,6.75,2023,128.33036870144167,365,,
+npp_moss,Moss NPP,T9.00,T+9.00,9.0,2016,70.74852881905822,365,111.8,16.77
+npp_moss,Moss NPP,T9.00,T+9.00,9.0,2017,145.77153002233672,365,25.5,3.825
+npp_moss,Moss NPP,T9.00,T+9.00,9.0,2018,92.05269524793789,365,13.2,1.98
+npp_moss,Moss NPP,T9.00,T+9.00,9.0,2019,102.1403031309394,365,9.378,1.4067
+npp_moss,Moss NPP,T9.00,T+9.00,9.0,2020,139.05292075862263,365,1.8,1.0
+npp_moss,Moss NPP,T9.00,T+9.00,9.0,2021,66.94004373686556,365,0.0,1.0
+npp_moss,Moss NPP,T9.00,T+9.00,9.0,2022,157.36892500290048,365,,
+npp_moss,Moss NPP,T9.00,T+9.00,9.0,2023,69.26958311790986,365,,
+npp_moss,Moss NPP,TAMB,Ambient,,2016,110.71848640032385,365,93.1,13.965
+npp_moss,Moss NPP,TAMB,Ambient,,2017,150.01923860515444,365,124.4,18.66
+npp_moss,Moss NPP,TAMB,Ambient,,2018,86.63198854196094,365,140.0,21.0
+npp_moss,Moss NPP,TAMB,Ambient,,2019,129.13427884605994,365,140.0,21.0
+npp_moss,Moss NPP,TAMB,Ambient,,2020,136.45727747866488,365,140.0,21.0
+npp_moss,Moss NPP,TAMB,Ambient,,2021,147.1742311408965,365,140.0,21.0
+npp_moss,Moss NPP,TAMB,Ambient,,2022,102.25011266200954,365,,
+npp_moss,Moss NPP,TAMB,Ambient,,2023,105.81101573634875,365,,

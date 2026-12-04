@@ -1,0 +1,68 @@
+{
+  "diagnostic": "SPRUCE treatment carbon budget",
+  "bog_topounits": [
+    2,
+    3
+  ],
+  "fit_cases": [
+    "T0.00",
+    "T2.25",
+    "T4.50",
+    "T6.75",
+    "T9.00"
+  ],
+  "model_area_basis": "hummock+hollow area; fen excluded",
+  "metrics": {
+    "agnpp_tree": {
+      "label": "Tree aboveground NPP",
+      "model_variable": "AGNPP",
+      "model_dimension": "pft",
+      "pft_indices": [
+        3,
+        5
+      ],
+      "observation_variable": "AGNPP_pftgroup_tree"
+    },
+    "agnpp_shrub": {
+      "label": "Shrub aboveground NPP",
+      "model_variable": "AGNPP",
+      "model_dimension": "pft",
+      "pft_indices": [
+        14
+      ],
+      "observation_variable": "AGNPP_pftgroup_shrub"
+    },
+    "bgnpp_woody": {
+      "label": "Tree + shrub belowground NPP",
+      "model_variable": "BGNPP",
+      "model_dimension": "pft",
+      "pft_indices": [
+        3,
+        5,
+        14
+      ],
+      "observation_variable": "BGNPP_pftgroup_woody"
+    },
+    "npp_moss": {
+      "label": "Moss NPP",
+      "model_variable": "NPP",
+      "model_dimension": "pft",
+      "pft_indices": [
+        18
+      ],
+      "observation_variable": "NPP_pftgroup_moss"
+    },
+    "hr": {
+      "label": "Heterotrophic respiration",
+      "model_variable": "HR",
+      "model_dimension": "column",
+      "pft_indices": [],
+      "observation_variable": "HR"
+    }
+  },
+  "run_root": "/code/olmt_runs/20260925_spruce_carbon_diagnostics/e3sm_run",
+  "case_prefix": "20260925DIAG_US-SPR_ICB20TRCNPRDCTCBC",
+  "observation_file": "data/spruce/spruce_c_budget_ambient_annual.csv",
+  "start_year": 2016,
+  "end_year": 2023
+}

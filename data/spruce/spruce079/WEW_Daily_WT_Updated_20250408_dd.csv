@@ -1,0 +1,28 @@
+column_or_row_name,unit,definition,column_or_row_long_name,data_type,missing_value_code
+Year,YYYY,Year,Year,date,
+DOY,DDD,Day of year 1 to 365 or 366,DOY,numeric,
+Year_Frac,YYYY.fffff,Continuous decimal year,Year_Frac,date,
+WTelev_07,meters,Plot 07 Water table elevation in meters (masl),WTelev_07,numeric,-9999
+WTelev_21,meters,Plot 21 Water table elevation in meters (masl),WTelev_21,numeric,-9999
+WTelev_06,meters,Plot 06 Water table elevation in meters (masl),WTelev_06,numeric,-9999
+WTelev_19,meters,Plot 19 Water table elevation in meters (masl),WTelev_19,numeric,-9999
+WTelev_20,meters,Plot 20 Water table elevation in meters (masl),WTelev_20,numeric,-9999
+WTelev_11,meters,Plot 11 Water table elevation in meters (masl),WTelev_11,numeric,-9999
+WTelev_13,meters,Plot 13 Water table elevation in meters (masl),WTelev_13,numeric,-9999
+WTelev_04,meters,Plot 04 Water table elevation in meters (masl),WTelev_04,numeric,-9999
+WTelev_08,meters,Plot 08 Water table elevation in meters (masl),WTelev_08,numeric,-9999
+WTelev_16,meters,Plot 16 Water table elevation in meters (masl),WTelev_16,numeric,-9999
+WTelev_17,meters,Plot 17 Water table elevation in meters (masl),WTelev_17,numeric,-9999
+WTelev_10,meters,Plot 10 Water table elevation in meters (masl),WTelev_10,numeric,-9999
+WTNorm_07,meters,Plot 07  Water table depth with respect to mean hollow elevation,WTNorm_07,numeric,-9999
+WTNorm21,meters,Plot  21 Water table depth with respect to mean hollow elevation,WTNorm21,numeric,-9999
+WTNorm06,meters,Plot  06 Water table depth with respect to mean hollow elevation,WTNorm06,numeric,-9999
+WTNorm19,meters,Plot  19 Water table depth with respect to mean hollow elevation,WTNorm19,numeric,-9999
+WTNorm_20,meters,Plot  20 Water table depth with respect to mean hollow elevation,WTNorm_20,numeric,-9999
+WTNorm_11,meters,Plot  11 Water table depth with respect to mean hollow elevation,WTNorm_11,numeric,-9999
+WTNorm_13,meters,Plot  13 Water table depth with respect to mean hollow elevation,WTNorm_13,numeric,-9999
+WTNorm_04,meters,Plot  04 Water table depth with respect to mean hollow elevation,WTNorm_04,numeric,-9999
+WTNorm_08,meters,Plot  08 Water table depth with respect to mean hollow elevation,WTNorm_08,numeric,-9999
+WTNorm16,meters,Plot  16 Water table depth with respect to mean hollow elevation,WTNorm16,numeric,-9999
+WTNorm17,meters,Plot  17 Water table depth with respect to mean hollow elevation,WTNorm17,numeric,-9999
+WTNorm10,meters,Plot  10 Water table depth with respect to mean hollow elevation,WTNorm10,numeric,-9999
