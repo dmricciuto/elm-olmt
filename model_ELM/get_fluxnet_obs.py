@@ -162,6 +162,12 @@ def _get_table_obs(self, site='US-UMB', tstep='annual', ystart=-1, yend=9999,
 
   self.obs[fluxnet_var] = myobs
   self.obs_err[fluxnet_var] = myobs_err
+  if not hasattr(self, 'obs_units'):
+    self.obs_units = {}
+  if rows:
+    self.obs_units[fluxnet_var] = ('umol CO2 m-2 s-1'
+      if source_var == 'GPP' and fluxnet_var == 'FPSN'
+      else _clean(rows[0].get('units', '')))
   print('Observation table: '+obs_file)
   print('Loaded '+str(valid_count)+' '+fluxnet_var+' observations for '+site+
         ' treatment '+_infer_treatment(self))
@@ -272,6 +278,15 @@ def get_fluxnet_obs(self, site='US-UMB',tstep='monthly',ystart=-1,yend=9999,flux
             thisrow=thisrow+1
         self.obs[vars_elm[vnum]]=myobs
         self.obs_err[vars_elm[vnum]]=myobs_err
+        if not hasattr(self, 'obs_units'):
+            self.obs_units = {}
+        self.obs_units[fluxnet_var] = {
+            'FPSN': 'g C m-2 d-1', 'GPP': 'g C m-2 d-1',
+            'NEE': 'g C m-2 d-1', 'ER': 'g C m-2 d-1',
+            'EFLX_LH_TOT': 'W m-2', 'FSH': 'W m-2',
+            'TBOT': 'degC', 'FSDS': 'W m-2', 'WS': 'm s-1',
+            'RAIN': 'mm d-1', 'VPD': 'kPa',
+        }.get(fluxnet_var, '')
         if (tstep == 'monthly'):
             nmonths = len(self.obs[vars_elm[vnum]])
             nyears = nmonths // 12

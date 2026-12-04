@@ -1,0 +1,42 @@
+site_code,name,state,lon,lat,elev,startyear,endyear,alignyear
+CA-ARB,Attawapiskat River Bog,CA,-83.9452,52.695,90,2011,2024,1851
+CA-ARF,Attawapiskat River Fen,CA,-83.955,52.7008,88,2011,2024,1851
+CA-DB2,Delta Burns Bog 2,CA,-122.9951,49.119,4,2019,2024,1851
+CA-DBB,Delta Burns Bog,CA,-122.9849,49.1293,4,2015,2024,1851
+CA-KLP,Kinoje Lake Peatland,CA,-81.7684,51.5902,71,2011,2020,1851
+CA-Mer,"Ontario - Eastern Peatland, Mer Bleue",CA,-75.5186,45.4094,70,1998,2020,1851
+CA-PB1,Polar Bear 1 - Peat Plateau,CA,-83.4579,54.9417,29,2016,2024,1851
+CA-PB2,Polar Bear 2 - Fen,CA,-83.4736,54.9389,26,2017,2024,1851
+CA-SCB,Scotty Creek Bog,CA,-121.2984,61.3089,280,2014,2019,1851
+CL-SDP,Senda Darwin Peatland,CL,-73.666,-41.879,50,2014,2021,1851
+GL-NuF,Nuuk Fen,GL,-51.386066,64.130936,43,2019,2025,1851
+PE-QFR,Quistococha Forest Reserve,PE,-73.319,-3.8344,104,2018,2022,1851
+US-ALQ,Allequash Creek Site,US,-89.6067,46.0308,497,2015,2025,1851
+US-BZB,Bonanza Creek Thermokarst Bog,US,-148.3208,64.6955,100,2011,2025,1851
+US-BZF,Bonanza Creek Rich Fen,US,-148.3121,64.7013,95,2011,2025,1851
+US-BZo,Bonanza Creek Old Thermokarst Bog,US,-148.33,64.6936,100,2018,2025,1851
+US-Cms,Central Marsh,US,-156.6223,71.3202,6,1999,2005,1851
+US-Dmg,Dutch Slough Marsh Gilbert Tract,US,-121.6691,38.0015,1,2021,2025,1851
+US-EDN,Eden Landing Ecological Reserve,US,-122.114,37.6156,2,2018,2024,1851
+US-Elm,Everglades (long hydroperiod marsh),US,-80.7826,25.5519,0.77,2008,2024,1851
+US-Esm,Everglades (short hydroperiod marsh),US,-80.5946,25.4379,1.07,2008,2024,1851
+US-Fo1,Flux Observations of Carbon from an Airborne Laboratory (FOCAL) Campaign Site 1,US,-148.5671,70.085,28,2013,2024,1851
+US-HB1,North Inlet Crab Haul Creek,US,-79.1957,33.3455,0.1,2018,2024,1851
+US-HB4,Minim Creek Brackish Impoundment,US,-79.2975,33.2015,1,2020,2024,1851
+US-Hsm,Hill Slough Marsh,US,-122.0212,38.2368,1.113,2021,2025,1851
+US-ICs,Imnavait Creek Watershed Wet Sedge Tundra,US,-149.311,68.6058,920,2007,2025,1851
+US-LA2,Salvador WMA Freshwater Marsh,US,-90.2869,29.8587,0,2011,2023,1851
+US-LA3,Barataria Bay Saline Marsh,US,-89.9153,29.4936,0.2,2019,2023,1851
+US-Los,Lost Creek,US,-89.9786,46.0827,480,2000,2025,1851
+US-MBP,Marcell Bog Lake Peatland,US,-93.4893,47.5051,416,2009,2024,1851
+US-Myb,Mayberry Wetland,US,-121.765,38.0499,-4,2010,2025,1851
+US-NC4,NC_AlligatorRiver,US,-75.9135,35.7817,1,2009,2025,1851
+US-OWC,Old Woman Creek,US,-82.5124,41.3793,174,2015,2025,1851
+US-StJ,St Jones Reserve,US,-75.4372,39.0882,6.7,2015,2020,1851
+US-TaS,Taylor Slough/Panhandle,US,-80.6391,25.1908,3,2017,2023,1851
+US-Tw1,Twitchell Wetland West Pond,US,-121.6469,38.1074,-5,2011,2023,1851
+US-Tw4,Twitchell East End Wetland,US,-121.6413,38.1027,-5,2013,2024,1851
+US-YK1,"Yukon-Kuskokwim Delta, Izaviknek-Kingaglia uplands, Burned 2015",US,-163.2228,61.2723,15,2019,2025,1851
+US-YK2,"Yukon-Kuskokwim Delta, Izaviknek-Kingaglia uplands, Unburned",US,-163.259,61.2548,15,2019,2025,1851
+US-xBA,NEON Barrow Environmental Observatory (BARR),US,-156.6194,71.2824,6,2019,2024,1851
+US-xTL,NEON Toolik (TOOL),US,-149.3705,68.6611,843,2019,2024,1851

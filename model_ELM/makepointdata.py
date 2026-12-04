@@ -419,7 +419,7 @@ def setpfts(self, ds, pct_pft, zerootherlandunits=True, year=None, first_baregro
 
 
 def set_first_topounit_bareground(self, ds):
-    """Set the SPRUCE fen to bare ground or a configured Sphagnum/bare mix."""
+    """Set the SPRUCE fen to Sphagnum or a configured Sphagnum/bare mix."""
     if 'PCT_NAT_PFT' not in ds:
         return ds
     arr = ds['PCT_NAT_PFT']
@@ -435,7 +435,7 @@ def set_first_topounit_bareground(self, ds):
     idx_nat0[top_i] = 0
     idx_nat0[nat_i] = 0
     fen_moss_fraction = _case_option_float(
-        getattr(self, 'case_options', {}), 'spruce_fen_moss_fraction', 0.0)
+        getattr(self, 'case_options', {}), 'spruce_fen_moss_fraction', 100.0)
     if not 0.0 <= fen_moss_fraction <= 100.0:
         raise ValueError('spruce_fen_moss_fraction must be between 0 and 100 percent')
     arr.values[tuple(idx_nat0)] = 100.0 - fen_moss_fraction
@@ -637,8 +637,47 @@ def is_peatlands_sitegroup(self):
     return sitegroup.lower() == 'peatlands'
 
 
+def is_fluxnet_shuttle_peatlands_sitegroup(self):
+    sitegroup = str(getattr(self, 'sitegroup', '')).strip().strip("'\"")
+    return sitegroup.lower() == 'fluxnet_shuttle_peatlands'
+
+
+def is_fluxnet_shuttle_two_bog_site(self):
+    return (self.is_fluxnet_shuttle_peatlands_sitegroup() and
+            'SPR' not in str(getattr(self, 'site', '')).upper() and
+            getattr(self, 'humhol', False))
+
+
+def fluxnet_shuttle_bog_geometry(self):
+    """Provisional two-bog geometry; values can be supplied in the cfg."""
+    options = getattr(self, 'peatland_topounit_options', {})
+    defaults = {
+        'hollow_fraction': 0.5,
+        'relief_m': 0.15,
+        'peat_depth_m': 3.0,
+        'lateral_distance_m': 1.0,
+        'drainage_outlet_depth_m': 0.4,
+        'till_ksat_mm_per_day': 0.1,
+    }
+    unknown = set(options) - set(defaults)
+    if unknown:
+        raise ValueError('Unknown [peatland_topounits] setting(s): '+', '.join(sorted(unknown)))
+    values = {key: float(options.get(key, default)) for key, default in defaults.items()}
+    if not all(np.isfinite(value) for value in values.values()):
+        raise ValueError('[peatland_topounits] values must be finite numbers')
+    if not 0.0 < values['hollow_fraction'] < 1.0:
+        raise ValueError('[peatland_topounits] hollow_fraction must be between 0 and 1')
+    for key in ('relief_m', 'peat_depth_m', 'lateral_distance_m'):
+        if values[key] <= 0.0:
+            raise ValueError('[peatland_topounits] '+key+' must be positive')
+    for key in ('drainage_outlet_depth_m', 'till_ksat_mm_per_day'):
+        if values[key] < 0.0:
+            raise ValueError('[peatland_topounits] '+key+' must be nonnegative')
+    return values
+
+
 def expand_surface_pft_dimension(self, ds, dim_name, target_size=22):
-    """Expand one surface-data PFT dimension, preserving existing slices."""
+    """Map standard 17-PFT surface fields onto the peatland 22-PFT order."""
     if dim_name not in ds.sizes:
         return ds
     current_size = ds.sizes[dim_name]
@@ -666,6 +705,11 @@ def expand_surface_pft_dimension(self, ds, dim_name, target_size=22):
     if dim_name not in expanded.coords:
         expanded.coords[dim_name] = xr.DataArray(np.arange(target_size), dims=[dim_name])
 
+    # Peatland tree and shrub PFTs are inserted at 3, 5, and 14.  A plain
+    # 17->22 array extension gives them the phenology, stem area, and height
+    # of unrelated standard PFTs (for example, PFT 3 gets deciduous LAI).
+    old_to_new = (0, 1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 20, 21)
+    peatland_prototypes = {3: 2, 5: 3, 14: 11}
     for var_name, var_data in ds.data_vars.items():
         if dim_name not in var_data.dims:
             expanded[var_name] = var_data.copy(deep=True)
@@ -675,11 +719,19 @@ def expand_surface_pft_dimension(self, ds, dim_name, target_size=22):
         new_shape = list(var_data.shape)
         new_shape[pft_axis] = target_size
         new_values = np.zeros(new_shape, dtype=var_data.dtype)
-        old_index = [slice(None)] * var_data.ndim
-        new_index = [slice(None)] * var_data.ndim
-        old_index[pft_axis] = slice(0, current_size)
-        new_index[pft_axis] = slice(0, current_size)
-        new_values[tuple(new_index)] = var_data.values[tuple(old_index)]
+        for old_pft, new_pft in enumerate(old_to_new):
+            old_index = [slice(None)] * var_data.ndim
+            new_index = [slice(None)] * var_data.ndim
+            old_index[pft_axis] = old_pft
+            new_index[pft_axis] = new_pft
+            new_values[tuple(new_index)] = var_data.values[tuple(old_index)]
+        if dim_name == 'lsmpft':
+            for new_pft, old_pft in peatland_prototypes.items():
+                old_index = [slice(None)] * var_data.ndim
+                new_index = [slice(None)] * var_data.ndim
+                old_index[pft_axis] = old_pft
+                new_index[pft_axis] = new_pft
+                new_values[tuple(new_index)] = var_data.values[tuple(old_index)]
         if dim_name == 'lsmpft' and var_name == 'MONTHLY_HEIGHT_TOP' and target_size > 18:
             # The source 17-PFT surface has no Sphagnum canopy height. Give
             # the added moss PFT (18) a 10-cm height for SP aerodynamics.
@@ -714,6 +766,38 @@ def spruce_topounit_fractions():
 
 def prepare_peatlands_surface_data(self, ds, latvar, lonvar):
     """Upgrade a standard surface file for the Peatlands sitegroup when needed."""
+    if self.is_fluxnet_shuttle_peatlands_sitegroup():
+        ds = self.expand_surface_pft_dimensions(ds, target_size=22)
+        if self.is_fluxnet_shuttle_two_bog_site() and 'topounit' not in ds.sizes:
+            geometry = self.fluxnet_shuttle_bog_geometry()
+            hollow_elev = float(self.siteinfo['elev'])
+            relief = geometry['relief_m']
+            peat_depth = geometry['peat_depth_m']
+            hollow_fraction = geometry['hollow_fraction']
+            till_ksat = geometry['till_ksat_mm_per_day'] / 86400.0
+            outlet = geometry['drainage_outlet_depth_m']
+            ds = self.add_topounit_dimension(
+                ds, latvar, lonvar, num_topounits=2,
+                fracarea=[hollow_fraction, 1.0 - hollow_fraction],
+                elevations=[hollow_elev, hollow_elev + relief],
+                distances=[0.0, geometry['lateral_distance_m']],
+                is_bog=[1, 1], peat_depth=[peat_depth, peat_depth + relief],
+                till_ksat=[till_ksat, till_ksat],
+                drainage_outlet_depth=[outlet, outlet],
+            )
+            targets = np.zeros(ds['TopounitIsBog'].shape, dtype=np.int32)
+            targets[1, ...] = 1  # One-based target: hummock -> hollow.
+            for name, description in (
+                    ('TopounitRegionalTarget', 'regional aquifer target'),
+                    ('TopounitSurfaceTarget', 'surface runoff target')):
+                ds[name] = xr.DataArray(targets.copy(),
+                    dims=ds['TopounitIsBog'].dims,
+                    attrs={'long_name': description, 'units': 'one-based topounit index; 0=no target'})
+            ds.attrs['topounit_order'] = '1=bog_hollow, 2=bog_hummock'
+            ds.attrs['topounit_geometry_source'] = (
+                'provisional OLMT defaults and [peatland_topounits] cfg overrides; '
+                'not site measurements')
+        return ds
     if not self.is_peatlands_sitegroup():
         return ds
 
@@ -852,11 +936,13 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
         elif (not ispftdyn):
             ds = self.apply_external_mask_to_surface(ds, latvar, lonvar)
 
-        if (self.is_peatlands_sitegroup() and not isdomain):
+        if ((self.is_peatlands_sitegroup() or self.is_fluxnet_shuttle_peatlands_sitegroup())
+                and not isdomain):
             ds = self.prepare_peatlands_surface_data(ds, latvar, lonvar)
         
         # Handle HumHol topounit dimension
-        if (self.humhol and not self.is_peatlands_sitegroup() and not isdomain):
+        if (self.humhol and not self.is_peatlands_sitegroup() and
+                not self.is_fluxnet_shuttle_two_bog_site() and not isdomain):
             if ('SPR' in self.site):
                 # SPRUCE is represented as three topounits:
                 # 1) boardwalk/fen bare ground, 2) bog hollow, 3) bog hummock.
@@ -922,8 +1008,9 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
                 if (self.siteinfo['PCT_CLAY'] >= 0):
                     ds['PCT_CLAY'].values[:] = self.siteinfo['PCT_CLAY']
                     print('Setting $CLAY to ',self.siteinfo['PCT_CLAY'])
-                #SPRUCE-specific properties
-                if (self.humhol): #'SPR' in self.site):
+                # SPRUCE-specific soil overrides must not be applied to other
+                # peatland sites such as Barrow merely because they use topounits.
+                if self.humhol and 'SPR' in str(self.site).upper():
                   print('Setting SPRUCE organic, soil order and P variables')
                   ds['ORGANIC'].values[0:9,:] = 130.
                   ds['ORGANIC'].values[9,:] = 65.
@@ -944,6 +1031,20 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
                 for year in self.siteinfo['transitions'].keys():
                     #Set PFTS for this year and all subsequent years
                     pct_nat_pft = xr.DataArray(self.siteinfo['transitions'][year]['PCT_NAT_PFT'], dims=['natpft'])
+                    if (_case_option_bool(getattr(self, 'case_options', {}),
+                                          'use_moss_understory') and
+                            self.is_spruce_three_topounit_surface(ds) and
+                            pct_nat_pft.sizes['natpft'] > 18):
+                        # The site transition describes moss as physical PFT
+                        # cover. Understory moss instead occupies a separate
+                        # column BGC state, so keep only the vascular fractions
+                        # on the hollow and hummock and renormalize them.
+                        pct_nat_pft = pct_nat_pft.copy()
+                        pct_nat_pft.values[18] = 0.0
+                        vascular_total = float(pct_nat_pft.sum())
+                        if vascular_total <= 0.0:
+                            raise ValueError('SPRUCE understory transition has no vascular cover')
+                        pct_nat_pft = pct_nat_pft * (100.0 / vascular_total)
                     if self.is_spruce_three_topounit_surface(ds):
                         #Set up as 3 topounits, 1 bareground and 2 with the specified PFT fractions
                         ds = self.setpfts(ds, pct_nat_pft, first_bareground=True, year=int(year))
@@ -984,12 +1085,14 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
         elif (not ispftdyn):
             ds = self.apply_external_mask_to_surface(ds, latvar, lonvar)
 
-        if (self.is_peatlands_sitegroup() and not isdomain and not ispftdyn):
+        if ((self.is_peatlands_sitegroup() or self.is_fluxnet_shuttle_peatlands_sitegroup())
+                and not isdomain):
             ds = self.prepare_peatlands_surface_data(ds, latvar, lonvar)
         
         # Handle HumHol topounit dimension for point_list case
         if (len(self.point_list) == 1 and getattr(self, 'humhol', False) and
-                not self.is_peatlands_sitegroup() and not isdomain):
+                not self.is_peatlands_sitegroup() and
+                not self.is_fluxnet_shuttle_two_bog_site() and not isdomain):
             print('Adding topounit dimension for HumHol point case')
             ds = self.add_topounit_dimension(ds, latvar, lonvar, num_topounits=2)
         
@@ -1032,7 +1135,8 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
                 ds.to_netcdf(outfile+'.tmp')
                 ds.close()
                 os.system('mv '+outfile+'.tmp '+outfile)
-            if (self.is_peatlands_sitegroup() and not isdomain and not ispftdyn):
+            if ((self.is_peatlands_sitegroup() or self.is_fluxnet_shuttle_peatlands_sitegroup())
+                    and not isdomain):
                 ds = xr.open_dataset(outfile, mode='r+')
                 ds = self.prepare_peatlands_surface_data(ds, latvar, lonvar)
                 ds.to_netcdf(outfile+'.tmp')
@@ -1060,7 +1164,8 @@ def makepointdata(self, filename, pft=-1, mylat=[], mylon=[]):
                 ds.to_netcdf(outfile+'.tmp')
                 ds.close()
                 os.system('mv '+outfile+'.tmp '+outfile)
-            if (self.is_peatlands_sitegroup() and not isdomain and not ispftdyn):
+            if ((self.is_peatlands_sitegroup() or self.is_fluxnet_shuttle_peatlands_sitegroup())
+                    and not isdomain):
                 ds = xr.open_dataset(outfile, mode='r+')
                 ds = self.prepare_peatlands_surface_data(ds, latvar, lonvar)
                 ds.to_netcdf(outfile+'.tmp')

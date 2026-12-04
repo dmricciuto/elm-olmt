@@ -1,0 +1,1 @@
+site_code,soil_depth,n_layers,layer_depth,layer_sand%,layer_clay%

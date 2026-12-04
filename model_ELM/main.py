@@ -17,13 +17,17 @@ import xarray as xr
 import code  # For development: code.interact(local=dict(globals(), **locals()))
 
 def smart_loadtxt(filename):
-    # Try comma first, then whitespace
-    with open(filename) as f:
-        first_line = f.readline()
-    if ',' in first_line:
-        return np.loadtxt(filename, delimiter=',')
-    else:
-        return np.loadtxt(filename)
+    """Read an ensemble samples file with comma or whitespace separators."""
+    with open(filename) as sample_file:
+        for line in sample_file:
+            data_line = line.strip()
+            if data_line and not data_line.startswith('#'):
+                delimiter = ',' if ',' in data_line else None
+                break
+        else:
+            raise ValueError(f'No sample data found in {filename}')
+    # Keep the sample-by-parameter axes when a sweep has just one parameter.
+    return np.loadtxt(filename, delimiter=delimiter, ndmin=2)
 
 def parse_submit_jobnum(output):
     submit_output = output.strip()
@@ -210,7 +214,7 @@ class ELMcase():
 
   def setup_ensemble(self, sampletype='monte_carlo',parm_list='', ensemble_file='', \
           np_ensemble=64, nsamples=100, obs={}, obs_err={}, finidat_root='', \
-          resubmit_years=0):
+          resubmit_years=0, restart_option='end', restart_n=1):
     read_parm_list(self, parm_list=parm_list)
     if (ensemble_file == ''):
       create_samples(self, sampletype=sampletype, parm_list=parm_list,nsamples=nsamples)
@@ -226,6 +230,8 @@ class ELMcase():
       self.ensemble_resubmit_years = int(resubmit_years)
     except Exception:
       self.ensemble_resubmit_years = 0
+    self.ensemble_restart_option = str(restart_option)
+    self.ensemble_restart_n = int(restart_n)
     create_ensemble_script(self)
     self.get_default_parms()
     #Variables for surrogate model
@@ -928,16 +934,21 @@ class ELMcase():
     print("CASE directory is: "+self.casedir)
     #create the case
     timestr=self.cime_walltime_string()
+    # PHS is an ELM build-namelist option in this checkout, not a registered
+    # CIME alias. Keep the marker on ``self.compset`` for setup_case(), but
+    # pass the underlying BGC compset to create_newcase().
+    cime_compset = (self.compset[:-3] if self.compset.endswith('PHS')
+                    else self.compset)
     #IF the resolution is user defined (site), we will first create a case with 
     #original resolution to get them correct domain, surface and land use files.
     if (self.apptainer != ''):
       cmd = 'apptainer exec --bind '+self.apptainer_bind+' --pwd '+self.modelroot+'/cime/scripts '+ \
               self.apptainer+' ./create_newcase --case '+self.casedir+ \
-           ' --mach docker --compset '+self.compset+' --res '+self.res+' --walltime '+timestr+ \
+           ' --mach docker --compset '+cime_compset+' --res '+self.res+' --walltime '+timestr+ \
            ' --handle-preexisting-dirs u' 
     else:
       cmd = './create_newcase --case '+self.casedir+' --mach '+self.machine+' --compset '+ \
-           self.compset+' --res '+self.res+' --walltime '+timestr+' --handle-preexisting-dirs u'
+           cime_compset+' --res '+self.res+' --walltime '+timestr+' --handle-preexisting-dirs u'
     cime_driver = getattr(self, 'cime_driver', '')
     if not cime_driver and (self.machine in ['pathfinder', 'docker'] or self.apptainer != ''):
       cime_driver = 'mct'
@@ -1461,6 +1472,12 @@ class ELMcase():
             self.humhol=True
     if ('ad_spinup' in self.casename):    #Turn on supplemental P for ad spinup
         self.customize_namelist(variable='suplphos',value="'ALL'")
+    elif (self.nutrients == 'CNP' and
+          'ED' not in self.compset and 'FATES' not in self.compset and
+          'suplphos' not in self.case_options):
+        # ELM initializes suplphos to ALL, so an omitted config entry would
+        # otherwise leave P limitation disabled in final/transient cases.
+        self.customize_namelist(variable='suplphos',value="'NONE'")
 
     #set domain file information
     if (domainfile == ''):

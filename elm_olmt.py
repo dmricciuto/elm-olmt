@@ -318,8 +318,19 @@ def main():
     
     # Biogeochemistry options
     nutrients = cfg['biogeochemistry']['nutrients']
+    # Preserve OLMT's historical CN accelerated spinup for CNP workflows,
+    # while allowing calibrated CNP cases to carry P through that phase.
+    ad_spinup_nutrients = cfg['biogeochemistry'].get(
+        'ad_spinup_nutrients', 'CN' if nutrients == 'CNP' else nutrients)
+    if ad_spinup_nutrients not in ('CN', 'CNP') and nutrients in ('CN', 'CNP'):
+        raise ValueError('ad_spinup_nutrients must be CN or CNP for CN/CNP runs')
+    if nutrients == 'CN' and ad_spinup_nutrients == 'CNP':
+        raise ValueError('ad_spinup_nutrients cannot be CNP when final nutrients is CN')
     nutrient_comp = cfg['biogeochemistry'].get('nutrient_comp','')
     soil_decomp = cfg['biogeochemistry'].get('soil_decomp','')
+    plant_hydraulics = str(cfg['biogeochemistry'].get(
+        'plant_hydraulics', False)).strip().lower() in (
+            'true', '.true.', '1', 'yes', 'on')
     print(f"Running {runtype} simulation with {nutrients} nutrients")
     #print('\n')
     
@@ -352,6 +363,8 @@ def main():
 
     # Ensemble options
     ensemble_resubmit_years = resubmit_years
+    ensemble_restart_option = 'end'
+    ensemble_restart_n = 1
     surrogate_exclude_zeros = False
     surrogate_zero_threshold = 0.0
     if ('ensemble' in cfg):
@@ -365,6 +378,8 @@ def main():
             ensemble_file = cfg['ensemble'].get('ensemble_file','')
             finidat_root = cfg['ensemble'].get('finidat_root', '')
             ensemble_resubmit_years = cfg['ensemble'].get('resubmit_years', resubmit_years)
+            ensemble_restart_option = cfg['ensemble'].get('restart_option', 'end')
+            ensemble_restart_n = cfg['ensemble'].get('restart_n', 1)
     else:
         parm_list = ''
         ensemble_resubmit_years = resubmit_years
@@ -411,6 +426,8 @@ def main():
         #print('Case options:')
         #for key, value in case_options.items():
         #    print(f"  {key}: {value}")  
+    if runtype == 'site' and str(sitegroup).strip().lower() == 'fluxnet_shuttle_peatlands':
+        case_options.setdefault('use_humhol', '.true.')
     
     if 'parameters' in cfg:
         all_parameters = cfg['parameters'].copy()
@@ -454,6 +471,10 @@ def main():
             def_postproc_startyear = run_startyear + nyears_trans
             def_postproc_endyear = run_startyear + nyears_trans + max([treatment_options[t]['nyears'] for t in treatments]) - 1
         postproc_vars = cfg['postprocessing'].get('variables', get_default_diag_vars(nutrients, use_fates))
+        if postproc_vars is False:
+            # ConfigObj parses ``variables = false`` as a boolean. Treat it as
+            # an empty output request for spinup-only ensemble runs.
+            postproc_vars = []
         postproc_startyear = cfg['postprocessing'].get('startyear', def_postproc_startyear)
         postproc_endyear = cfg['postprocessing'].get('endyear', def_postproc_endyear)
         postproc_freq = cfg['postprocessing'].get('frequency', 'monthly')
@@ -585,7 +606,8 @@ def main():
         depends=[-1]
     else:
         if (nyears_ad > 0):
-            compsets.append(compset_type+'1850'+compset_base.replace('CNP','CN'))  #ad_spinup
+            ad_compset_base = ad_spinup_nutrients+nutrient_comp+soil_decomp+'BC'
+            compsets.append(compset_type+'1850'+ad_compset_base)  # ad_spinup
             suffix.append('ad_spinup')
             startyear.append(1)
             nyears.append(nyears_ad)
@@ -639,6 +661,13 @@ def main():
             startyear.append(int(treatment_startyear))
         else:
             startyear.append(startyear[ncases_pretreatment-1]+ nyears[ncases_pretreatment-1])
+
+    # PHS is a build-namelist mode in ELM. Carry its compset marker through
+    # every phase so ELMcase appends the required -hydrstress option while
+    # preserving OLMT's ordinary multi-phase BGC case chain.
+    if plant_hydraulics:
+        compsets = [comp if 'PHS' in comp else comp+'PHS'
+                    for comp in compsets]
 
     # Warmed treatments can use an untreated treatment as a runtime-generated
     # soil-temperature reference without changing the restart predecessor.
@@ -730,22 +759,29 @@ def main():
 
     shuttle_config = cfg.get('fluxnet_shuttle', {})
     shuttle_enabled = shuttle_config.get(
-        'enabled', str(sitegroup).strip().lower() == 'fluxnet_shuttle')
+        'enabled', str(sitegroup).strip().lower() in
+        ('fluxnet_shuttle', 'fluxnet_shuttle_peatlands'))
     shuttle_inputs = {}
     if shuttle_enabled:
         if runtype != 'site' or mettype != 'site' or not use_cpl_bypass:
             raise ValueError('[fluxnet_shuttle] requires site runs with mettype=site and use_cpl_bypass=True')
         if sites == [''] or 'all' in sites:
             raise ValueError('[fluxnet_shuttle] requires explicit site IDs')
-        from tools.fluxnet_shuttle_to_olmt import cached_site, sync_site
+        from tools.fluxnet_shuttle_to_olmt import MAX_GAP_HOURS, _sha256, cached_site, sync_site
         shuttle_root = shuttle_config.get('output_root', os.path.join(
             inputdata, 'atm', 'datm7', 'CLM1PT_data', 'fluxnet_shttle'))
+        ch4_base_file = shuttle_config.get('ch4_base_file', None)
+        max_gap_hours = int(shuttle_config.get('max_gap_hours', MAX_GAP_HOURS))
         for shuttle_site in sites:
             if os.environ.get('OLMT_SHUTTLE_PREPARED') == '1':
-                result = cached_site(shuttle_site, shuttle_root)
+                result = cached_site(shuttle_site, shuttle_root,
+                                     _sha256(ch4_base_file) if ch4_base_file else None,
+                                     max_gap_hours)
             else:
                 result = sync_site(shuttle_site, shuttle_root,
-                                   height=shuttle_config.get('height', None))
+                                   height=shuttle_config.get('height', None),
+                                   ch4_base_path=ch4_base_file,
+                                   max_gap_hours=max_gap_hours)
             shuttle_inputs[shuttle_site] = result['directory']
             print('FLUXNET Shuttle '+shuttle_site+': '+
                   ('reusing ' if result['reused'] else 'saved ')+result['directory'])
@@ -874,6 +910,8 @@ def main():
             cases[c].add_fates_parameter = add_fates_parameter
         if 'surface_data' in cfg:
             cases[c].add_surfdata = add_surfdata
+        if 'peatland_topounits' in cfg:
+            cases[c].peatland_topounit_options = cfg['peatland_topounits'].copy()
 
         # Get forcing information
         print('Getting forcing information')
@@ -916,6 +954,9 @@ def main():
             if (has_obs and site != ''):
                 cases[c].obs = {}
                 cases[c].obs_err = {}
+                cases[c].obs_startyear = int(obs_startyear)
+                cases[c].obs_endyear = int(obs_endyear)
+                cases[c].obs_frequency = postproc_freq.lower()
                 cases[c].nobs_vars = len(obs_vars)
                 for v in obs_vars:
                     if not v in postproc_vars:
@@ -981,16 +1022,18 @@ def main():
                 # Get the ensemble file from the first site and case
                 cases[c].setup_ensemble(parm_list=parm_list,np_ensemble=np_ensemble,nsamples=nsamples, \
                     ensemble_file = ensemble_file, obs=cases[c].obs, obs_err=cases[c].obs_err, \
-                        finidat_root=finidat_root, resubmit_years=ensemble_resubmit_years)
+                        finidat_root=finidat_root, resubmit_years=ensemble_resubmit_years, \
+                        restart_option=ensemble_restart_option, restart_n=ensemble_restart_n)
                 ensemble_file = cases[c].ensemble_file
             else:
                 thisfinidat_root = ''
-                if (c == 0):
+                if (c == 0 or treatment_only):
                     thisfinidat_root = finidat_root.replace(sites[0], site)
                 # Use the ensemble file for subsequent cases and sites
                 cases[c].setup_ensemble(parm_list=parm_list,np_ensemble=np_ensemble,nsamples=nsamples, \
                     ensemble_file = ensemble_file, obs=cases[c].obs, obs_err=cases[c].obs_err, \
-                        finidat_root=thisfinidat_root, resubmit_years=ensemble_resubmit_years)
+                        finidat_root=thisfinidat_root, resubmit_years=ensemble_resubmit_years, \
+                        restart_option=ensemble_restart_option, restart_n=ensemble_restart_n)
         if ('20TR' in compsets[c] and not use_fates):
             # Get the dynamic PFT data
             cases[c].mask_grid = getattr(cases[0], 'mask_grid', [])          #Get the mask from the first case

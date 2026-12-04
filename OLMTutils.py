@@ -156,7 +156,7 @@ def get_site_info(inputdata, sitegroup='AmeriFlux', sftp=None, use_crop=False, n
         npfts = int(npfts)
     elif(use_crop):
         npfts = 15
-    elif sitegroup.lower() == 'peatlands':
+    elif sitegroup.lower() in ('peatlands', 'fluxnet_shuttle_peatlands'):
         npfts = 22
     else:
         npfts = 17

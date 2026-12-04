@@ -39,6 +39,9 @@ OBS_FIELDS = {
     "EFLX_LH_TOT": ("LE_F_MDS", "LE_RANDUNC", "W m-2"),
     "FSH": ("H_F_MDS", "H_RANDUNC", "W m-2"),
 }
+# AmeriFlux BASE FCH4 is nmol CH4 m-2 s-1; ELM FCH4 is kg C m-2 s-1.
+FCH4_NMOL_TO_KGC = 12.0107e-12
+CH4_OBS_VERSION = 1
 UNITS = {
     "TBOT": "K", "QBOT": "kg/kg", "WIND": "m/s", "PSRF": "Pa",
     "FSDS": "W/m2", "FLDS": "W/m2", "PRECTmms": "kg/m2/s", "ZBOT": "m",
@@ -46,6 +49,17 @@ UNITS = {
 PLOT_STYLE_VERSION = 2
 FORCING_TIME_VERSION = 2  # FLUXNET local standard time -> ELM UTC clock
 PLOT_VARIABLES = ("TBOT", "QBOT", "WIND", "PSRF", "FSDS", "FLDS", "PRECTmms", "ZBOT")
+MAX_GAP_HOURS = 24
+# Bounds in the FLUXNET source units, before hourly aggregation and conversion.
+MET_BOUNDS = {
+    "TBOT": (180 - 273.15, 350 - 273.15),  # C
+    "VPD": (0, 150),                          # hPa
+    "WIND": (0, 100),                         # m s-1
+    "PSRF": (50, 150),                        # kPa
+    "FSDS": (0, 1500),                        # W m-2
+    "FLDS": (0, 1000),                        # W m-2
+    "PRECTmms": (0, 500),                    # mm per source interval
+}
 
 
 class ShuttleUnavailableError(RuntimeError):
@@ -129,24 +143,22 @@ def _numeric(frame, names):
     raise ValueError("Missing required FLUXNET field: " + " or ".join(names))
 
 
-def _temperature(frame, names):
-    """Use the MDS temperature where the preferred product is impossible."""
-    values, source = _numeric(frame, names)
-    valid = values.between(180 - 273.15, 350 - 273.15)
-    invalid = ~valid
-    if invalid.any() and source != "TA_F_MDS" and "TA_F_MDS" in frame:
-        mds, _ = _numeric(frame, ("TA_F_MDS",))
-        replace = invalid & mds.between(180 - 273.15, 350 - 273.15)
-        values = values.where(~replace, mds)
+def _met_values(frame, outvar, names):
+    """Use the first physically valid source at each native timestep."""
+    lower, upper = MET_BOUNDS[outvar]
+    values = pd.Series(np.nan, index=frame.index, dtype=float)
+    sources = []
+    for name in names:
+        if name not in frame:
+            continue
+        candidate, _ = _numeric(frame, (name,))
+        replace = values.isna() & candidate.between(lower, upper)
+        values = values.where(~replace, candidate)
         if replace.any():
-            source += f"; TA_F_MDS for {int(replace.sum())} invalid records"
-    invalid = ~values.between(180 - 273.15, 350 - 273.15)
-    if invalid.any():
-        index = int(np.flatnonzero(invalid.to_numpy())[0])
-        stamp = frame["TIMESTAMP_START"].iloc[index]
-        raise ValueError(f"Invalid air temperature at {stamp}: {values.iloc[index]} C "
-                         f"(source {source}; no valid TA_F_MDS replacement)")
-    return values, source
+            sources.append(f"{name}: {int(replace.sum())}")
+    if not any(name in frame for name in names):
+        raise ValueError("Missing required FLUXNET field: " + " or ".join(names))
+    return values, "; ".join(sources)
 
 
 def _utc_offset_hours(archive):
@@ -172,7 +184,9 @@ def _utc_offset_hours(archive):
     return int(offset)
 
 
-def _hourly_forcing(frame, utc_offset_hours):
+def _hourly_forcing(frame, utc_offset_hours, max_gap_hours=MAX_GAP_HOURS):
+    if max_gap_hours < 0:
+        raise ValueError("max_gap_hours must be nonnegative")
     if "TIMESTAMP_START" not in frame:
         raise ValueError("Hourly product has no TIMESTAMP_START")
     stamps = pd.to_datetime(frame["TIMESTAMP_START"].astype(str), format="%Y%m%d%H%M", errors="coerce")
@@ -181,10 +195,7 @@ def _hourly_forcing(frame, utc_offset_hours):
     data = pd.DataFrame(index=pd.DatetimeIndex(stamps))
     source_fields = {}
     for outvar, names in MET_FIELDS.items():
-        if outvar == "TBOT":
-            values, source_fields[outvar] = _temperature(frame, names)
-        else:
-            values, source_fields[outvar] = _numeric(frame, names)
+        values, source_fields[outvar] = _met_values(frame, outvar, names)
         data[outvar] = values.to_numpy(dtype=float)
     minutes = set(data.index.minute)
     if minutes == {0, 30}:
@@ -192,7 +203,8 @@ def _hourly_forcing(frame, utc_offset_hours):
         if (counts != 2).any():
             raise ValueError("Half-hourly product has missing timesteps")
         precip = data["PRECTmms"].resample("h").sum(min_count=2)
-        data = data.resample("h").mean()
+        counts = data.resample("h").count()
+        data = data.resample("h").mean().where(counts.eq(2))
         data["PRECTmms"] = precip
     elif minutes != {0}:
         raise ValueError(f"Expected hourly or half-hourly timestamps; found minutes {minutes}")
@@ -205,8 +217,13 @@ def _hourly_forcing(frame, utc_offset_hours):
         missing = data[var].isna()
         missing_counts[var] = int(missing.sum())
         if missing.any():
-            raise ValueError(f"{var} has {missing.sum()} missing hourly values in the selected product; "
-                             "choose a complete FLUXNET product before running ELM")
+            runs = missing.groupby(missing.ne(missing.shift()).cumsum()).transform("sum")
+            largest = int(runs[missing].max())
+            if largest > max_gap_hours:
+                first = data.index[(missing & runs.gt(max_gap_hours))][0]
+                raise ValueError(f"{var} has a {largest}-hour forcing gap starting near {first}; "
+                                 f"maximum automatic gap fill is {max_gap_hours} hours")
+            data[var] = data[var].interpolate(method="time").ffill().bfill()
     data["TBOT"] += 273.15
     data["PSRF"] *= 1000.0  # kPa -> Pa
     vpd_pa = data.pop("VPD") * 100.0  # hPa -> Pa
@@ -358,7 +375,55 @@ def replot_site(site_root, site):
     provenance_file.write_text(json.dumps(provenance, indent=2) + "\n")
 
 
-def _write_observations(path, frame, site):
+def _ch4_base_rows(path, site):
+    """Aggregate measured AmeriFlux BASE FCH4 to well-covered months."""
+    path = Path(path)
+    if not path.is_file():
+        raise FileNotFoundError(f"AmeriFlux BASE methane file not found: {path}")
+    if path.suffix.lower() == ".zip":
+        with ZipFile(path) as archive:
+            members = [name for name in archive.namelist() if re.search(
+                rf"(?:^|/)AMF_{re.escape(site)}_BASE_(?:HH|HR)_.*\.csv$", name, re.I)]
+            if len(members) != 1:
+                raise ValueError(f"Expected one {site} BASE_HH/HR CSV in {path}; found {members}")
+            member = members[0]
+            with archive.open(member) as source:
+                frame = pd.read_csv(source, usecols=lambda col: col in ("TIMESTAMP_START", "FCH4"),
+                                    dtype={"TIMESTAMP_START": str}, low_memory=False)
+    elif path.suffix.lower() == ".csv":
+        member = path.name
+        frame = pd.read_csv(path, usecols=lambda col: col in ("TIMESTAMP_START", "FCH4"),
+                            dtype={"TIMESTAMP_START": str}, low_memory=False)
+    else:
+        raise ValueError("AmeriFlux BASE methane input must be a ZIP or CSV")
+    frequency = re.search(r"_BASE_(HH|HR)_", Path(member).name, re.I)
+    if frequency is None or not {"TIMESTAMP_START", "FCH4"}.issubset(frame.columns):
+        raise ValueError(f"{member} must be a BASE_HH/HR file with TIMESTAMP_START and FCH4")
+    samples_per_hour = 2 if frequency.group(1).upper() == "HH" else 1
+    stamps = pd.to_datetime(frame["TIMESTAMP_START"], format="%Y%m%d%H%M", errors="coerce")
+    if stamps.isna().any() or stamps.duplicated().any():
+        raise ValueError(f"Invalid or duplicate BASE methane timestamps in {member}")
+    flux = pd.to_numeric(frame["FCH4"], errors="coerce")
+    flux = flux.mask(flux <= -9990)
+    monthly = pd.DataFrame({"flux": flux.to_numpy()}, index=stamps).groupby(pd.Grouper(freq="MS"))
+    rows = []
+    for month, values in monthly:
+        if values.empty:
+            continue
+        observed = values["flux"].dropna()
+        expected = month.days_in_month * 24 * samples_per_hour
+        if len(observed) / expected < 0.8:
+            continue
+        mean = float(observed.mean()) * FCH4_NMOL_TO_KGC
+        error = max(abs(mean) * 0.15, FCH4_NMOL_TO_KGC)
+        rows.append((site, "FCH4", month.year, month.month, mean, error,
+                     "AmeriFlux BASE FCH4", "kg C m-2 s-1"))
+    if not rows:
+        raise ValueError(f"No months in {member} have at least 80% valid FCH4 measurements")
+    return rows
+
+
+def _write_observations(path, frame, site, extra_rows=()):
     if "TIMESTAMP" not in frame:
         raise ValueError("Monthly product has no TIMESTAMP")
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -377,6 +442,7 @@ def _write_observations(path, frame, site):
             if not np.isfinite(err) or err <= 0:
                 err = max(abs(val) * .15, 1.0 if model_var not in ("EFLX_LH_TOT", "FSH") else 10.0)
             rows.append((site, model_var, stamp.year, stamp.month, val, err, source, units))
+    rows.extend(extra_rows)
     if not rows:
         raise ValueError("No supported monthly flux observations in product")
     with path.open("w", newline="") as handle:
@@ -406,7 +472,8 @@ def _measurement_height(archive):
     return None
 
 
-def prepare(site, site_root, archive_path, metadata, height):
+def prepare(site, site_root, archive_path, metadata, height, ch4_base_path=None,
+            max_gap_hours=MAX_GAP_HOURS):
     with ZipFile(archive_path) as archive:
         utc_offset = _utc_offset_hours(archive)
         met_member = next((f for f in ("HH", "HR") if any(
@@ -415,7 +482,7 @@ def prepare(site, site_root, archive_path, metadata, height):
         if met_member is None:
             raise ValueError("ZIP has no FLUXMET/FULLSET hourly forcing CSV")
         forcing, first, last, fields, fills, edge_hours = _hourly_forcing(
-            _read_table(archive, met_member), utc_offset)
+            _read_table(archive, met_member), utc_offset, max_gap_hours)
         observations = _read_table(archive, "MM")
         height = height if height is not None else _measurement_height(archive)
     if height is None:
@@ -424,9 +491,10 @@ def prepare(site, site_root, archive_path, metadata, height):
     lon = float(metadata["location_long"])
     met_path = site_root / "all_hourly.nc"
     obs_path = site_root / "observations.csv"
+    ch4_rows = _ch4_base_rows(ch4_base_path, site) if ch4_base_path else []
     _write_forcing(met_path, forcing, first, last, lat, lon, height, utc_offset)
     _plot_forcing(site_root, site, forcing, height)
-    obs_count = _write_observations(obs_path, observations, site)
+    obs_count = _write_observations(obs_path, observations, site, ch4_rows)
     with archive_path.open("rb") as archive_input:
         checksum = hashlib.sha256()
         for chunk in iter(lambda: archive_input.read(1024 * 1024), b""):
@@ -442,7 +510,14 @@ def prepare(site, site_root, archive_path, metadata, height):
         "forcing_time_version": FORCING_TIME_VERSION,
         "boundary_hours_filled": edge_hours,
         "forcing_source_fields": fields, "missing_hourly_values": fills,
+        "gap_fill_limit_hours": max_gap_hours,
+        "gap_fill_method": "valid alternate source, then linear time interpolation; nearest at record edges",
         "forcing_years": [first, last], "observation_rows": obs_count,
+        "ch4_base_sha256": _sha256(ch4_base_path) if ch4_base_path else None,
+        "ch4_obs_version": CH4_OBS_VERSION if ch4_base_path else None,
+        "ch4_observation_months": len(ch4_rows),
+        "ch4_source_file": Path(ch4_base_path).name if ch4_base_path else None,
+        "ch4_source_product": "AmeriFlux BASE" if ch4_base_path else None,
         "plot_style_version": PLOT_STYLE_VERSION,
         "license": "CC BY 4.0; cite the product and follow the ZIP data use document",
     }
@@ -465,7 +540,8 @@ def _record_current(root, site, version):
     temporary.replace(pointer)
 
 
-def cached_site(site, output_root):
+def cached_site(site, output_root, ch4_base_sha256=None,
+                max_gap_hours=MAX_GAP_HOURS):
     """Return the selected complete site version without network access."""
     root = Path(output_root)
     pointer = root / f"current_{site}.txt"
@@ -483,6 +559,10 @@ def cached_site(site, output_root):
         except (OSError, ValueError):
             continue
         if (provenance.get("site") == site and provenance.get("archive_sha256")
+                and (ch4_base_sha256 is None or
+                     (provenance.get("ch4_base_sha256") == ch4_base_sha256 and
+                      provenance.get("ch4_obs_version") == CH4_OBS_VERSION))
+                and provenance.get("gap_fill_limit_hours", MAX_GAP_HOURS) == max_gap_hours
                 and provenance.get("forcing_time_version", 0) >= FORCING_TIME_VERSION):
             return {"site": site, "directory": str(version.resolve()), "reused": True,
                     "archive_sha256": provenance["archive_sha256"],
@@ -510,7 +590,8 @@ def _docker_host_refresh_hint(site, output_root):
             "\nThen retry the OLMT command in Docker.")
 
 
-def sync_site(site, output_root, snapshot_file=None, archive_path=None, height=None):
+def sync_site(site, output_root, snapshot_file=None, archive_path=None, height=None,
+              ch4_base_path=None, max_gap_hours=MAX_GAP_HOURS):
     """Fetch a fresh product, reusing a complete local version if unchanged.
 
     A temporary download is always compared with saved archive hashes. Nothing
@@ -521,6 +602,7 @@ def sync_site(site, output_root, snapshot_file=None, archive_path=None, height=N
         raise ValueError("site must look like US-MMS")
     output_root = Path(output_root)
     output_root.mkdir(parents=True, exist_ok=True)
+    ch4_hash = _sha256(ch4_base_path) if ch4_base_path else None
     with tempfile.TemporaryDirectory(prefix=f"shuttle-{site}-") as temporary:
         temporary = Path(temporary)
         try:
@@ -528,7 +610,7 @@ def sync_site(site, output_root, snapshot_file=None, archive_path=None, height=N
         except ShuttleUnavailableError as exc:
             host_hint = _docker_host_refresh_hint(site, output_root)
             try:
-                result = cached_site(site, output_root)
+                result = cached_site(site, output_root, ch4_hash, max_gap_hours)
             except FileNotFoundError:
                 raise ShuttleUnavailableError(
                     f"{exc}; no UTC-aligned cached {site} product is available.{host_hint}"
@@ -561,6 +643,9 @@ def sync_site(site, output_root, snapshot_file=None, archive_path=None, height=N
             except (OSError, ValueError):
                 continue
             if (provenance.get("archive_sha256") == incoming_hash
+                    and provenance.get("ch4_base_sha256") == ch4_hash
+                    and (not ch4_hash or provenance.get("ch4_obs_version") == CH4_OBS_VERSION)
+                    and provenance.get("gap_fill_limit_hours", MAX_GAP_HOURS) == max_gap_hours
                     and provenance.get("forcing_time_version", 0) >= FORCING_TIME_VERSION):
                 if provenance.get("plot_style_version", 0) < PLOT_STYLE_VERSION or any(
                     not (version / "plots" / f"{name}.png").is_file() for name in PLOT_VARIABLES
@@ -576,10 +661,13 @@ def sync_site(site, output_root, snapshot_file=None, archive_path=None, height=N
             destination = output_root / f"1x1pt_{site}_{datetime.now(timezone.utc):%Y%m%dT%H%M%S%f}"
         with tempfile.TemporaryDirectory(prefix=f".1x1pt_{site}_", dir=output_root) as staging_name:
             staging = Path(staging_name)
-            provenance = prepare(site, staging, archive, metadata, height)
+            provenance = prepare(site, staging, archive, metadata, height,
+                                 ch4_base_path, max_gap_hours)
             raw = staging / "raw"
             raw.mkdir()
             shutil.copy2(archive, raw / archive.name)
+            if ch4_base_path:
+                shutil.copy2(ch4_base_path, raw / Path(ch4_base_path).name)
             shutil.copy2(snapshot, staging / "shuttle_snapshot.csv")
             staging.rename(destination)
         _record_current(output_root, site, destination)
@@ -595,6 +683,10 @@ def main(argv=None):
     parser.add_argument("--snapshot-file", type=Path, help="Reuse an existing Shuttle snapshot")
     parser.add_argument("--archive", type=Path, help="Prepare an already downloaded product ZIP")
     parser.add_argument("--height", type=float, help="Override meteorology height from BIF metadata, in meters")
+    parser.add_argument("--max-gap-hours", type=int, default=MAX_GAP_HOURS,
+                        help=f"Largest consecutive forcing gap to fill automatically (default: {MAX_GAP_HOURS} hours)")
+    parser.add_argument("--ch4-base-file", type=Path,
+                        help="AmeriFlux BASE ZIP or HH/HR CSV with measured FCH4")
     parser.add_argument("--replot", action="store_true", help="Regenerate plots from the selected saved NetCDF without downloading")
     args = parser.parse_args(argv)
     if not re.fullmatch(r"[A-Za-z]{2}-[A-Za-z0-9]{3}", args.site):
@@ -603,7 +695,8 @@ def main(argv=None):
         result = cached_site(args.site, args.output_root)
         replot_site(result["directory"], args.site)
     else:
-        result = sync_site(args.site, args.output_root, args.snapshot_file, args.archive, args.height)
+        result = sync_site(args.site, args.output_root, args.snapshot_file, args.archive,
+                           args.height, args.ch4_base_file, args.max_gap_hours)
     print(json.dumps(result, indent=2))
 
 

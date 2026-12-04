@@ -54,6 +54,62 @@ Use `sitegroup = fluxnet_shuttle` in an OLMT site config to select these sites
 and enable Shuttle forcing automatically. Building the catalogue does not
 create forcing files for all sites; those are prepared individually when needed.
 
+## Wetland subset with ELM-Peatlands-Microbe PFTs
+
+`fluxnet_shuttle_peatlands` contains all 41 sites labelled `WET` in this
+catalogue (40 AmeriFlux and one ICOS). The name is an OLMT sitegroup name:
+it includes marshes and a wetland forest that are not necessarily peatlands.
+Its site metadata and available years are copied from `fluxnet_shuttle`.
+The PFT file uses the 22-PFT order in
+`parameter_files/clm_params_Peatlands_Microbe_20260924.nc`: peatland boreal
+tree PFTs 3 and 5, peatland shrub 14, moss 18, and sedge 19 where suitable.
+The existing Peatlands mappings for CA-ARB, CA-ARF, and CA-Mer are retained.
+US-MBP uses a provisional 50% peatland shrub / 50% moss mixture, consistent
+with the [US Forest Service description of Sphagnum and ericaceous shrubs](https://research.fs.usda.gov/nrs/forestsandranges/locations/marcell).
+For other sites, name-based bog, fen, marsh, and forest proxies are recorded
+with their confidence in `fluxnet_shuttle_peatlands_catalog.csv`; these are
+starting estimates, not measured vegetation fractions. Coastal salt marshes
+use a C4 grass proxy because this parameter file has no salt-marsh PFT.
+
+To rebuild the subset after updating the parent catalogue and install it:
+
+```bash
+python3 tools/build_fluxnet_shuttle_peatlands_sitegroup.py
+cp inputdata/PTCLM/fluxnet_shuttle_peatlands_* ../inputdata/lnd/clm2/PTCLM/
+```
+
+For a site run, set `sitegroup = fluxnet_shuttle_peatlands`, select an explicit
+site such as `US-MBP`, and use the ELM-Peatlands-Microbe parameter file with
+`maxpatch_pft = 22`. The new group enables Shuttle forcing automatically for
+AmeriFlux sites. GL-NuF is retained in the metadata-only subset, but the
+current OLMT Shuttle converter accepts only AmeriFlux products and cannot
+prepare GL-NuF forcing yet; set `[fluxnet_shuttle] enabled = false` and supply
+other forcing to use that site. The surface upgrade expands natural-PFT and
+phenology dimensions to 22. Site simulations other than SPRUCE default to two
+connected bog topounits: 50% hollow and 50% hummock, 0.15 m relief, 3 m peat
+below the hollow, and a 1 m lateral connection. Both topounits are flagged as
+bog, and the hummock drains toward the hollow. These are provisional model
+assumptions, not measured site geometry. `use_humhol` is enabled by default for
+this sitegroup; setting it to `.false.` explicitly disables the two-bog setup.
+The soil-data file has no site rows, so OLMT retains gridded soil texture.
+
+Override the provisional geometry in the site `.cfg` as needed:
+
+```ini
+[peatland_topounits]
+hollow_fraction = 0.5
+relief_m = 0.15
+peat_depth_m = 3.0
+lateral_distance_m = 1.0
+drainage_outlet_depth_m = 0.4
+till_ksat_mm_per_day = 0.1
+```
+
+Peat depth is measured from the hollow surface to a shared peat/till
+interface, so the hummock peat depth is `peat_depth_m + relief_m`. The
+drainage outlet depth and till conductivity are also provisional. The
+`[surface_data]` section can still override individual surface variables.
+
 ## Forcing and observations for an individual site
 
 `tools/fluxnet_shuttle_to_olmt.py` discovers one AmeriFlux product through the
@@ -95,14 +151,19 @@ The output is:
 The converter accepts `FLUXMET_HH`/`FLUXMET_HR` and
 `FULLSET_HH`/`FULLSET_HR` products. For `HH`, it averages each pair of
 half-hourly meteorology values to one hourly value and sums the two
-precipitation amounts before converting to a rate. It uses the consolidated `*_F`
-meteorology fields, removes February 29 for ELM's no-leap calendar, converts
+precipitation amounts before converting to a rate. It prefers the consolidated `*_F`
+meteorology fields, then uses a physically valid MDS or ERA alternative for
+individual bad or missing records. It removes February 29 for ELM's no-leap calendar, converts
 the source units, derives specific humidity from temperature, vapor pressure
 deficit, and pressure, and packs the seven required meteorology fields as
 `int16` with `scale_factor` and `add_offset`. It reads the measurement height
-from the archive's BIF metadata; `--height` overrides that value. If any
-hourly forcing value is missing after using the product's consolidated fields,
-conversion stops with an error. No interior gap filling is applied.
+from the archive's BIF metadata; `--height` overrides that value. Remaining
+short gaps are filled by time interpolation (nearest value at a record edge).
+The default maximum consecutive gap is 24 hours; longer gaps stop conversion
+with the affected variable, length, and time. Set `--max-gap-hours N` on the
+converter command or `max_gap_hours = N` in the config's `[fluxnet_shuttle]`
+section to change this limit. The number of filled hourly values for each
+variable, selected source counts, and gap limit are recorded in `provenance.json`.
 FLUXNET hourly timestamps are local standard time without daylight saving
 time. The converter reads `UTC_OFFSET` from the product's BIF table and shifts
 all meteorology to the UTC clock used by ELM's CPL_BYPASS solar geometry before
@@ -143,6 +204,57 @@ variables = FPSN, EFLX_LH_TOT
 startyear = 1999
 endyear = 2023
 ```
+
+For a nonensemble run, also include `[postprocessing]` with a matching
+frequency and year range. After the model run finishes, OLMT saves plots in
+the case's `diagnostics/` directory. Variables listed in `[observations]`
+appear over the model line, with a shaded uncertainty
+range where one is available. Missing observations are omitted. This is a
+plot comparison; it does not calculate calibration scores.
+
+### Methane observations
+
+The Shuttle AmeriFlux `FLUXNET/FULLSET` ZIP does not provide methane flux.
+AmeriFlux calls measured methane flux `FCH4` in its separate BASE product,
+in `nmol CH4 m-2 s-1`. Download the US-MBP BASE ZIP from AmeriFlux using your
+AmeriFlux account and put it under the inputdata directory. Then add its path
+to a single-site OLMT config:
+
+```ini
+[fluxnet_shuttle]
+# Replace this example name with the downloaded BASE ZIP filename.
+ch4_base_file = /inputdata/atm/datm7/CLM1PT_data/fluxnet_shttle/AMF_US-MBP_BASE-BADM.zip
+
+[observations]
+location = shuttle
+format = table
+variables = FCH4
+```
+
+The path may also point to the extracted `AMF_US-MBP_BASE_HH_*.csv` or
+`AMF_US-MBP_BASE_HR_*.csv`. On Docker, put the file under the host inputdata
+directory; the wrapper translates `/inputdata/...` to the matching host path.
+Enable ELM methane output with `use_lch4 = .true.` in `[case_options]`.
+The converter selects measured `FCH4`, skips missing values, and writes a
+monthly mean only when at least 80% of that month's half-hourly or hourly
+readings are valid. It converts to `kg C m-2 s-1`, matching ELM's `FCH4`
+history field, and estimates uncertainty as the larger of 15% of the monthly
+mean's magnitude or 1 nmol CH4 m-2 s-1. These BASE methane values are **not
+gap-filled**. The BASE file is copied into the saved site's `raw/` directory;
+its SHA-256, filename, and number of usable months are recorded in
+`provenance.json`. A changed BASE file creates a new saved site version even
+if the Shuttle ZIP is unchanged. For a data-only conversion outside OLMT, use
+`--ch4-base-file /path/to/AMF_US-MBP_BASE-BADM.zip`.
+The observed `FCH4` is turbulent flux without a storage correction, so
+compare it with modeled total methane emission with that limitation in mind.
+The uncertainty estimate is a calibration weight, not a reported tower
+uncertainty. Cite the AmeriFlux BASE product separately from the Shuttle
+FLUXNET product.
+
+FLUXNET-CH4 also defines a separate gap-filled methane variable,
+`FCH4_ANNOPTLM`; this BASE importer does not use that product. See the
+[FLUXNET-CH4 variable definitions](https://fluxnet.org/data/fluxnet-ch4-community-product/data-variables/)
+and [AmeriFlux BASE product](https://ameriflux.lbl.gov/data/flux-data-products/base-publish/).
 
 `[fluxnet_shuttle] enabled = true` also enables Shuttle for another sitegroup.
 Set `enabled = false` explicitly to disable it when using the
