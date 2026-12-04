@@ -1,0 +1,47 @@
+file=/output/e3sm_run/SPRMOSS_PHYS5_LOWMOSS_TREAT_DIAG_SMOKE_DOCKER_20261123/SPRMOSS_PHYS5_LOWMOSS_TREAT_DIAG_SMOKE_DOCKER_20261123_g00001_US-SPR_ICB20TRCNPRDCTCBC_TAMB/run/SPRMOSS_PHYS5_LOWMOSS_TREAT_DIAG_SMOKE_DOCKER_20261123_g00001_US-SPR_ICB20TRCNPRDCTCBC_TAMB.elm.h1.2015-01-01-00000.nc
+sizes={'levgrnd': 15, 'levlak': 10, 'levdcmp': 15, 'levsoi': 10, 'time': 365, 'hist_interval': 2, 'lndgrid': 1, 'gridcell': 1, 'topounit': 3, 'landunit': 12, 'column': 48, 'pft': 111}
+variable_count=168
+name	dimensions
+TLAI	time,pft
+ELAI	time,pft
+GPP	time,pft
+NPP	time,pft
+AR	time,pft
+MR	time,pft
+GR	time,pft
+XR	time,pft
+LEAF_MR	time,pft
+FROOT_MR	time,pft
+MOSS_NFIX_TO_NPOOL	time,pft
+FPG	time,column
+FPG_P	time,column
+H2O_MOSS_WC	time,pft
+H2O_MOSS_INTER	time,pft
+H2O_MOSS_STORAGE	time,pft
+MOSS_WATER_POTENTIAL	time,pft
+QFLX_MOSS_SOIL	time,pft
+QFLX_MOSS_ATM	time,pft
+QFLX_MOSS_RAIN	time,pft
+QFLX_MOSS_EVAP	time,pft
+MOSS_UNDERSTORY_FPSN	time,pft
+MOSS_UNDERSTORY_FPSN_COL	time,column
+MOSS_UNDERSTORY_LEAF_MR	time,pft
+MOSS_UNDERSTORY_LEAF_MR_COL	time,column
+MOSS_UNDERSTORY_PAR	time,pft
+MOSS_UNDERSTORY_PAR_LOCAL	time,pft
+MOSS_UNDERSTORY_PAR_TOP	time,pft
+MOSS_UNDERSTORY_PAR_DIRECT	time,pft
+MOSS_UNDERSTORY_PAR_DIFFUSE	time,pft
+ZWT	time,column
+H2OSFC	time,column
+SOILLIQ	time,levgrnd,column
+SOILICE	time,levgrnd,column
+TSOI	time,levgrnd,column
+QVEGT	time,pft
+QSOIL	time,pft
+BTRAN	time,pft
+C14_BACTERIAC_vr	time,levdcmp,column
+C14_CWDC_vr	time,levdcmp,column
+C14_DOMC_vr	time,levdcmp,column
+C14_FUNGIC_vr	time,levdcmp,column
+C14_LITR1C_vr	time,levdcmp,column
