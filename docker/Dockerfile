@@ -44,6 +44,7 @@ RUN apt-get update && apt-get install -y \
 RUN apt-get update -y \
     && apt-get install -y \
     git \
+    ripgrep \
     subversion \
     bzip2 \
     libgmp3-dev \

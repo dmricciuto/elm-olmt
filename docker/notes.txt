@@ -1,0 +1,22 @@
+ARM64 image
+cd ~/models/elm-olmt-default/docker
+
+docker build --platform linux/arm64 -t elmv3:arm64 .
+docker save elmv3:arm64 -o elmv3-arm64.tar
+
+apptainer build --fakeroot elmv3-arm64.sif \
+  docker-archive://elmv3-arm64.tar
+
+AMD64 image
+Run on an AMD64 machine, or use Docker Buildx:
+cd ~/models/elm-olmt-default/docker
+
+docker buildx build \
+  --platform linux/amd64 \
+  --load \
+  -t elmv3:amd64 .
+
+docker save elmv3:amd64 -o elmv3-amd64.tar
+
+apptainer build --fakeroot elmv3-amd64.sif \
+  docker-archive://elmv3-amd64.tar

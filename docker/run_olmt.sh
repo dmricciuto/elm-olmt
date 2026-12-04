@@ -102,7 +102,7 @@ cfg.read(sys.argv[1])
 sitegroup = cfg.get("simulation", "sitegroup", fallback="").strip().lower()
 enabled = (cfg.getboolean("fluxnet_shuttle", "enabled")
            if cfg.has_option("fluxnet_shuttle", "enabled")
-           else sitegroup == "fluxnet_shuttle")
+           else sitegroup in ("fluxnet_shuttle", "fluxnet_shuttle_peatlands"))
 sys.exit(0 if enabled else 1)
 PY
   then
