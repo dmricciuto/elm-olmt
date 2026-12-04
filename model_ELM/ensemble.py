@@ -229,7 +229,7 @@ def write_sbatch(parsed, myfile):
 
 
 def add_pathfinder_multinode_constraint(parsed, machine):
-    """Pin multi-node Pathfinder jobs to Big Loop nodes to avoid mixed allocations."""
+    """Keep multi-node Pathfinder jobs on one node type."""
     if str(machine).lower() != 'pathfinder':
         return parsed
     try:
@@ -237,7 +237,10 @@ def add_pathfinder_multinode_constraint(parsed, machine):
     except Exception:
         nodes = 1
     if nodes > 1:
-        parsed['constraint'] = 'BL'
+        constraint = os.environ.get('OLMT_PATHFINDER_MULTINODE_CONSTRAINT', 'BL').upper()
+        if constraint not in ('BL', 'PF'):
+            raise ValueError('OLMT_PATHFINDER_MULTINODE_CONSTRAINT must be BL or PF')
+        parsed['constraint'] = constraint
     return parsed
 
 
@@ -508,10 +511,14 @@ def create_ensemble_script(self):
         # Ensemble completion is detected from the restart file at the segment
         # end. Global cases otherwise default to 20-year restarts, which can
         # miss the final year for runs whose length is not a multiple of 20.
+        # Diagnostic ensembles may request a finer restart cadence; the
+        # historical end-of-segment behavior remains the default.
         write_case_xmlchange(myfile, self, 'STOP_OPTION', 'nyears')
         write_case_xmlchange(myfile, self, 'STOP_N', segment['run_n'])
-        write_case_xmlchange(myfile, self, 'REST_OPTION', 'end')
-        write_case_xmlchange(myfile, self, 'REST_N', '1')
+        write_case_xmlchange(myfile, self, 'REST_OPTION',
+                             getattr(self, 'ensemble_restart_option', 'end'))
+        write_case_xmlchange(myfile, self, 'REST_N',
+                             getattr(self, 'ensemble_restart_n', 1))
         if len(segments) > 1:
             write_case_xmlchange(myfile, self, 'CONTINUE_RUN', 'TRUE' if segment['continue_run'] else 'FALSE')
         if (self.apptainer != ''):
@@ -943,7 +950,9 @@ def _netcdf_var_name(name, used_names):
     return candidate
 
 def _indexed_postproc_metadata(var_name):
-    match = re.match(r'^(.*_(pft|col))(-?\d+)(?:_topounit(-?\d+)|_part(\d+))?$', str(var_name))
+    match = re.match(
+        r'^(.*_(pft|col))(-?\d+)(?:_(levgrnd|levdcmp|levsoi|levlak)(\d+))?'
+        r'(?:_topounit(-?\d+)|_part(\d+))?$', str(var_name))
     if not match:
         return None
     metadata = {
@@ -952,11 +961,14 @@ def _indexed_postproc_metadata(var_name):
         'index': int(match.group(3)),
     }
     if match.group(4) is not None:
+        metadata['vertical_dimension'] = match.group(4)
+        metadata['vertical_index'] = int(match.group(5))
+    if match.group(6) is not None:
         metadata['split_type'] = 'topounit'
-        metadata['split_index'] = int(match.group(4))
-    elif match.group(5) is not None:
+        metadata['split_index'] = int(match.group(6))
+    elif match.group(7) is not None:
         metadata['split_type'] = 'part'
-        metadata['split_index'] = int(match.group(5))
+        metadata['split_index'] = int(match.group(7))
     return metadata
 
 def _decode_netcdf_string_array(values):
@@ -1289,6 +1301,9 @@ def write_postprocessed_netcdf(self, filename=''):
                 out_var.source_variable = indexed_meta['source_variable']
                 out_var.index_type = indexed_meta['index_type']
                 out_var.index = indexed_meta['index']
+                if 'vertical_dimension' in indexed_meta:
+                    out_var.vertical_dimension = indexed_meta['vertical_dimension']
+                    out_var.vertical_index = indexed_meta['vertical_index']
                 if 'split_type' in indexed_meta:
                     out_var.split_type = indexed_meta['split_type']
                     out_var.split_index = indexed_meta['split_index']

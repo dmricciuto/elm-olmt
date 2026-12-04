@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-import sys,os, time, math, glob
+import sys,os, time, math, glob, re
 import numpy as np
 import subprocess
 import random
@@ -35,6 +35,10 @@ parser.add_option("--no_final_segment", dest="final_segment", default=True, \
 #Load case object
 myfile=open('pklfiles/'+options.case+'.pkl','rb')
 mycase=pickle.load(myfile)
+# Cases created before the config-parser normalization can contain False.
+# Empty postprocessing must not enter member processing or surrogate fitting.
+if getattr(mycase, 'postproc_vars', None) is False:
+  mycase.postproc_vars = []
 # default placement: enable pack_single_tasks only for single-task cases unless overridden
 if not hasattr(mycase, 'pack_single_tasks'):
   mycase.pack_single_tasks = (getattr(mycase, 'np', 1) == 1)
@@ -322,6 +326,11 @@ def create_member_soil_temperature_references():
 
 def postprocessed_output_vars(requested_vars):
     expanded = []
+    def layer_outputs(var_out):
+        return sorted(
+            key for key in mycase.output
+            if re.match(re.escape(var_out)+r'_(levgrnd|levdcmp|levsoi|levlak)\d+$', key)
+        )
     def split_outputs(var_out):
         matches = []
         for suffix in ['_topounit', '_part']:
@@ -336,7 +345,7 @@ def postprocessed_output_vars(requested_vars):
                 if var_out in mycase.output:
                     expanded.append(var_out)
                 else:
-                    split_vars = split_outputs(var_out)
+                    split_vars = split_outputs(var_out) or layer_outputs(var_out)
                     if len(split_vars) > 0:
                         expanded.extend(split_vars)
                     else:
@@ -347,9 +356,17 @@ def postprocessed_output_vars(requested_vars):
                 if var_out in mycase.output:
                     expanded.append(var_out)
                 else:
-                    print('Warning: postprocessed output '+var_out+' not found; skipping UQ')
+                    layer_vars = layer_outputs(var_out)
+                    if layer_vars:
+                        expanded.extend(layer_vars)
+                    else:
+                        print('Warning: postprocessed output '+var_out+' not found; skipping UQ')
         else:
-            print('Warning: postprocessed output '+var+' not found; skipping UQ')
+            layer_vars = layer_outputs(var)
+            if layer_vars:
+                expanded.extend(layer_vars)
+            else:
+                print('Warning: postprocessed output '+var+' not found; skipping UQ')
     return expanded
 
 workdir = os.getcwd()
