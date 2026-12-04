@@ -41,6 +41,17 @@ class HistoryVariableTest(unittest.TestCase):
         self.assertNotIn("hist_fincl3", case.calls)
         self.assertNotEqual(case.calls["hist_fincl2"], "")
 
+    def test_sp_peatland_history_does_not_enable_postprocessing(self):
+        case = self.make_case([])
+        case.compset = "ICBELMBC"
+        case.case_options = {"use_humhol": ".true."}
+
+        set_histvars(case, spinup=1)
+
+        self.assertEqual(case.postproc_vars, [])
+        self.assertEqual(case.calls["hist_mfilt"], "1")
+        self.assertEqual(case.calls["hist_nhtfrq"], "-8760")
+
     def test_transient_mixed_variables_use_separate_daily_tapes(self):
         case = self.make_case(["GPP", "ZWT_col"])
 
@@ -50,6 +61,27 @@ class HistoryVariableTest(unittest.TestCase):
         self.assertEqual(case.calls["hist_dov2xy"], ".true.,.true.,.false.")
         self.assertEqual(case.calls["hist_fincl2"], "'GPP'")
         self.assertEqual(case.calls["hist_fincl3"], "'ZWT'")
+
+    def test_spruce_drainage_ensemble_leaves_history_tapes_to_olmt(self):
+        config_path = Path(__file__).resolve().parents[1] / "tests" / "config_files" / \
+            "SPRUCE_SP_moss_understory_retention_drain48_20261106.cfg"
+        config = configparser.ConfigParser(interpolation=None)
+        config.read(config_path)
+        variables = re.findall(r"'([^']+)'", config["postprocessing"]["variables"])
+        case = self.make_case(variables)
+        case.sitegroup = "Peatlands"
+        case.compset = "ICBELMBC"
+        case.case_options = {"use_humhol": ".true."}
+
+        for name in ("hist_nhtfrq", "hist_mfilt", "hist_dov2xy", "hist_type1d_pertape"):
+            self.assertNotIn(name, config["simulation"])
+        set_histvars(case, spinup=1)
+
+        self.assertEqual(case.calls["hist_mfilt"], "1,365,365")
+        self.assertEqual(case.calls["hist_nhtfrq"], "-8760,-24,-24")
+        self.assertEqual(case.calls["hist_dov2xy"], ".true.,.true.,.false.")
+        self.assertIn("'SOILICE'", case.calls["hist_fincl3"])
+        self.assertIn("'QVEGT'", case.calls["hist_fincl2"])
 
     def test_hourly_heating_tape_follows_indexed_daily_output(self):
         variables = ["ZWT_col", "NPP_pft"]

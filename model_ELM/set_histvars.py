@@ -95,7 +95,10 @@ def set_histvars(self,spinup=-1,hist_mfilt=-9999,hist_nhtfrq=-9999):
       if (use_humhol_routing or is_multitopounit_surface_file(self)):
         append_unique(var_list_spinup, get_multitopounit_spinup_vars( \
           include_routing=use_topounit_routing, include_humhol=use_humhol_routing))
-        if (has_postproc_vars or 'ELMBC' in self.compset):
+        # History fields alone must not enable OLMT postprocessing. An SP
+        # spinup can request one h0 tape without the indexed daily tapes that
+        # postprocessing would then expect.
+        if has_postproc_vars:
           append_unique(self.postproc_vars, get_multitopounit_spinup_vars(indexed=True, \
             include_routing=use_topounit_routing, include_humhol=use_humhol_routing))
 

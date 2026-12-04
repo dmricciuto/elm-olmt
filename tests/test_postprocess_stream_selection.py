@@ -1,6 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
 
 from netCDF4 import Dataset
 import numpy as np
@@ -8,6 +9,7 @@ import numpy as np
 from model_ELM.postprocess import (
     _postprocess_file_list_for_variable,
     do_timeaverage,
+    postprocess_member,
     read_postprocess_values,
 )
 
@@ -105,6 +107,38 @@ class PostprocessStreamSelectionTest(unittest.TestCase):
 
             self.assertEqual(stream, 1)
             self.assertEqual(files, [str(daily)])
+
+    def test_postprocess_member_splits_layered_column_output_from_h0(self):
+        with tempfile.TemporaryDirectory() as root:
+            member = Path(root) / 'g00001'
+            member.mkdir()
+            (member / 'lnd_in').write_text(
+                ' hist_mfilt = 365\n hist_nhtfrq = -24\n'
+            )
+            path = member / 'case.elm.h0.2000-01-01-00000.nc'
+            with Dataset(path, 'w') as dataset:
+                dataset.createDimension('time', 2)
+                dataset.createDimension('levgrnd', 3)
+                dataset.createDimension('column', 2)
+                zwt = dataset.createVariable('ZWT', 'f8', ('time', 'column'))
+                zwt[:] = [[0.1, 0.2], [0.3, 0.4]]
+                ice = dataset.createVariable(
+                    'SOILICE', 'f8', ('time', 'levgrnd', 'column'))
+                ice[:] = np.arange(12).reshape(2, 3, 2)
+            case = SimpleNamespace(
+                casename='case', rundir_UQ=root, output={}, nsamples=1,
+                postproc_vars=['ZWT_col', 'SOILICE_col'], postproc_cols=[1],
+                postproc_pfts=[], postproc_freq='daily', postproc_timeaverage=1)
+
+            postprocess_member(case, ens_num=1, startyear=2000, endyear=2000)
+
+            np.testing.assert_array_equal(case.output['ZWT_col1'][:, 0], [0.2, 0.4])
+            for layer in range(3):
+                name = f'SOILICE_col1_levgrnd{layer+1}'
+                np.testing.assert_array_equal(
+                    case.output[name][:, 0],
+                    np.arange(12).reshape(2, 3, 2)[:, layer, 1])
+            self.assertEqual(len(case.output['taxis']), 2)
 
 
 if __name__ == "__main__":

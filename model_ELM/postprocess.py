@@ -4,6 +4,72 @@ import re,os,glob
 import numpy as np
 import matplotlib.pyplot as plt
 
+def plot_observations(ax, case, var, model_units, label='Observations', color='tab:orange'):
+    """Overlay configured observations at their calendar times, if comparable."""
+    observations = getattr(case, 'obs', {})
+    if var not in observations:
+        return False
+    values = np.asarray(observations[var], dtype=float).copy()
+    if values.ndim != 1 or values.size == 0:
+        return False
+    valid = np.isfinite(values) & (values > -9999)
+    frequency = getattr(case, 'obs_frequency', getattr(case, 'postproc_freq', '')).lower()
+    first_year = getattr(case, 'obs_startyear', None)
+    last_year = getattr(case, 'obs_endyear', None)
+    if first_year is None or last_year is None:
+        # Older case pickles can only be placed safely when the two periods match.
+        first_year = getattr(case, 'postproc_startyear', None)
+        last_year = getattr(case, 'postproc_endyear', None)
+        expected = (last_year - first_year + 1) * {'annual': 1, 'monthly': 12}.get(frequency, 0) \
+            if first_year is not None and last_year is not None else 0
+        if values.size != expected:
+            print('Skipping '+var+' observations: observation years are missing from case metadata')
+            return False
+    if frequency == 'annual':
+        steps_per_year = 1
+    elif frequency == 'monthly':
+        steps_per_year = 12
+    elif frequency == 'daily':
+        steps_per_year = 365 / max(1, int(getattr(case, 'postproc_timeaverage', 1)))
+    else:
+        print('Skipping '+var+' observations: unsupported frequency '+frequency)
+        return False
+    expected = (int(last_year) - int(first_year) + 1) * steps_per_year
+    if abs(values.size - expected) > max(1, steps_per_year / 2):
+        print('Skipping '+var+' observations: length does not match observation years')
+        return False
+
+    errors = np.asarray(getattr(case, 'obs_err', {}).get(var, []), dtype=float)
+    source_units = getattr(case, 'obs_units', {}).get(var, '')
+    model_unit = str(model_units).lower().replace(' ', '')
+    source_unit = str(source_units).lower().replace(' ', '')
+    if source_unit in ('gcm-2d-1', 'gc/m^2/day') and 'umol' in model_unit and var == 'FPSN':
+        factor = 1.0e6 / (12.0107 * 86400.0)
+        values *= factor
+        if errors.size == values.size:
+            errors = errors * factor
+    elif source_unit in ('degc', 'c', '°c') and model_unit in ('k', 'kelvin'):
+        values += 273.15
+    elif source_unit == 'kpa' and model_unit == 'pa':
+        values *= 1000.0
+        if errors.size == values.size:
+            errors = errors * 1000.0
+
+    years = int(first_year) + np.arange(values.size) / steps_per_year
+    valid &= (years >= case.postproc_startyear) & (years < case.postproc_endyear + 1)
+    if not np.any(valid):
+        return False
+    shown = np.where(valid, values, np.nan)
+    ax.plot(years, shown, color=color, marker='o', markersize=2.5,
+            linewidth=1, label=label)
+    if errors.size == values.size:
+        valid_error = valid & np.isfinite(errors) & (errors > 0)
+        low = np.where(valid_error, values - errors, np.nan)
+        high = np.where(valid_error, values + errors, np.nan)
+        ax.fill_between(years, low, high, color=color, alpha=0.2,
+                        linewidth=0)
+    return True
+
 def get_postproc_basevar(var):
     return var.split('_pft')[0].split('_col')[0]
 
@@ -17,10 +83,11 @@ def is_pft_group_var(var):
     return '_pftgroup_' in var
 
 PFT_GROUP_TYPES = {
-    'tree': [3, 5],
+    'tree': [3, 5, 6, 9],
     'shrub': [14],
-    'woody': [3, 5, 14],
+    'woody': [3, 5, 6, 9, 14],
     'moss': [18],
+    'sedge': [19],
 }
 
 def do_dailytomonthly(values):
@@ -84,13 +151,19 @@ def _postprocess_rundir(self, ens_num=0):
 def _read_hist_info(rundir, hnum):
     hist_mfilt = None
     hist_nhtfrq = None
-    lnd_in = open(os.path.join(rundir, 'lnd_in'))
-    for s in lnd_in:
-        if (s.split('=')[0].strip() == 'hist_mfilt'):
-            hist_mfilt = int((s.split('=')[1].strip()).split(',')[hnum].strip())
-        if (s.split('=')[0].strip() == 'hist_nhtfrq'):
-            hist_nhtfrq = int((s.split('=')[1].strip()).split(',')[hnum].strip())
-    lnd_in.close()
+    with open(os.path.join(rundir, 'lnd_in')) as lnd_in:
+        for s in lnd_in:
+            name, separator, values = s.partition('=')
+            if not separator or name.strip() not in ('hist_mfilt', 'hist_nhtfrq'):
+                continue
+            entries = values.split(',')
+            if hnum >= len(entries):
+                raise ValueError('History tape h'+str(hnum)+' is not configured in '+
+                                 os.path.join(rundir, 'lnd_in'))
+            if name.strip() == 'hist_mfilt':
+                hist_mfilt = int(entries[hnum].strip())
+            else:
+                hist_nhtfrq = int(entries[hnum].strip())
     if hist_nhtfrq is None:
         raise ValueError('hist_nhtfrq not found in '+os.path.join(rundir, 'lnd_in'))
     if (hist_nhtfrq == 0):
@@ -123,6 +196,8 @@ def _history_file_year(fname, hist_nhtfrq):
 def _postprocess_file_list(self, rundir, hnum, startyear=-1, endyear=9999):
     pattern = os.path.join(rundir, self.casename+'.elm.h'+str(hnum)+'.*.nc')
     file_list_all = np.sort(glob.glob(pattern))
+    if len(file_list_all) == 0:
+        return [], startyear, endyear, 0, 12
     try:
         hist_mfilt, hist_nhtfrq, nperyear = _read_hist_info(rundir, hnum)
     except ValueError:
@@ -296,7 +371,7 @@ def _postprocess_factor(units, annualmean=False):
 
 def _case_is_peatlands(self):
     sitegroup = str(getattr(self, 'sitegroup', '')).strip().strip("'\"")
-    return sitegroup.lower() == 'peatlands' or bool(getattr(self, 'humhol', False))
+    return sitegroup.lower() in ('peatlands', 'fluxnet_shuttle_peatlands') or bool(getattr(self, 'humhol', False))
 
 def _requested_peatlands_topounit(self):
     topounit_value = str(getattr(self, 'postproc_topounit', -1)).strip().strip("'\"")
@@ -697,11 +772,14 @@ def postprocess_member(self, ens_num=0, startyear=-1, endyear=9999, gindex=0, xi
     rundir = _postprocess_rundir(self, ens_num=ens_num)
     requests_by_hnum = {}
     for req in requests:
-        if _indexed_dimension(req['var']) is not None:
-            _, _, _, _, _, selected_hnum = _postprocess_file_list_for_variable(
-                    self, rundir, req['basevar'], req['var'], req['hnum'],
-                    startyear=startyear, endyear=endyear)
-            req['hnum'] = selected_hnum
+        files, _, _, _, _, selected_hnum = _postprocess_file_list_for_variable(
+                self, rundir, req['basevar'], req['var'], req['hnum'],
+                startyear=startyear, endyear=endyear)
+        if len(files) == 0:
+            raise FileNotFoundError(
+                'No compatible history stream contains '+req['basevar']+
+                ' for '+req['var']+' in '+rundir)
+        req['hnum'] = selected_hnum
         requests_by_hnum.setdefault(req['hnum'], []).append(req)
 
     requested_topounits = None
@@ -717,6 +795,7 @@ def postprocess_member(self, ens_num=0, startyear=-1, endyear=9999, gindex=0, xi
 
         values_by_var = {}
         units_by_var = {}
+        remaining_dimensions = {}
         requests_by_basevar = {}
         for req in h_requests:
             values_by_var[req['var_out']] = []
@@ -744,6 +823,14 @@ def postprocess_member(self, ens_num=0, startyear=-1, endyear=9999, gindex=0, xi
                                     data, req['var'], index=req['index'],
                                     gindex=gindex, xindex=xindex, yindex=yindex,
                                     dimensions=ncvar.dimensions)
+                        if np.ndim(values) == 2:
+                            indexed_dimension = _indexed_dimension(req['var'])
+                            extra_dimensions = [dimension for dimension in ncvar.dimensions
+                                                if dimension not in ('time', indexed_dimension)]
+                            if len(extra_dimensions) != 1:
+                                raise ValueError('Cannot label remaining dimensions for '+
+                                                 req['var']+': '+str(ncvar.dimensions))
+                            remaining_dimensions[req['var_out']] = extra_dimensions[0]
                         values_by_var[req['var_out']].append(values)
 
         for req in h_requests:
@@ -752,12 +839,22 @@ def postprocess_member(self, ens_num=0, startyear=-1, endyear=9999, gindex=0, xi
                     self, values, units_by_var.get(req['basevar'], ''), firstyear,
                     hist_nhtfrq, nperyear, dailytomonthly=req['dailytomonthly'],
                     annualmean=req['annualmean'])
-            if (ens_num > 0 and not req['var_out'] in self.output):
-                self.output[req['var_out']] = np.zeros([len(values_out),self.nsamples],float)
-            if (ens_num > 0):
-                self.output[req['var_out']][:,ens_num-1] = values_out
+            if values_out.ndim == 1:
+                outputs = [(req['var_out'], values_out)]
+            elif values_out.ndim == 2:
+                dimension = remaining_dimensions[req['var_out']]
+                outputs = [(req['var_out']+'_'+dimension+str(layer+1), values_out[:, layer])
+                           for layer in range(values_out.shape[1])]
             else:
-                self.output[req['var_out']] = values_out
+                raise ValueError('Unsupported postprocessed shape for '+req['var']+': '+
+                                 str(values_out.shape))
+            for var_out, layer_values in outputs:
+                if ens_num > 0:
+                    if var_out not in self.output:
+                        self.output[var_out] = np.zeros([len(layer_values),self.nsamples],float)
+                    self.output[var_out][:,ens_num-1] = layer_values
+                else:
+                    self.output[var_out] = layer_values
             self.output['taxis'] = taxis
 
 # -- Get sorted list of .nc files --
@@ -922,15 +1019,19 @@ def postprocess(self, var, index=0, gindex=0, startyear=-1, endyear=9999, hnum=0
         self.output[var_out][:,ens_num-1] = values_out
     else:
         self.output[var_out]=values_out
+    if not hasattr(self, 'output_units'):
+        self.output_units = {}
+    self.output_units[var_out] = units
     self.output['taxis'] = np.zeros([len(values_out)],float)
     for t in range(0,len(values_out)):
         self.output['taxis'][t] = startyear+t/nperyear_out
     if (plot):
         os.system('mkdir -p '+self.rundir+'/../diagnostics')
-        plt.plot(self.output['taxis'],self.output[var_out],'k')
+        plt.plot(self.output['taxis'],self.output[var_out],'k', label=var_out)
+        plot_observations(plt.gca(), self, var, units)
         plt.ylabel(var_out+' ('+units+')')
         plt.xlabel('Years')
-        plt.legend([var_out])
+        plt.legend()
         plt.tight_layout()
         plt.savefig(self.rundir+'/../diagnostics/plot_'+var_out+'_'+str(startyear)+'-'+str(endyear)+'.png')
         plt.close()

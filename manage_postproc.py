@@ -4,6 +4,7 @@ import numpy as np
 import subprocess
 import pickle
 import model_ELM
+from model_ELM.postprocess import plot_observations
 import matplotlib.pyplot as plt
 from optparse import OptionParser
 
@@ -110,13 +111,17 @@ else:
                         var_out = var_out + str(i)
                     
                     # Plot this case's data on the combined plot
-                    plt.plot(case_obj.output['taxis'], case_obj.output[var_out], 
+                    model_line, = plt.plot(case_obj.output['taxis'], case_obj.output[var_out],
                             label=case_name, linewidth=2)
+                    plot_observations(plt.gca(), case_obj, v,
+                            case_obj.output_units.get(var_out, ''),
+                            label=case_name+' observations', color=model_line.get_color())
 
             # Only finalize and save multi-case plot if we have multiple cases
             if len(cases) > 1:
                 # Format the combined plot
-                plt.ylabel(var_out) # + ' (' + case_obj.postprocess_get_units(v) + ')')
+                units = reference_case.output_units.get(var_out, '')
+                plt.ylabel(var_out+' ('+units+')' if units else var_out)
                 plt.xlabel('Years')
                 plt.title(f'{var_out} - Multi-Case Comparison')
                 plt.legend()

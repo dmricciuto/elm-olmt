@@ -126,15 +126,33 @@ def _annual_pft_flux(
             dates = _dates(dataset)
             values = _axis_values(dataset.variables[variable], "pft")
             active = np.asarray(dataset.variables["pfts1d_active"][:], dtype=int)
+            bgc_active = np.asarray(
+                dataset.variables.get("pfts1d_bgc_active", dataset.variables["pfts1d_active"])[:],
+                dtype=int,
+            )
             topounit = np.asarray(dataset.variables["pfts1d_topounit"][:], dtype=int)
             pft_type = np.asarray(dataset.variables["pfts1d_itype_veg"][:], dtype=int)
             weights = np.asarray(dataset.variables["pfts1d_wtgcell"][:], dtype=float)
             bog = (active == 1) & np.isin(topounit, BOG_TOPOUNITS) & (weights > 0)
-            selected = bog & np.isin(pft_type, pft_indices)
+            selected = ((active == 1) | (bgc_active == 1)) & np.isin(
+                topounit, BOG_TOPOUNITS) & np.isin(pft_type, pft_indices)
             bog_area = weights[bog].sum()
             if bog_area <= 0 or not selected.any():
                 raise RuntimeError(f"Missing active bog PFTs {pft_indices} in {path}")
-            flux = np.nansum(values[:, selected] * weights[selected], axis=1) / bog_area
+            # An understory moss patch has zero physical area but a full
+            # column BGC weight. Its flux belongs to the same bog area as the
+            # vascular host patches, so count it without enlarging bog_area.
+            selected_weights = weights.copy()
+            overlay = selected & (active == 0) & (bgc_active == 1)
+            if overlay.any():
+                col_topounit = np.asarray(dataset.variables["cols1d_topounit"][:], dtype=int)
+                col_active = np.asarray(dataset.variables["cols1d_active"][:], dtype=int)
+                col_weights = np.asarray(dataset.variables["cols1d_wtgcell"][:], dtype=float)
+                bgc_wtcol = np.asarray(dataset.variables["pfts1d_bgc_wtcol"][:], dtype=float)
+                for p in np.where(overlay)[0]:
+                    col_area = col_weights[(col_topounit == topounit[p]) & (col_active == 1)].sum()
+                    selected_weights[p] = col_area * bgc_wtcol[p]
+            flux = np.nansum(values[:, selected] * selected_weights[selected], axis=1) / bog_area
             frames.append(pd.DataFrame({"date": dates, "model_flux_gC_m2_s": flux}))
     daily = pd.concat(frames, ignore_index=True).drop_duplicates("date")
     daily = daily[(daily["date"].dt.year >= start_year) & (daily["date"].dt.year <= end_year)]
