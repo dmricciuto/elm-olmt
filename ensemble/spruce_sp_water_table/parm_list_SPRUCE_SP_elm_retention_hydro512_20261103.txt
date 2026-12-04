@@ -1,0 +1,10 @@
+# ELM parameter, zero-based PFT index (0 for scalar), lower, upper.
+# mbbopt PFTs 3/5/14 use a shared factor; runoff factor multiplies the base coefficient.
+peat_hydraulic_b_surface 0 2.5 6
+peat_hydraulic_b_max 0 8 14
+peat_hydraulic_sucsat_surface 0 5 30
+peat_hydraulic_sucsat_deep 0 5 120
+mbbopt 3 7.63965748706 20.3724199655
+mbbopt 5 3.66304391355 9.76811710281
+mbbopt 14 6.86037365776 18.294329754
+qflx_h2osfc_surfrate 0 4.4596197767e-08 3.56769582136e-07
